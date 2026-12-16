@@ -42,8 +42,8 @@ never beat the linear probes in-domain, and no estimator beats them in both tran
 | Level | Starts from | Reproduces | Needs |
 |---|---|---|---|
 | **1** | saved predictions in `results/` | every number in this README and in `docs/RESULTS.md` (except PopQA→papers) | CPU, minutes, this repo only |
-| **2** | released hidden states (HF) | probe training, layer selection, test evaluation, all four transfer cells | CPU; 2–40 core-hours per grid |
-| **3** | PopQA + paper sample + model weights | answers, scoring, self-assessment, hidden-state extraction, then level 2 | one 80 GB-class GPU for Qwen3-32B in bf16 |
+| **2** | released hidden states (HF) | probe training, layer selection, test evaluation, all four transfer cells | CPU; 1.5–40 core-hours per grid, about 217 core-hours for all 24 (measured) |
+| **3** | PopQA + paper sample + model weights | answers, scoring, self-assessment, hidden-state extraction, then level 2 | one GPU that holds Qwen3-32B in bf16 (the runs used an NVIDIA RTX PRO 6000 Blackwell Server Edition) |
 
 ### Level 1 — check every number (minutes)
 
@@ -68,7 +68,9 @@ python scripts/prevalence_pipeline.py freeze --config configs/experiments/qwen32
     --artifact "$WS/artifacts/qwen32-full-9108-20261029/hidden_states.h5"
 python scripts/prevalence_pipeline.py job --run "$WS/runs/my-popqa-t-ols" --job-stage stage9 --selection-only  # writes stage9.sbatch
 sbatch "$WS/runs/my-popqa-t-ols/stage9.sbatch"                                                                 # selection, test untouched
+mv "$WS/runs/my-popqa-t-ols/stage9.sbatch" "$WS/runs/my-popqa-t-ols/stage9.selection.sbatch"                   # keep the selection script
 python scripts/prevalence_pipeline.py job --run "$WS/runs/my-popqa-t-ols" --job-stage stage9 --evaluate-test   # then the single test read
+sbatch "$WS/runs/my-popqa-t-ols/stage9.sbatch"
 ```
 
 Compare the new `grid/selection.json` and `grid/predictions_*.csv` with `results/runs/<same run>/`.

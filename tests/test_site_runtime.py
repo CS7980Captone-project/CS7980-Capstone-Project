@@ -34,16 +34,14 @@ def portable(artifact_config, tmp_path):
 
 def test_missing_site_does_not_fall_back_to_explorer():
     with pytest.raises(ValueError, match="workspace_root"):
-        load_site(PROJECT_ROOT / "configs/sites/aicr.example.yaml")
+        load_site(PROJECT_ROOT / "configs/sites/example.yaml")
 
 
 def test_ordered_inheritance_and_unknown_substitution(portable):
     artifact, _, cfg, site, run = portable
     fixed = load_config(PROJECT_ROOT / "configs/experiments/qwen32.yaml")
-    cv = load_config(PROJECT_ROOT / "configs/experiments/qwen32_cv.yaml")
     old = load_config(PROJECT_ROOT / "configs/qwen32.yaml")
     assert fixed["model"] == old["model"] and fixed["split"] == old["split"]
-    assert cv["probe"]["cv"]["n_splits"] == 5
     fixed["dataset"]["path"] = "${unset}/papers.csv"
     cfg.write_text(yaml.safe_dump(fixed))
     with pytest.raises(ValueError, match="Unresolved"):

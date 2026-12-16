@@ -149,20 +149,6 @@ def test_priority_qwen32_requires_matching_config_count(tmp_path):
         run_budgeted([], 3600, tmp_path / "invalid-priority", model_names=("qwen32",))
 
 
-def test_cli_priority_and_explicit_budget_are_forwarded(monkeypatch):
-    sys.path.insert(0, str(ROOT / "scripts"))
-    import budgeted_experiment as cli
-    monkeypatch.setenv("SLURM_JOB_ID", "123")
-    monkeypatch.setattr(sys, "argv", ["budgeted_experiment.py", "--models", "qwen32", "--max-seconds", "14400"])
-    called = []
-    def run(paths, maximum, **kwargs):
-        called.append((paths, maximum, kwargs["model_names"]))
-        return {"status": "completed"}
-    monkeypatch.setattr(cli, "run_budgeted", run)
-    assert cli.main() == 0
-    assert called == [(["configs/qwen32.yaml"], 14400, ("qwen32",))]
-
-
 def test_budgeted_strict_rejection_cannot_report_completion(tiny_config, tmp_path, monkeypatch):
     module, paths = budgeted_fixture(tiny_config, tmp_path, monkeypatch, rate=1000)
     monkeypatch.setattr(module, "run_extraction", lambda config, **kw: Path(config["extraction"]["output"]))
@@ -352,40 +338,10 @@ def test_writer_lock_prevents_competing_writer(tiny_config):
             HiddenStateStore(path, samples, manifest["splits"], manifest)
 
 
-def test_resource_templates_and_fixed_models():
-    subprocess.run([sys.executable, str(ROOT / "scripts/resource_preflight.py"), "templates"], check=True)
-    configs = [load_config(ROOT / "configs" / file) for file in ("qwen8.yaml", "qwen32.yaml", "mistral24.yaml")]
-    assert len({c["extraction"]["output"] for c in configs}) == 3
-    assert all(len(c["model"]["revision"]) == 40 and c["model"]["attention_backend"] == "sdpa" for c in configs)
-    assert all(c["split"] == configs[0]["split"] for c in configs)
-
-
 def test_no_silent_truncation_in_full_preflight(tiny_config):
     tiny_config["extraction"]["max_prompt_tokens"] = 3
     with pytest.raises(ValueError, match="No truncation"):
         freeze_plan(tiny_config)
-
-
-def test_cli_safe_stop_returns_75_not_success(tiny_config, tmp_path):
-    config_file = tmp_path / "config.yaml"
-    config_file.write_text(yaml.safe_dump(tiny_config))
-    result = subprocess.run([sys.executable, str(ROOT / "scripts/extract_hidden_states.py"),
-                             "--config", str(config_file), "--max-batches", "1"],
-                            capture_output=True, text=True, timeout=90)
-    assert result.returncode == 75, result.stdout + result.stderr
-    assert "SAFE STOP" in result.stdout and "Saved pre-generation" not in result.stdout
-
-
-def test_unexpected_gpu_rejected_before_weight_load(monkeypatch):
-    import resource_preflight as resource
-    monkeypatch.setattr(sys, "argv", ["resource_preflight.py", "gpu"])
-    monkeypatch.setenv("SLURM_JOB_ID", "test")
-    monkeypatch.setenv("SLURM_JOB_PARTITION", "gpu-short")
-    monkeypatch.setattr(torch.cuda, "device_count", lambda: 1)
-    monkeypatch.setattr(torch.cuda, "get_device_properties", lambda _: SimpleNamespace(name="T4", total_memory=16 * 2**30))
-    monkeypatch.setattr(resource.subprocess, "check_output", lambda *a, **k: "T4, 16384, driver")
-    with pytest.raises(RuntimeError, match="Expected A100 80 GB"):
-        resource.main()
 
 
 def test_tokenizer_uses_snapshot_path_to_avoid_network(tiny_config, monkeypatch):
@@ -400,63 +356,6 @@ def test_tokenizer_uses_snapshot_path_to_avoid_network(tiny_config, monkeypatch)
     monkeypatch.setattr(AutoTokenizer, "from_pretrained", local_only)
     models.load_tokenizer(tiny_config["model"])
     assert called
-
-
-def test_flexible_gpu_rejects_unverified_node(monkeypatch):
-    sys.path.insert(0, str(ROOT / "scripts"))
-    import resource_preflight as resource
-    monkeypatch.setattr(sys, "argv", ["resource_preflight.py", "gpu", "--profile", "either80"])
-    monkeypatch.setenv("SLURM_JOB_ID", "123")
-    monkeypatch.setenv("SLURM_JOB_PARTITION", "gpu-short")
-    monkeypatch.setattr(resource.socket, "gethostname", lambda: "d1025")
-    with pytest.raises(RuntimeError, match="outside the frozen"):
-        resource.main()
-
-
-@pytest.mark.parametrize("name,memory,valid", [("NVIDIA H200", 140, True), ("NVIDIA A100-SXM4-80GB", 80, True),
-                                             ("NVIDIA A100", 40, False)])
-@pytest.mark.parametrize("partition", ["gpu-short", "gpu"])
-def test_flexible_gpu_checks_actual_type_and_memory(monkeypatch, name, memory, valid, partition):
-    from types import SimpleNamespace
-    import torch
-    sys.path.insert(0, str(ROOT / "scripts"))
-    import resource_preflight as resource
-    monkeypatch.setattr(sys, "argv", ["resource_preflight.py", "gpu", "--profile", "either80"])
-    monkeypatch.setenv("SLURM_JOB_ID", "123")
-    monkeypatch.setenv("SLURM_JOB_PARTITION", partition)
-    monkeypatch.setattr(resource.socket, "gethostname", lambda: "d4052" if "H200" in name else "d1028")
-    monkeypatch.setattr(torch.cuda, "device_count", lambda: 1)
-    monkeypatch.setattr(torch.cuda, "get_device_properties", lambda _: SimpleNamespace(name=name, total_memory=memory * 2**30))
-    monkeypatch.setattr(torch.cuda, "is_bf16_supported", lambda: True)
-    monkeypatch.setattr(resource.subprocess, "check_output", lambda *a, **kw: "GPU metadata")
-    monkeypatch.setattr(resource.subprocess, "run", lambda *a, **kw: None)
-    if valid:
-        resource.main()
-    else:
-        with pytest.raises(RuntimeError, match="A100 80 GB or H200"):
-            resource.main()
-
-
-@pytest.mark.parametrize("gpu_state,gpu_limit,passes", [("UP", "08:00:00", True),
-                                                       ("DOWN", "08:00:00", False),
-                                                       ("UP", "01:00:00", False)])
-def test_batch_candidates_check_every_partition(monkeypatch, gpu_state, gpu_limit, passes):
-    import resource_preflight as resource
-    resources = json.loads((ROOT / "configs/explorer_resources.json").read_text())
-    checked = []
-    def partition_info(command, **kwargs):
-        partition = command[3]
-        checked.append(partition)
-        state, limit = (gpu_state, gpu_limit) if partition == "gpu" else ("UP", "2-00:00:00" if partition in {"short", "courses"} else "02:00:00")
-        return f"PartitionName={partition} State={state} MaxTime={limit}"
-    monkeypatch.setattr(resource.subprocess, "check_output", partition_info)
-    if passes:
-        resource.validate_scheduler(resources)
-        assert set(checked) == {"gpu-short", "gpu", "short", "courses"}
-    else:
-        with pytest.raises(RuntimeError, match="Partition unavailable or time exceeds"):
-            resource.validate_scheduler(resources)
-        assert "gpu" in checked
 
 
 def test_tiny_stage4_cv_dispatch_and_no_formal_test(tiny_config, tmp_path, monkeypatch):

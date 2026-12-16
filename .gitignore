@@ -8,3 +8,4 @@ configs/sites/*.local.yaml
 *.h5
 *.writer.lock
 hf-download/
+.aicr/
