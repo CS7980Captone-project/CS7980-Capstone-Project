@@ -34,3 +34,10 @@
 - **Checks at assembly time (2026-12-16).** `scripts/verify.py`: 190 checks, 0 failures. `pytest`: 203 passed
   (CPU env `requirements.txt`). Repository copies re-hashed against the originals. No file over 20 MB; no
   credentials found by a pattern scan.
+- **HF dataset** (`Zzzqn/pre-answer-signal-probes`, private, commit `de7eed669d`): all 21,380 manifest files
+  present with matching sizes; the 9,776 LFS files also match their manifest sha256.
+- **Round trip.** Both hidden-state HDF5 files downloaded with `scripts/fetch_hf.py` matched their sha256; the six
+  linear probes in `probes/linear/` re-scored every row of the downloaded states and matched the saved predictions
+  (max |diff| 4e-16 for logistic, 2e-6 for Ridge, which ran in float32).
+- **Level 2 spot check.** `qwen32-popqa-t-ols` re-run from this repository's code (freeze → selection → test):
+  same frozen layer and candidate table, identical test metrics, and a byte-identical `predictions_T_popqa.csv`.
