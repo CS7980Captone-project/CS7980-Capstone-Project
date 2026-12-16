@@ -1,0 +1,25 @@
+experiment,measure,dataset,Llama-3.3-70B,Mistral-Small-3.2-24B,Qwen3-32B
+probe,AUROC of K for correctness,PopQA,0.870,0.883,0.900
+probe,AUROC of K for correctness,authorship,0.820,0.802,0.821
+probe,K beyond popularity (rank partial correlation),PopQA,0.49,0.39,0.30
+probe,K beyond popularity (rank partial correlation),authorship,0.23,0.17,0.16
+probe,AUROC of the decision Tz,PopQA,0.62,0.70,0.67
+probe,AUROC of the decision Tz,authorship,0.62,0.57,0.74
+probe,MLP minus linear (AUROC),PopQA,-0.009,-0.005,-0.005
+probe,MLP minus linear (AUROC),authorship,-0.021,-0.024,-0.024
+probe,main probe layer,PopQA,34,20,44
+probe,main probe layer,authorship,78,36,50
+hart,wrongly answered questions,PopQA,5735,7295,8308
+hart,wrongly answered questions,authorship,6936,7270,7323
+read_layers,validity within group: K,PopQA,0.66,0.60,0.62
+read_layers,validity within group: P,PopQA,0.00,0.05,0.11
+read_layers,use by Tz within group: K,PopQA,-0.08,0.13,0.46
+read_layers,use by Tz within group: P,PopQA,0.67,0.47,0.48
+read_layers,validity within group: K,authorship,0.36,0.27,0.39
+read_layers,validity within group: P,authorship,0.05,0.02,-0.03
+read_layers,use by Tz within group: K,authorship,0.45,0.17,0.32
+read_layers,use by Tz within group: P,authorship,-0.07,0.14,0.42
+read_layers,layers where ? is read (middle 80%),PopQA,17-30,11-19,24-46
+read_layers,layers where ? is read (middle 80%),authorship,13-72,6-32,11-48
+read_layers,signal formed there F,PopQA,0.78,0.90,0.84
+read_layers,signal formed there F,authorship,0.76,0.64,0.74

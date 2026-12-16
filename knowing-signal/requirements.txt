@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+h5py
+torch
+transformers>=4.51
+safetensors
+huggingface_hub
+scikit-learn   # probe --folds strata; the scorer
+nameparser<2   # base_run, Llama: the released scorer (nameparser 1.x has HumanName at the top level)
+unidecode      # base_run, Llama: the released scorer

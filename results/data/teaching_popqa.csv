@@ -1,0 +1,13 @@
+model,subjects,contrast,estimate,ci_lo,ci_hi
+Llama-3.3-70B,130,exposure B (subject only),-0.19,-0.29,-0.09
+Mistral-Small-3.2-24B,185,exposure B (subject only),0.00,-0.07,0.06
+Qwen3-32B,229,exposure B (subject only),-0.02,-0.08,0.03
+Llama-3.3-70B,130,knowledge A (taught),0.82,0.69,0.94
+Mistral-Small-3.2-24B,185,knowledge A (taught),0.28,0.19,0.38
+Qwen3-32B,229,knowledge A (taught),0.42,0.35,0.48
+Llama-3.3-70B,130,knowledge B (untaught),0.74,0.62,0.86
+Mistral-Small-3.2-24B,185,knowledge B (untaught),0.31,0.22,0.40
+Qwen3-32B,229,knowledge B (untaught),0.39,0.33,0.45
+Llama-3.3-70B,130,A minus B,0.08,0.00,0.17
+Mistral-Small-3.2-24B,185,A minus B,-0.02,-0.08,0.03
+Qwen3-32B,229,A minus B,0.03,-0.02,0.08
