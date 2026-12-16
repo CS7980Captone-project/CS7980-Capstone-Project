@@ -1,0 +1,10 @@
+{
+  "protocol": "shuffle_null_v1",
+  "status": "completed",
+  "total": 200,
+  "done": 200,
+  "new": 200,
+  "slurm_job_id": "1664488",
+  "eta_seconds": 0.0,
+  "updated_utc": "2026-11-05T07:09:34Z"
+}

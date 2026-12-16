@@ -36,3 +36,9 @@ qwen32-popqa-transfer-all-v2-20261105
 qwen32-score-full-20261104
 qwen32-score-full-v2-20261104
 qwen32-self-assess-fp32-20261105
+# Direct self-assessment T (three prompts), its evaluation, and the shuffled-label null for the paper R probes
+qwen32-t-eval-20261105
+qwen32-popqa-t-eval-20261105
+qwen32-popqa-transfer-main-20261105
+qwen32-t-variants-20261112
+qwen32-r-shuffle-null-20261105

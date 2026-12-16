@@ -1,0 +1,14 @@
+{
+  "status": "completed",
+  "protocol": "t_variants_v1",
+  "main_prompt": "main (pre-specified; not selected here)",
+  "reproduced_main_auroc": {
+    "papers_test": 0.7436572049704785,
+    "popqa_all": 0.7701921627826646
+  },
+  "inputs": {
+    "paper_t_scores_sha256": "b813588da130125026093868ea38c43ce109aa5444ea4b8648cbaf0a33a5308e",
+    "popqa_t_scores_sha256": "08be82fed0ac369c888a5524789008a15d33c4e6b66bc778f84a0cba1a3949ff",
+    "popqa_targets_sha256": "61c91b117940ff597ece6ae2247a13e9114493f9ec35589f46ea5e92fdb03826"
+  }
+}

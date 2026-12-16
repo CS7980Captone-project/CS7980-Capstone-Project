@@ -1,0 +1,8 @@
+# Step 10 control: 100 shuffled-label refits of the frozen R L2 logistic probe (selected layer and C fixed).
+extends: qwen32.yaml
+shuffle_null:
+  protocol: shuffle_null_v1
+  r_run: ${workspace}/runs/qwen32-r-logistic-l2-20261104
+  n_permutations: 100
+  threads: 8
+  output: ${run}/null

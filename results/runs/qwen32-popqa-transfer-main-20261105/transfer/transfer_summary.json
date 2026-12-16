@@ -1,0 +1,148 @@
+{
+  "status": "completed",
+  "protocol": "popqa_transfer_v1",
+  "main_fixed_in_advance": {
+    "p": "ridge",
+    "r": "logistic_l2",
+    "r_label": "R_any"
+  },
+  "popularity_baseline": {
+    "auroc_log_s_pop": 0.6708815206104942,
+    "auprc_log_s_pop": 0.5268005901542673,
+    "accuracy": 0.27398892549239506,
+    "n": 14267
+  },
+  "probes": [
+    {
+      "kind": "p",
+      "estimator": "ridge",
+      "layer": 51,
+      "paper_test": 0.6207919180290329,
+      "check": "exact",
+      "main": true,
+      "spearman_vs_log_s_pop": {
+        "value": 0.4873200787069552,
+        "ci95": [
+          0.47503435076059775,
+          0.49847954402942823
+        ]
+      },
+      "spearman_within_relation_weighted": 0.4809821292595515,
+      "auroc_vs_correct": 0.640396681879035,
+      "auprc_vs_correct": 0.3643648992974468,
+      "bootstrap_vs_popularity": {
+        "auroc_ci95": [
+          0.6304993479556112,
+          0.649600785641095
+        ],
+        "diff_vs_citations_ci95": [
+          -0.04093035471368596,
+          -0.020285112832839777
+        ],
+        "resamples": 2000,
+        "seed": 0
+      },
+      "within_popularity_decile_auroc": [
+        0.6085994418512756,
+        0.5186630650225396,
+        0.5721460436816347,
+        0.5263452760533589,
+        0.5398073713937294,
+        0.6429655602306373,
+        0.6177125689932229,
+        0.6028408638810994,
+        0.5438504071659613,
+        0.40787466724224763
+      ]
+    },
+    {
+      "kind": "r",
+      "estimator": "logistic_l2",
+      "layer": 62,
+      "paper_test": 0.8163492181130957,
+      "check": "exact",
+      "main": true,
+      "label": "R_any",
+      "spearman_vs_log_s_pop": {
+        "value": 0.4539895321982681,
+        "ci95": [
+          0.43971769218416507,
+          0.46711001446546013
+        ]
+      },
+      "spearman_within_relation_weighted": 0.5068754040435904,
+      "auroc_vs_correct": 0.7988656148265095,
+      "auprc_vs_correct": 0.5714871957220073,
+      "bootstrap_vs_popularity": {
+        "auroc_ci95": [
+          0.7914498551387075,
+          0.8062810638919664
+        ],
+        "diff_vs_citations_ci95": [
+          0.11827076867603488,
+          0.1372668350919335
+        ],
+        "resamples": 2000,
+        "seed": 0
+      },
+      "within_popularity_decile_auroc": [
+        0.7381615667679238,
+        0.7453631755275297,
+        0.7285068961509017,
+        0.7294173845010674,
+        0.7597577901864511,
+        0.8081019167835437,
+        0.8014951442744358,
+        0.7436832853908418,
+        0.7323978792649661,
+        0.7181847614936326
+      ]
+    },
+    {
+      "kind": "r",
+      "estimator": "logistic_l2",
+      "layer": 53,
+      "paper_test": 0.9501855976243504,
+      "check": "exact",
+      "main": false,
+      "label": "R_strict",
+      "spearman_vs_log_s_pop": {
+        "value": 0.4391211824430466,
+        "ci95": [
+          0.42637427485836266,
+          0.4514660891727241
+        ]
+      },
+      "spearman_within_relation_weighted": 0.5241659211564298,
+      "auroc_vs_correct": 0.5975762015076431,
+      "auprc_vs_correct": 0.39122328683673335,
+      "bootstrap_vs_popularity": {
+        "auroc_ci95": [
+          0.5875590402215899,
+          0.6074477980233774
+        ],
+        "diff_vs_citations_ci95": [
+          -0.08354921649032918,
+          -0.0626427390493999
+        ],
+        "resamples": 2000,
+        "seed": 0
+      },
+      "within_popularity_decile_auroc": [
+        0.4813933960633227,
+        0.47288242619845294,
+        0.4881777407239656,
+        0.4868057384815591,
+        0.5051125605725105,
+        0.6038320087268194,
+        0.5924124921400126,
+        0.5882796883778239,
+        0.5698308081261586,
+        0.4797071731779265
+      ]
+    }
+  ],
+  "predictions_csv": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-transfer-main-20261105/transfer/predictions_popqa.csv",
+  "predictions_sha256": "1a82ca70ab2900f73732c5d6209c22b2817bea44659b7c426d571a8c2831ca5a",
+  "note": "P is compared with log1p(s_pop) by rank only (different scale from citations); appendix rows are not used for selection"
+}

@@ -25,12 +25,13 @@
     - `tests/test_stages.py::test_flexible_gpu_checks_actual_type_and_memory`
     - `tests/test_stages.py::test_batch_candidates_check_every_partition`
     - `tests/test_workflow_checks.py::test_training_wrapper_stops_before_training_on_bad_artifact`
-    - `tests/test_workflow_checks.py::test_real_full_and_training_wrappers_with_local_tiny_model`- **Results.** `release/build_release.py` (lists in `runs.txt`, `artifacts.txt`): every file of the 35 runs and of
+    - `tests/test_workflow_checks.py::test_real_full_and_training_wrappers_with_local_tiny_model`
+- **Results.** `release/build_release.py` (lists in `runs.txt`, `artifacts.txt`): every file of the 40 runs and of
   the paper hidden-state artifact goes to the HF dataset unchanged (hard-linked staging, then
   `release/upload_hf.py`). The repository copy keeps each run's small files and its frozen fits; files under
   `grid/fits/`, `probes/checkpoints/`, `probes/evaluation/`, per-layer engine fits, `*.h5`, `telemetry.jsonl` and
   any file over 20 MB stay on HF only, except the frozen (selected) fits, which are copied without their
-  resume checkpoints (`epoch-*.pt`). `data/MANIFEST.tsv` lists all 21,380 HF files with sha256.
+  resume checkpoints (`epoch-*.pt`). `data/MANIFEST.tsv` lists all HF files with sha256 (21,441 after the 2026-12-16 addition below).
 - **Checks at assembly time (2026-12-16).** `scripts/verify.py`: 190 checks, 0 failures. `pytest`: 203 passed
   (CPU env `requirements.txt`). Repository copies re-hashed against the originals. No file over 20 MB; no
   credentials found by a pattern scan.
@@ -41,3 +42,8 @@
   (max |diff| 4e-16 for logistic, 2e-6 for Ridge, which ran in float32).
 - **Level 2 spot check.** `qwen32-popqa-t-ols` re-run from this repository's code (freeze → selection → test):
   same frozen layer and candidate table, identical test metrics, and a byte-identical `predictions_T_popqa.csv`.
+- **Addition (2026-12-16).** Five more runs: direct self-assessment T evaluation on papers and PopQA
+  (`qwen32-t-eval-20261105`, `qwen32-popqa-t-eval-20261105` with its input `qwen32-popqa-transfer-main-20261105`),
+  the three-prompt comparison `qwen32-t-variants-20261112`, and the shuffled-label null
+  `qwen32-r-shuffle-null-20261105`. `scripts/verify.py` now runs 280 checks (0 failures); uploaded to the
+  (public) HF dataset with `--allow-public`.

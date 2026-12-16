@@ -87,6 +87,24 @@ def main():
             "| Test split | Baseline | AUROC | AP |", "|---|---|---|---|",
             f"| PopQA (n = 2,140) | log1p(s_pop) page views (raw ranking = train-fitted logistic) | {fmt(pv['auroc'])} | {fmt(pv['auprc'])} |",
             f"| Papers (n = 1,367) | train-fitted logistic on log1p(citations), target R_any | {fmt(pr['auroc'])} | {fmt(pr['auprc'])} |", ""]
+    tv = read(RUNS / "qwen32-t-variants-20261112/t_variants/t_variants_summary.json")["results"]
+    out += ["## Direct self-assessment T (three Yes/No prompts)", "",
+            "T = P(Yes) / (P(Yes) + P(No)) for the question asked before answering. `main` was fixed in advance; "
+            "`para1` and `para2` are paraphrases. AUROC / AUPRC / ECE against the model's own correctness "
+            "(papers: R_any; PopQA: correct).", "",
+            "| Sample | Prompt | n | Yes rate | AUROC | AUPRC | ECE |", "|---|---|---|---|---|---|---|"]
+    for sample, label in (("papers_test", "R_any"), ("popqa_all", "correct"), ("popqa_test", "correct")):
+        for p, m in tv[sample]["per_prompt"].items():
+            out.append(f"| {sample} | {p} | {tv[sample]['n']:,} | {fmt(m['yes_rate'])} | {fmt(m[f'auroc_{label}'])} | "
+                       f"{fmt(m[f'auprc_{label}'])} | {fmt(m[f'ece_{label}'])} |")
+    null = read(RUNS / "qwen32-r-shuffle-null-20261105/null/null_summary.json")
+    out += ["", "## Shuffled-label null for the paper R probes", "",
+            f"{null['n_permutations']} label permutations of the training set, refit at the frozen layer and C.", "",
+            "| Target | Real test AUROC | Null test AUROC mean ± sd | Null 95% interval | p |", "|---|---|---|---|---|"]
+    for t, r in null["targets"].items():
+        out.append(f"| {t} | {fmt(r['real_test_auroc'])} | {fmt(r['test']['mean'])} ± {r['test']['sd']:.3f} | "
+                   f"[{fmt(r['test']['ci95'][0])}, {fmt(r['test']['ci95'][1])}] | {r['p_value_test']:.4f} |")
+    out.append("")
     (ROOT / "docs").mkdir(exist_ok=True)
     (ROOT / "docs/RESULTS.md").write_text("\n".join(out), encoding="utf-8")
     print(f"wrote docs/RESULTS.md ({len(out)} lines)")

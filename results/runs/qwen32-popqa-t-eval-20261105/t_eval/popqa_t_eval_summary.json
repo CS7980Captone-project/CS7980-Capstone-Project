@@ -1,0 +1,403 @@
+{
+  "status": "completed",
+  "protocol": "popqa_t_eval_v1",
+  "n": 14267,
+  "accuracy": 0.27398892549239506,
+  "main": {
+    "T": "T_main",
+    "label": "correct",
+    "r_transfer": "r_logistic_l2_R_any"
+  },
+  "inputs": {
+    "t_popqa_scores_sha256": "08be82fed0ac369c888a5524789008a15d33c4e6b66bc778f84a0cba1a3949ff",
+    "transfer_predictions_sha256": "1a82ca70ab2900f73732c5d6209c22b2817bea44659b7c426d571a8c2831ca5a"
+  },
+  "T_main": {
+    "auroc": 0.7701921627826646,
+    "auprc": 0.6123834208557606,
+    "ece": 0.7088207716642155,
+    "spearman_vs_log_s_pop": 0.4041566345769697,
+    "bootstrap_vs_log_s_pop": {
+      "auroc_ci95": [
+        0.7616096106266389,
+        0.77940912786279
+      ],
+      "diff_ci95": [
+        0.08786473246946803,
+        0.11100724182287668
+      ],
+      "resamples": 1000,
+      "seed": 0
+    }
+  },
+  "s_pop_only": {
+    "auroc": 0.6708815206104942,
+    "auprc": 0.5268005901542673
+  },
+  "r_transfer_main": {
+    "auroc": 0.7988656148265095,
+    "auprc": 0.5714871957220073,
+    "bootstrap_vs_T_main": {
+      "auroc_ci95": [
+        0.7914498551387075,
+        0.8063538996814894
+      ],
+      "diff_ci95": [
+        0.02087183843202954,
+        0.03595831537321074
+      ],
+      "resamples": 1000,
+      "seed": 0
+    }
+  },
+  "within_relation": {
+    "T_main": {
+      "author": {
+        "n": 1514,
+        "positives": 338,
+        "auroc": 0.8647154127923359
+      },
+      "capital": {
+        "n": 645,
+        "positives": 531,
+        "auroc": 0.8239501767601678
+      },
+      "capital of": {
+        "n": 363,
+        "positives": 214,
+        "auroc": 0.7894530514959543
+      },
+      "color": {
+        "n": 34,
+        "positives": 21,
+        "auroc": 0.6703296703296703
+      },
+      "composer": {
+        "n": 978,
+        "positives": 174,
+        "auroc": 0.758073854863613
+      },
+      "country": {
+        "n": 838,
+        "positives": 601,
+        "auroc": 0.6786860155717966
+      },
+      "director": {
+        "n": 1999,
+        "positives": 294,
+        "auroc": 0.8657280507510923
+      },
+      "father": {
+        "n": 570,
+        "positives": 216,
+        "auroc": 0.7723307700355723
+      },
+      "genre": {
+        "n": 1619,
+        "positives": 395,
+        "auroc": 0.6744715396707206
+      },
+      "mother": {
+        "n": 187,
+        "positives": 58,
+        "auroc": 0.8176958032611601
+      },
+      "occupation": {
+        "n": 532,
+        "positives": 206,
+        "auroc": 0.7324289713502888
+      },
+      "place of birth": {
+        "n": 584,
+        "positives": 110,
+        "auroc": 0.6217874952052167
+      },
+      "producer": {
+        "n": 1520,
+        "positives": 115,
+        "auroc": 0.7966981278044252
+      },
+      "religion": {
+        "n": 338,
+        "positives": 75,
+        "auroc": 0.6952598225602028
+      },
+      "screenwriter": {
+        "n": 1999,
+        "positives": 229,
+        "auroc": 0.83290775417561
+      },
+      "sport": {
+        "n": 547,
+        "positives": 332,
+        "auroc": 0.5663491173998318
+      }
+    },
+    "r_transfer_main": {
+      "author": {
+        "n": 1514,
+        "positives": 338,
+        "auroc": 0.8905929235599566
+      },
+      "capital": {
+        "n": 645,
+        "positives": 531,
+        "auroc": 0.8037466547725245
+      },
+      "capital of": {
+        "n": 363,
+        "positives": 214,
+        "auroc": 0.7377375650755817
+      },
+      "color": {
+        "n": 34,
+        "positives": 21,
+        "auroc": 0.7545787545787546
+      },
+      "composer": {
+        "n": 978,
+        "positives": 174,
+        "auroc": 0.8679554812146165
+      },
+      "country": {
+        "n": 838,
+        "positives": 601,
+        "auroc": 0.7028194921263435
+      },
+      "director": {
+        "n": 1999,
+        "positives": 294,
+        "auroc": 0.8840036307778243
+      },
+      "father": {
+        "n": 570,
+        "positives": 216,
+        "auroc": 0.7935172107135384
+      },
+      "genre": {
+        "n": 1619,
+        "positives": 395,
+        "auroc": 0.6885548523206751
+      },
+      "mother": {
+        "n": 187,
+        "positives": 58,
+        "auroc": 0.8434910451750869
+      },
+      "occupation": {
+        "n": 532,
+        "positives": 206,
+        "auroc": 0.6830960748108881
+      },
+      "place of birth": {
+        "n": 584,
+        "positives": 110,
+        "auroc": 0.7126390487149981
+      },
+      "producer": {
+        "n": 1520,
+        "positives": 115,
+        "auroc": 0.8462788178864304
+      },
+      "religion": {
+        "n": 338,
+        "positives": 75,
+        "auroc": 0.7497591888466413
+      },
+      "screenwriter": {
+        "n": 1999,
+        "positives": 229,
+        "auroc": 0.8902511533811955
+      },
+      "sport": {
+        "n": 547,
+        "positives": 332,
+        "auroc": 0.7418184365368451
+      }
+    }
+  },
+  "within_s_pop_decile": {
+    "T_main": {
+      "1": {
+        "n": 1399,
+        "positives": 409,
+        "auroc": 0.6882294830950088
+      },
+      "2": {
+        "n": 1448,
+        "positives": 235,
+        "auroc": 0.7049043167108102
+      },
+      "3": {
+        "n": 1432,
+        "positives": 203,
+        "auroc": 0.7159571440596103
+      },
+      "4": {
+        "n": 1426,
+        "positives": 209,
+        "auroc": 0.6768585391168966
+      },
+      "5": {
+        "n": 1426,
+        "positives": 204,
+        "auroc": 0.7342250730079266
+      },
+      "6": {
+        "n": 1429,
+        "positives": 279,
+        "auroc": 0.776139940782297
+      },
+      "7": {
+        "n": 1426,
+        "positives": 325,
+        "auroc": 0.7510668622930203
+      },
+      "8": {
+        "n": 1426,
+        "positives": 407,
+        "auroc": 0.7134638430026065
+      },
+      "9": {
+        "n": 1428,
+        "positives": 621,
+        "auroc": 0.7268366367552834
+      },
+      "10": {
+        "n": 1427,
+        "positives": 1017,
+        "auroc": 0.7373228289805022
+      }
+    },
+    "r_transfer_main": {
+      "1": {
+        "n": 1399,
+        "positives": 409,
+        "auroc": 0.7381615667679238
+      },
+      "2": {
+        "n": 1448,
+        "positives": 235,
+        "auroc": 0.7453631755275297
+      },
+      "3": {
+        "n": 1432,
+        "positives": 203,
+        "auroc": 0.7285068961509017
+      },
+      "4": {
+        "n": 1426,
+        "positives": 209,
+        "auroc": 0.7294173845010674
+      },
+      "5": {
+        "n": 1426,
+        "positives": 204,
+        "auroc": 0.7597577901864511
+      },
+      "6": {
+        "n": 1429,
+        "positives": 279,
+        "auroc": 0.8081019167835437
+      },
+      "7": {
+        "n": 1426,
+        "positives": 325,
+        "auroc": 0.8014951442744358
+      },
+      "8": {
+        "n": 1426,
+        "positives": 407,
+        "auroc": 0.7436832853908418
+      },
+      "9": {
+        "n": 1428,
+        "positives": 621,
+        "auroc": 0.7323978792649661
+      },
+      "10": {
+        "n": 1427,
+        "positives": 1017,
+        "auroc": 0.7181847614936326
+      }
+    }
+  },
+  "calibration": [
+    {
+      "bin": 3,
+      "low": 0.30000000000000004,
+      "high": 0.4,
+      "n": 2,
+      "mean_T": 0.3758736651326915,
+      "accuracy": 0.5
+    },
+    {
+      "bin": 4,
+      "low": 0.4,
+      "high": 0.5,
+      "n": 6,
+      "mean_T": 0.4649297547078133,
+      "accuracy": 0.3333333333333333
+    },
+    {
+      "bin": 5,
+      "low": 0.5,
+      "high": 0.6000000000000001,
+      "n": 16,
+      "mean_T": 0.5548135379705611,
+      "accuracy": 0.0625
+    },
+    {
+      "bin": 6,
+      "low": 0.6000000000000001,
+      "high": 0.7000000000000001,
+      "n": 28,
+      "mean_T": 0.6616968572190122,
+      "accuracy": 0.14285714285714285
+    },
+    {
+      "bin": 7,
+      "low": 0.7000000000000001,
+      "high": 0.8,
+      "n": 94,
+      "mean_T": 0.7553127911487679,
+      "accuracy": 0.13829787234042554
+    },
+    {
+      "bin": 8,
+      "low": 0.8,
+      "high": 0.9,
+      "n": 337,
+      "mean_T": 0.8657174511515947,
+      "accuracy": 0.09495548961424333
+    },
+    {
+      "bin": 9,
+      "low": 0.9,
+      "high": 1.0,
+      "n": 13784,
+      "mean_T": 0.9886504212216809,
+      "accuracy": 0.2797446314567615
+    }
+  ],
+  "variant_sensitivity": [
+    {
+      "variant": "main",
+      "auroc": 0.7701921627826646,
+      "auprc": 0.6123834208557606,
+      "main": true
+    },
+    {
+      "variant": "para1",
+      "auroc": 0.6764590267551855,
+      "auprc": 0.5074860393093268,
+      "main": false
+    },
+    {
+      "variant": "para2",
+      "auroc": 0.7760031496621512,
+      "auprc": 0.6160470068739454,
+      "main": false
+    }
+  ]
+}

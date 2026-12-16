@@ -1,0 +1,18 @@
+{
+  "status": "completed",
+  "protocol": "popqa_transfer_v1",
+  "main_fixed_in_advance": {
+    "p": "ridge",
+    "r": "logistic_l2",
+    "r_label": "R_any"
+  },
+  "popularity_baseline": {
+    "auroc_log_s_pop": 0.6708815206104942,
+    "auprc_log_s_pop": 0.5268005901542673,
+    "accuracy": 0.27398892549239506,
+    "n": 14267
+  },
+  "predictions_csv": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-transfer-main-20261105/transfer/predictions_popqa.csv",
+  "predictions_sha256": "1a82ca70ab2900f73732c5d6209c22b2817bea44659b7c426d571a8c2831ca5a",
+  "note": "P is compared with log1p(s_pop) by rank only (different scale from citations); appendix rows are not used for selection"
+}

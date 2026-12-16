@@ -1,0 +1,53 @@
+grouping,score,group,n,positives,auroc
+within_relation,T_main,author,1514,338,0.8647154127923359
+within_relation,T_main,capital,645,531,0.8239501767601678
+within_relation,T_main,capital of,363,214,0.7894530514959543
+within_relation,T_main,color,34,21,0.6703296703296703
+within_relation,T_main,composer,978,174,0.758073854863613
+within_relation,T_main,country,838,601,0.6786860155717966
+within_relation,T_main,director,1999,294,0.8657280507510923
+within_relation,T_main,father,570,216,0.7723307700355723
+within_relation,T_main,genre,1619,395,0.6744715396707206
+within_relation,T_main,mother,187,58,0.8176958032611601
+within_relation,T_main,occupation,532,206,0.7324289713502888
+within_relation,T_main,place of birth,584,110,0.6217874952052167
+within_relation,T_main,producer,1520,115,0.7966981278044252
+within_relation,T_main,religion,338,75,0.6952598225602028
+within_relation,T_main,screenwriter,1999,229,0.83290775417561
+within_relation,T_main,sport,547,332,0.5663491173998318
+within_relation,r_transfer_main,author,1514,338,0.8905929235599566
+within_relation,r_transfer_main,capital,645,531,0.8037466547725245
+within_relation,r_transfer_main,capital of,363,214,0.7377375650755817
+within_relation,r_transfer_main,color,34,21,0.7545787545787546
+within_relation,r_transfer_main,composer,978,174,0.8679554812146165
+within_relation,r_transfer_main,country,838,601,0.7028194921263435
+within_relation,r_transfer_main,director,1999,294,0.8840036307778243
+within_relation,r_transfer_main,father,570,216,0.7935172107135384
+within_relation,r_transfer_main,genre,1619,395,0.6885548523206751
+within_relation,r_transfer_main,mother,187,58,0.8434910451750869
+within_relation,r_transfer_main,occupation,532,206,0.6830960748108881
+within_relation,r_transfer_main,place of birth,584,110,0.7126390487149981
+within_relation,r_transfer_main,producer,1520,115,0.8462788178864304
+within_relation,r_transfer_main,religion,338,75,0.7497591888466413
+within_relation,r_transfer_main,screenwriter,1999,229,0.8902511533811955
+within_relation,r_transfer_main,sport,547,332,0.7418184365368451
+within_s_pop_decile,T_main,1,1399,409,0.6882294830950088
+within_s_pop_decile,T_main,2,1448,235,0.7049043167108102
+within_s_pop_decile,T_main,3,1432,203,0.7159571440596103
+within_s_pop_decile,T_main,4,1426,209,0.6768585391168966
+within_s_pop_decile,T_main,5,1426,204,0.7342250730079266
+within_s_pop_decile,T_main,6,1429,279,0.776139940782297
+within_s_pop_decile,T_main,7,1426,325,0.7510668622930203
+within_s_pop_decile,T_main,8,1426,407,0.7134638430026065
+within_s_pop_decile,T_main,9,1428,621,0.7268366367552834
+within_s_pop_decile,T_main,10,1427,1017,0.7373228289805022
+within_s_pop_decile,r_transfer_main,1,1399,409,0.7381615667679238
+within_s_pop_decile,r_transfer_main,2,1448,235,0.7453631755275297
+within_s_pop_decile,r_transfer_main,3,1432,203,0.7285068961509017
+within_s_pop_decile,r_transfer_main,4,1426,209,0.7294173845010674
+within_s_pop_decile,r_transfer_main,5,1426,204,0.7597577901864511
+within_s_pop_decile,r_transfer_main,6,1429,279,0.8081019167835437
+within_s_pop_decile,r_transfer_main,7,1426,325,0.8014951442744358
+within_s_pop_decile,r_transfer_main,8,1426,407,0.7436832853908418
+within_s_pop_decile,r_transfer_main,9,1428,621,0.7323978792649661
+within_s_pop_decile,r_transfer_main,10,1427,1017,0.7181847614936326

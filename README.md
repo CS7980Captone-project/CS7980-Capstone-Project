@@ -38,11 +38,16 @@ Cross-domain transfer (compare within a column):
 The knowledge signal carries over between domains; the prevalence direction mostly does not. MLP and XGBoost
 never beat the linear probes in-domain, and no estimator beats them in both transfer directions.
 
+Asked directly ("Do you know …? Answer Yes or No"), the model's own T ranks its correctness less well than the
+R probe (AUROC 0.744 on papers, 0.773 on PopQA test) and is badly calibrated with the pre-registered wording
+(it says Yes to over 99% of questions); two paraphrases rank similarly but calibrate very differently.
+A shuffled-label null puts the paper R probe far above chance (null test AUROC 0.48 ± 0.06, p = 0.0099).
+
 ## Replication levels
 
 | Level | Starts from | Reproduces | Needs |
 |---|---|---|---|
-| **1** | saved predictions in `results/` | every number in this README and in `docs/RESULTS.md` (except PopQA→papers) | CPU, minutes, this repo only |
+| **1** | saved predictions in `results/` | every number in this README and in `docs/RESULTS.md` (except PopQA→papers and the shuffled-null refits) | CPU, minutes, this repo only |
 | **2** | released hidden states (HF) | probe training, layer selection, test evaluation, all four transfer cells | CPU; 1.5–40 core-hours per grid, about 217 core-hours for all 24 (measured) |
 | **3** | PopQA + paper sample + model weights | answers, scoring, self-assessment, hidden-state extraction, then level 2 | one GPU that holds Qwen3-32B in bf16 (the runs used an NVIDIA RTX PRO 6000 Blackwell Server Edition) |
 
@@ -82,7 +87,7 @@ Compare the new `grid/selection.json` and `grid/predictions_*.csv` with `results
    Qwen3-32B weights via `scripts/prepare_model_cache.py` (revision `9216db5781bf21249d130ec9da846c4624c16137`).
 2. GPU environment: `configs/requirements-gpu-cu128.txt` (install torch from the CUDA 12.8 wheel index,
    `--extra-index-url https://download.pytorch.org/whl/cu128`).
-3. Rebuild the 35 runs in the order of [docs/RUNS.md](docs/RUNS.md), which lists each run's config, stages and inputs.
+3. Rebuild the 40 runs in the order of [docs/RUNS.md](docs/RUNS.md), which lists each run's config, stages and inputs.
    Each released run's `config.json` is its exact frozen configuration.
 
 Generation and extraction run in bf16 on a GPU, so regenerated answers and hidden states can differ slightly from the

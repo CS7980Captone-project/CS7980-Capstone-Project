@@ -1,0 +1,68 @@
+{
+  "status": "completed",
+  "protocol": "t_eval_v1",
+  "n_test": 1367,
+  "main": {
+    "T": "T_main",
+    "label": "R_any",
+    "r_probe": "logistic_l2"
+  },
+  "t_probes": {
+    "ridge": {
+      "layer": 49,
+      "candidate": "a5",
+      "test_r2": {
+        "mean": 0.9266513050399299,
+        "sd": 0.0
+      },
+      "test_spearman": {
+        "mean": 0.953764183202074,
+        "sd": 0.0
+      },
+      "auroc_vs_R_any": 0.7455408977494503,
+      "auprc_vs_R_any": 0.2997044258590416
+    },
+    "ols": {
+      "layer": 48,
+      "candidate": "ols",
+      "test_r2": {
+        "mean": 0.7054192143037399,
+        "sd": 0.0
+      },
+      "test_spearman": {
+        "mean": 0.8538954190837929,
+        "sd": 0.0
+      },
+      "auroc_vs_R_any": 0.7116158996022629,
+      "auprc_vs_R_any": 0.26613392755303783
+    },
+    "mlp": {
+      "layer": 48,
+      "candidate": "c01",
+      "test_r2": {
+        "mean": 0.8955369606801522,
+        "sd": 0.0011724066181337033
+      },
+      "test_spearman": {
+        "mean": 0.9367140443319678,
+        "sd": 0.0009045609701612129
+      },
+      "auroc_vs_R_any": 0.7391733985523358,
+      "auprc_vs_R_any": 0.3005079441913492
+    },
+    "xgboost": {
+      "layer": 48,
+      "candidate": "raw_d3_lr0.05",
+      "test_r2": {
+        "mean": 0.9008440018079535,
+        "sd": 0.0008878778925304013
+      },
+      "test_spearman": {
+        "mean": 0.9372444987687313,
+        "sd": 0.0005535169442673644
+      },
+      "auroc_vs_R_any": 0.7544776303762445,
+      "auprc_vs_R_any": 0.2985081188179194
+    }
+  }
+}

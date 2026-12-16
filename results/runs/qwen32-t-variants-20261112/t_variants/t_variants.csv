@@ -1,0 +1,82 @@
+sample,what,metric,value
+papers_test,main,yes_rate,0.991953182150695
+papers_test,main,auroc_R_any,0.7436572049704785
+papers_test,main,auprc_R_any,0.2918889877528574
+papers_test,main,ece_R_any,0.8753035379693893
+papers_test,main,auroc_R_strict,0.8705642167780252
+papers_test,main,auprc_R_strict,0.252403321515251
+papers_test,main,ece_R_strict,0.9565032453578313
+papers_test,main,spearman_recall,0.25036267547766883
+papers_test,para1,yes_rate,0.19897585954645208
+papers_test,para1,auroc_R_any,0.7266422095407495
+papers_test,para1,auprc_R_any,0.27658008938250445
+papers_test,para1,ece_R_any,0.24602386848179683
+papers_test,para1,auroc_R_strict,0.8260950259836675
+papers_test,para1,auprc_R_strict,0.31403682553917717
+papers_test,para1,ece_R_strict,0.32722357587023865
+papers_test,para1,spearman_recall,0.23391732739980328
+papers_test,para2,yes_rate,0.49451353328456477
+papers_test,para2,auroc_R_any,0.7339793473158922
+papers_test,para2,auprc_R_any,0.27753984529709486
+papers_test,para2,ece_R_any,0.4033984114119935
+papers_test,para2,auroc_R_strict,0.8354120267260579
+papers_test,para2,auprc_R_strict,0.25871939378702435
+papers_test,para2,ece_R_strict,0.4845981188004353
+papers_test,para2,spearman_recall,0.24099595316833353
+papers_test,main−para1,spearman_rank_agreement,0.8170402704674528
+papers_test,main−para1,auroc_diff_R_any_ci95,"[-0.011910877071094972, 0.04623788867771784]"
+papers_test,main−para1,auroc_diff_R_any,0.017014995429728952
+papers_test,main−para1,auroc_diff_R_strict_ci95,"[0.0035112213264117073, 0.09576426605248338]"
+papers_test,main−para1,auroc_diff_R_strict,0.04446919079435774
+papers_test,main−para2,spearman_rank_agreement,0.8132419704834077
+papers_test,main−para2,auroc_diff_R_any_ci95,"[-0.017336916640656657, 0.039422231856349806]"
+papers_test,main−para2,auroc_diff_R_any,0.009677857654586286
+papers_test,main−para2,auroc_diff_R_strict_ci95,"[-0.013177845178684066, 0.10037025324365931]"
+papers_test,main−para2,auroc_diff_R_strict,0.03515219005196735
+papers_test,para1−para2,spearman_rank_agreement,0.8041543432205204
+papers_test,para1−para2,auroc_diff_R_any_ci95,"[-0.039957059493178605, 0.025169152227292168]"
+papers_test,para1−para2,auroc_diff_R_any,-0.007337137775142666
+papers_test,para1−para2,auroc_diff_R_strict_ci95,"[-0.054174875792359106, 0.035454084570512905]"
+papers_test,para1−para2,auroc_diff_R_strict,-0.009317000742390391
+popqa_all,main,yes_rate,0.9994392654377234
+popqa_all,main,auroc_correct,0.7701921627826646
+popqa_all,main,auprc_correct,0.6123834208557606
+popqa_all,main,ece_correct,0.7088207716642155
+popqa_all,para1,yes_rate,0.4309946029298381
+popqa_all,para1,auroc_correct,0.6764590267551855
+popqa_all,para1,auprc_correct,0.5074860393093268
+popqa_all,para1,ece_correct,0.21449836406817327
+popqa_all,para2,yes_rate,0.6844466250788533
+popqa_all,para2,auroc_correct,0.7760031496621512
+popqa_all,para2,auprc_correct,0.6160470068739454
+popqa_all,para2,ece_correct,0.4059525758585484
+popqa_all,main−para1,spearman_rank_agreement,0.726200876249185
+popqa_all,main−para1,auroc_diff_correct_ci95,"[0.08553114056879009, 0.10160079575778906]"
+popqa_all,main−para1,auroc_diff_correct,0.09373313602747901
+popqa_all,main−para2,spearman_rank_agreement,0.9400109352125592
+popqa_all,main−para2,auroc_diff_correct_ci95,"[-0.009463504830993374, -0.0018422227048546876]"
+popqa_all,main−para2,auroc_diff_correct,-0.005810986879486668
+popqa_all,para1−para2,spearman_rank_agreement,0.7236703208760003
+popqa_all,para1−para2,auroc_diff_correct_ci95,"[-0.10789027948817936, -0.0916117509806715]"
+popqa_all,para1−para2,auroc_diff_correct,-0.09954412290696568
+popqa_test,main,yes_rate,0.9985981308411215
+popqa_test,main,auroc_correct,0.7734950632259662
+popqa_test,main,auprc_correct,0.5865183144791671
+popqa_test,main,ece_correct,0.7340329323480873
+popqa_test,para1,yes_rate,0.4182242990654206
+popqa_test,para1,auroc_correct,0.6661124933014684
+popqa_test,para1,auprc_correct,0.46002157673771493
+popqa_test,para1,ece_correct,0.22560446294623188
+popqa_test,para2,yes_rate,0.6747663551401869
+popqa_test,para2,auroc_correct,0.7731267169547862
+popqa_test,para2,auprc_correct,0.5729843782991348
+popqa_test,para2,ece_correct,0.4254026729825995
+popqa_test,main−para1,spearman_rank_agreement,0.7183103160324422
+popqa_test,main−para1,auroc_diff_correct_ci95,"[0.0876795594008915, 0.12782877127654838]"
+popqa_test,main−para1,auroc_diff_correct,0.1073825699244978
+popqa_test,main−para2,spearman_rank_agreement,0.9374711975290951
+popqa_test,main−para2,auroc_diff_correct_ci95,"[-0.008691082248444152, 0.009876261190021732]"
+popqa_test,main−para2,auroc_diff_correct,0.00036834627117998675
+popqa_test,para1−para2,spearman_rank_agreement,0.719503607903519
+popqa_test,para1−para2,auroc_diff_correct_ci95,"[-0.12690562325482596, -0.08667239129345887]"
+popqa_test,para1−para2,auroc_diff_correct,-0.10701422365331781

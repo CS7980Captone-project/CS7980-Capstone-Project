@@ -1,0 +1,54 @@
+{
+  "dataset": {
+    "path": "/home/liu_ziqu_neu/prevalence-guided-rag/.aicr/checkouts/19b9a036fa8848b06a0eda0d64aa27019ceedb78/data/eval_sample_9108.csv.gz",
+    "expected_count": 9108,
+    "limit": null
+  },
+  "split": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15,
+    "seed": 42
+  },
+  "model": {
+    "dtype": "bfloat16",
+    "device_map": "cuda:0",
+    "attention_backend": "sdpa",
+    "require_single_gpu": true,
+    "local_files_only": true,
+    "trust_remote_code": false,
+    "name_or_path": "Qwen/Qwen3-32B",
+    "revision": "9216db5781bf21249d130ec9da846c4624c16137",
+    "adapter": "hf_causal"
+  },
+  "extraction": {
+    "layers": "all",
+    "batch_size": 1,
+    "max_prompt_tokens": 512,
+    "storage_dtype": "float16",
+    "output": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/artifacts/qwen32-full-9108-20261029/hidden_states.h5",
+    "plan": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/artifacts/qwen32-full-9108-20261029/hidden_states.plan.json"
+  },
+  "probe": {
+    "alphas": [
+      0.01,
+      0.1,
+      1.0,
+      10.0,
+      100.0,
+      1000.0,
+      10000.0
+    ],
+    "protocol": "fixed_holdout_v1",
+    "output": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-t-eval-20261105/probes"
+  },
+  "sharding": {
+    "count": 1
+  },
+  "popqa_t_eval": {
+    "protocol": "popqa_t_eval_v1",
+    "t_popqa_scores": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-self-assess-fp32-20261105/t/t_popqa_scores.tsv.gz",
+    "transfer_predictions": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-transfer-main-20261105/transfer/predictions_popqa.csv",
+    "output": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-t-eval-20261105/t_eval"
+  }
+}

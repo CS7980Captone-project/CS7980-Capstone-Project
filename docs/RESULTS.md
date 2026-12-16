@@ -60,3 +60,28 @@ Each cell scores the probe on a fixed test split against that split's own target
 |---|---|---|---|
 | PopQA (n = 2,140) | log1p(s_pop) page views (raw ranking = train-fitted logistic) | 0.653 | 0.472 |
 | Papers (n = 1,367) | train-fitted logistic on log1p(citations), target R_any | 0.743 | 0.252 |
+
+## Direct self-assessment T (three Yes/No prompts)
+
+T = P(Yes) / (P(Yes) + P(No)) for the question asked before answering. `main` was fixed in advance; `para1` and `para2` are paraphrases. AUROC / AUPRC / ECE against the model's own correctness (papers: R_any; PopQA: correct).
+
+| Sample | Prompt | n | Yes rate | AUROC | AUPRC | ECE |
+|---|---|---|---|---|---|---|
+| papers_test | main | 1,367 | 0.992 | 0.744 | 0.292 | 0.875 |
+| papers_test | para1 | 1,367 | 0.199 | 0.727 | 0.277 | 0.246 |
+| papers_test | para2 | 1,367 | 0.495 | 0.734 | 0.278 | 0.403 |
+| popqa_all | main | 14,267 | 0.999 | 0.770 | 0.612 | 0.709 |
+| popqa_all | para1 | 14,267 | 0.431 | 0.676 | 0.507 | 0.214 |
+| popqa_all | para2 | 14,267 | 0.684 | 0.776 | 0.616 | 0.406 |
+| popqa_test | main | 2,140 | 0.999 | 0.773 | 0.587 | 0.734 |
+| popqa_test | para1 | 2,140 | 0.418 | 0.666 | 0.460 | 0.226 |
+| popqa_test | para2 | 2,140 | 0.675 | 0.773 | 0.573 | 0.425 |
+
+## Shuffled-label null for the paper R probes
+
+100 label permutations of the training set, refit at the frozen layer and C.
+
+| Target | Real test AUROC | Null test AUROC mean ± sd | Null 95% interval | p |
+|---|---|---|---|---|
+| R_any | 0.816 | 0.484 ± 0.060 | [0.364, 0.576] | 0.0099 |
+| R_strict | 0.950 | 0.484 ± 0.252 | [0.141, 0.873] | 0.0099 |

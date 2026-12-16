@@ -1,0 +1,12 @@
+# Plan 2 Part 1 main result only (fixed in advance): frozen P Ridge and R L2 logistic applied unchanged to PopQA.
+# The full run (qwen32_popqa_transfer.yaml, all 8 probes) comes later and must reproduce these numbers exactly.
+extends: qwen32.yaml
+popqa_transfer:
+  protocol: popqa_transfer_v1
+  popqa_run: ${workspace}/runs/qwen32-popqa-full-20261104
+  paper_scored_summary: ${workspace}/runs/qwen32-score-full-v2-20261104/scored/summary.json
+  p_probes:
+    ridge: ${workspace}/runs/qwen32-fixed-ridge-20261029-continue01
+  r_probes:
+    logistic_l2: ${workspace}/runs/qwen32-r-logistic-l2-20261104
+  output: ${run}/transfer
