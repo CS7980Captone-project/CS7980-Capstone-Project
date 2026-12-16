@@ -1,0 +1,51 @@
+{
+  "name": "P_popqa",
+  "family": "P",
+  "trained_on": "popqa",
+  "kind": "ridge",
+  "output": "predicted log1p(s_pop), s_pop = subject's Wikipedia monthly page views  [regression]",
+  "our_layer_0based": 47,
+  "hf_hidden_states_index": 48,
+  "selected_layer": 47,
+  "candidate": "a6",
+  "alpha": 10000.0,
+  "selection_rule": "mean validation R2, then Spearman",
+  "selection_split": "validation",
+  "validation": {
+    "r2": 0.6617100950929136,
+    "spearman": 0.7560492325030042
+  },
+  "scaler": "StandardScaler fitted on the training split only (mean, scale = population std)",
+  "formula": "((x - mean) / scale) @ coefficient + intercept",
+  "test_in_domain": {
+    "r2": 0.6315375865637514,
+    "spearman": 0.7478431203464212,
+    "n": 2140
+  },
+  "transfer": {
+    "cell": "popqa\u2192papers",
+    "metric": "spearman_vs_popularity",
+    "value": 0.5147422275659209
+  },
+  "max_abs_diff_vs_saved": {
+    "frozen_code_path": 1.9073486328125e-06,
+    "exported_float64": 2.171400518946598e-06
+  },
+  "source_run": "qwen32-popqa-p-ridge-20261112",
+  "code_commit": "65cf3b190d06bf6d2bff35de3957b25201cff6c1",
+  "jobs": [
+    {
+      "job_id": "1770947",
+      "status": "stage_completed",
+      "exit_code": 0,
+      "started_utc": "2026-11-12T23:46:05.665801+00:00"
+    },
+    {
+      "job_id": "1774001",
+      "status": "stage_completed",
+      "exit_code": 0,
+      "started_utc": "2026-11-13T04:50:03.424531+00:00"
+    }
+  ],
+  "parameter_file_sha256": "2084dd54ab223fc181a02bdd3ecf0aeed63fbee654c0dc799d6cb5cfdfd1de41"
+}

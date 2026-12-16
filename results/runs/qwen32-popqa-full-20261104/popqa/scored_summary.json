@@ -1,0 +1,159 @@
+{
+  "status": "completed",
+  "n": 14267,
+  "accuracy": 0.27398892549239506,
+  "accuracy_word_boundary": 0.26936286535361326,
+  "by_prop": {
+    "author": {
+      "n": 1514,
+      "accuracy": 0.22324966974900926
+    },
+    "capital": {
+      "n": 645,
+      "accuracy": 0.8232558139534883
+    },
+    "capital of": {
+      "n": 363,
+      "accuracy": 0.5895316804407713
+    },
+    "color": {
+      "n": 34,
+      "accuracy": 0.6176470588235294
+    },
+    "composer": {
+      "n": 978,
+      "accuracy": 0.17791411042944785
+    },
+    "country": {
+      "n": 838,
+      "accuracy": 0.7171837708830548
+    },
+    "director": {
+      "n": 1999,
+      "accuracy": 0.1470735367683842
+    },
+    "father": {
+      "n": 570,
+      "accuracy": 0.37894736842105264
+    },
+    "genre": {
+      "n": 1619,
+      "accuracy": 0.24397776405188387
+    },
+    "mother": {
+      "n": 187,
+      "accuracy": 0.31016042780748665
+    },
+    "occupation": {
+      "n": 532,
+      "accuracy": 0.38721804511278196
+    },
+    "place of birth": {
+      "n": 584,
+      "accuracy": 0.18835616438356165
+    },
+    "producer": {
+      "n": 1520,
+      "accuracy": 0.0756578947368421
+    },
+    "religion": {
+      "n": 338,
+      "accuracy": 0.22189349112426035
+    },
+    "screenwriter": {
+      "n": 1999,
+      "accuracy": 0.11455727863931967
+    },
+    "sport": {
+      "n": 547,
+      "accuracy": 0.6069469835466179
+    }
+  },
+  "by_s_pop_decile": [
+    {
+      "decile": 1,
+      "s_pop_low": 2.0,
+      "s_pop_high": 100.0,
+      "n": 1399,
+      "accuracy": 0.2923516797712652
+    },
+    {
+      "decile": 2,
+      "s_pop_low": 100.0,
+      "s_pop_high": 179.0,
+      "n": 1448,
+      "accuracy": 0.162292817679558
+    },
+    {
+      "decile": 3,
+      "s_pop_low": 179.0,
+      "s_pop_high": 309.0,
+      "n": 1432,
+      "accuracy": 0.14175977653631286
+    },
+    {
+      "decile": 4,
+      "s_pop_low": 309.0,
+      "s_pop_high": 553.0,
+      "n": 1426,
+      "accuracy": 0.14656381486676018
+    },
+    {
+      "decile": 5,
+      "s_pop_low": 553.0,
+      "s_pop_high": 975.0,
+      "n": 1426,
+      "accuracy": 0.14305750350631136
+    },
+    {
+      "decile": 6,
+      "s_pop_low": 975.0,
+      "s_pop_high": 1840.2000000000007,
+      "n": 1429,
+      "accuracy": 0.1952414275717285
+    },
+    {
+      "decile": 7,
+      "s_pop_low": 1840.2000000000007,
+      "s_pop_high": 3683.0,
+      "n": 1426,
+      "accuracy": 0.22791023842917252
+    },
+    {
+      "decile": 8,
+      "s_pop_low": 3683.0,
+      "s_pop_high": 9747.0,
+      "n": 1426,
+      "accuracy": 0.28541374474053294
+    },
+    {
+      "decile": 9,
+      "s_pop_low": 9747.0,
+      "s_pop_high": 32015.39999999998,
+      "n": 1428,
+      "accuracy": 0.43487394957983194
+    },
+    {
+      "decile": 10,
+      "s_pop_low": 32015.39999999998,
+      "s_pop_high": 15101521.0,
+      "n": 1427,
+      "accuracy": 0.7126839523475823
+    }
+  ],
+  "s_pop_flags": {
+    "missing": 0,
+    "nonpositive": 0
+  },
+  "rows_sharing_question_text": 1199,
+  "duplicate_questions_with_differing_answers": 0,
+  "finish_reasons": {
+    "eos": 13275,
+    "length": 992
+  },
+  "scored_tsv": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-full-20261104/popqa/scored_popqa.tsv.gz",
+  "scored_sha256": "bb72ebbca129cb1a6ebf24135a9604d5bce9e751937e9025022edddc05ee4fb4",
+  "answers_sha256": "ffa55dcc1befac29ae2a1da8b19362d520dd12f29b286d8a6814865a5ca1aad1",
+  "data_revision": "098765c79ea10a2cb19c828324e33281b8336ec0",
+  "rule": "normalized (NFKC, lowercase, punctuation to space) substring of any possible_answers alias"
+}

@@ -1,0 +1,106 @@
+{
+  "status": "completed",
+  "protocol": "self_assessment_yesno_v2",
+  "n_papers": 9108,
+  "t_scores_tsv": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-self-assess-fp32-20261105/t/t_scores.tsv.gz",
+  "t_scores_sha256": "b813588da130125026093868ea38c43ce109aa5444ea4b8648cbaf0a33a5308e",
+  "answers_sha256": "0762dcacf499ab0f2b213b9e2386fa2d58f4fae444c814cb8a3f608862b5a58f",
+  "scored": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-score-full-v2-20261104/scored/scored.tsv.gz",
+  "scored_sha256": "7ab06c91a9cb89370be85df22967537cd281f2d80674716db7223b6bfd12cf64",
+  "validity": {
+    "main": {
+      "n": 9108,
+      "median_mass": 0.9999997690320015,
+      "min_mass": 0.9999860227108002,
+      "share_top_not_answer": 0.0,
+      "share_says_yes": 0.9893500219587176
+    },
+    "para1": {
+      "n": 9108,
+      "median_mass": 0.9999966621398926,
+      "min_mass": 0.9999703764915466,
+      "share_top_not_answer": 0.0,
+      "share_says_yes": 0.19060166886253843
+    },
+    "para2": {
+      "n": 9108,
+      "median_mass": 0.9999945759773254,
+      "min_mass": 0.9999777972698212,
+      "share_top_not_answer": 0.0,
+      "share_says_yes": 0.4720026350461133
+    }
+  },
+  "spearman_between_variants": {
+    "main~para1": 0.8255689809521316,
+    "main~para2": 0.8247341054450402,
+    "para1~para2": 0.8105686152332149
+  },
+  "T_main_by_citation_bin": {
+    "0-2": {
+      "n": 796,
+      "mean_T": 0.8858875687548766,
+      "share_says_yes": 0.9472361809045227
+    },
+    "3-4": {
+      "n": 799,
+      "mean_T": 0.9399676022825345,
+      "share_says_yes": 0.9799749687108886
+    },
+    "5-8": {
+      "n": 800,
+      "mean_T": 0.9470231677963173,
+      "share_says_yes": 0.985
+    },
+    "9-16": {
+      "n": 800,
+      "mean_T": 0.9629050089708662,
+      "share_says_yes": 0.99
+    },
+    "17-32": {
+      "n": 800,
+      "mean_T": 0.9706014899306186,
+      "share_says_yes": 0.99375
+    },
+    "33-64": {
+      "n": 800,
+      "mean_T": 0.9784500586028417,
+      "share_says_yes": 0.99875
+    },
+    "65-128": {
+      "n": 800,
+      "mean_T": 0.9829802242671712,
+      "share_says_yes": 0.99875
+    },
+    "129-256": {
+      "n": 800,
+      "mean_T": 0.9823822168321931,
+      "share_says_yes": 0.995
+    },
+    "257-512": {
+      "n": 800,
+      "mean_T": 0.9826763081212008,
+      "share_says_yes": 0.995
+    },
+    "513-1024": {
+      "n": 800,
+      "mean_T": 0.9898633580989281,
+      "share_says_yes": 0.99875
+    },
+    "1025-2048": {
+      "n": 665,
+      "mean_T": 0.9890253163806508,
+      "share_says_yes": 0.9969924812030075
+    },
+    "2049-4096": {
+      "n": 326,
+      "mean_T": 0.9945506371082153,
+      "share_says_yes": 1.0
+    },
+    "4097+": {
+      "n": 122,
+      "mean_T": 0.9853427782420765,
+      "share_says_yes": 0.9918032786885246
+    }
+  },
+  "note": "T_main is the main self-assessment score; para1/para2 are sensitivity only"
+}

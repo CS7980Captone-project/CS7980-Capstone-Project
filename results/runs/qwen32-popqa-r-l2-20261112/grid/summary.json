@@ -1,0 +1,164 @@
+{
+  "status": "completed",
+  "identity_sha256": "f328b406be320682cf6594062408f1b0ca88d436153e15b121ef45f47cae0b64",
+  "estimator": "logistic_l2",
+  "task": "classification",
+  "targets": {
+    "correct": {
+      "selected_layer": 51,
+      "selected_candidate": "C2",
+      "per_seed": [
+        {
+          "seed": 0,
+          "train": {
+            "auroc": 0.9322938528579057,
+            "auprc": 0.8669634240245327,
+            "log_loss": 0.2915184922960721,
+            "brier": 0.08998291807334302,
+            "positive_rate": 0.278261740262341,
+            "n": 9987,
+            "positives": 2779
+          },
+          "validation": {
+            "auroc": 0.906258447128709,
+            "auprc": 0.8089007638325592,
+            "log_loss": 0.33671545397007746,
+            "brier": 0.10663969394394893,
+            "positive_rate": 0.27897196261682244,
+            "n": 2140,
+            "positives": 597
+          },
+          "test": {
+            "auroc": 0.9033169844407266,
+            "auprc": 0.7664910054676155,
+            "log_loss": 0.3309961308578493,
+            "brier": 0.10532500410895076,
+            "positive_rate": 0.24906542056074765,
+            "n": 2140,
+            "positives": 533
+          }
+        }
+      ],
+      "train": {
+        "auroc": {
+          "mean": 0.9322938528579057,
+          "sd": 0.0
+        },
+        "auprc": {
+          "mean": 0.8669634240245327,
+          "sd": 0.0
+        },
+        "log_loss": {
+          "mean": 0.2915184922960721,
+          "sd": 0.0
+        },
+        "brier": {
+          "mean": 0.08998291807334302,
+          "sd": 0.0
+        },
+        "positive_rate": {
+          "mean": 0.278261740262341,
+          "sd": 0.0
+        }
+      },
+      "validation": {
+        "auroc": {
+          "mean": 0.906258447128709,
+          "sd": 0.0
+        },
+        "auprc": {
+          "mean": 0.8089007638325592,
+          "sd": 0.0
+        },
+        "log_loss": {
+          "mean": 0.33671545397007746,
+          "sd": 0.0
+        },
+        "brier": {
+          "mean": 0.10663969394394893,
+          "sd": 0.0
+        },
+        "positive_rate": {
+          "mean": 0.27897196261682244,
+          "sd": 0.0
+        }
+      },
+      "test": {
+        "auroc": {
+          "mean": 0.9033169844407266,
+          "sd": 0.0
+        },
+        "auprc": {
+          "mean": 0.7664910054676155,
+          "sd": 0.0
+        },
+        "log_loss": {
+          "mean": 0.3309961308578493,
+          "sd": 0.0
+        },
+        "brier": {
+          "mean": 0.10532500410895076,
+          "sd": 0.0
+        },
+        "positive_rate": {
+          "mean": 0.24906542056074765,
+          "sd": 0.0
+        }
+      },
+      "comparisons": {
+        "citations_only_logistic": {
+          "train": {
+            "auroc": 0.6699237463152172,
+            "auprc": 0.5350569778337562,
+            "log_loss": 0.5440514001783884,
+            "brier": 0.1778023550315626,
+            "positive_rate": 0.278261740262341,
+            "n": 9987,
+            "positives": 2779
+          },
+          "validation": {
+            "auroc": 0.6920300356828428,
+            "auprc": 0.5419369320997703,
+            "log_loss": 0.5347534641986472,
+            "brier": 0.17474073222256473,
+            "positive_rate": 0.27897196261682244,
+            "n": 2140,
+            "positives": 597
+          },
+          "test": {
+            "auroc": 0.652659390027915,
+            "auprc": 0.47178365280218026,
+            "log_loss": 0.5278891312749556,
+            "brier": 0.171052584574946,
+            "positive_rate": 0.24906542056074765,
+            "n": 2140,
+            "positives": 533
+          }
+        },
+        "shuffled_label_control": {
+          "validation": {
+            "auroc": 0.4680303656975741,
+            "auprc": 0.2779151867573459,
+            "log_loss": 0.6202540488336318,
+            "brier": 0.21108609749652,
+            "positive_rate": 0.27897196261682244,
+            "n": 2140,
+            "positives": 597
+          },
+          "test": {
+            "auroc": 0.4918642757821959,
+            "auprc": 0.2533118993200061,
+            "log_loss": 0.5845068488046972,
+            "brier": 0.195624712355204,
+            "positive_rate": 0.24906542056074765,
+            "n": 2140,
+            "positives": 533
+          }
+        },
+        "citations_feature": "standardized log1p(citation_count), train-fitted, no penalty"
+      },
+      "predictions_csv": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-r-l2-20261112/grid/predictions_correct.csv",
+      "predictions_sha256": "2f2b66b8ca35c01cea677b2d8e0f8354eae261b0c97fa7e27080d52ddc75f910"
+    }
+  }
+}

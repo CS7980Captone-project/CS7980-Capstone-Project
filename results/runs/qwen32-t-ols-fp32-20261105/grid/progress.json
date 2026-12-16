@@ -1,0 +1,14 @@
+{
+  "status": "completed",
+  "phase": "test_evaluated",
+  "estimator": "ols",
+  "task": "regression",
+  "total_fits": 64,
+  "completed_fits": 0,
+  "fitted_now": 0,
+  "resumed": 0,
+  "best_validation": null,
+  "wall_seconds": 3.042565492913127,
+  "eta_seconds": null,
+  "updated_utc": "2026-11-05T18:23:18Z"
+}

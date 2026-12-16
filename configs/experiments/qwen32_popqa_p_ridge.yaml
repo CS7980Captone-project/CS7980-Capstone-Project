@@ -1,0 +1,13 @@
+# STEP 08 reverse transfer, Stage 1: P (log1p s_pop) probe (ridge) trained on PopQA states with the frozen grouped split.
+extends: qwen32.yaml
+probe_grid:
+  protocol: layer_grid_v1
+  source: popqa
+  states: ${workspace}/runs/qwen32-popqa-full-20261104/popqa/popqa_states.h5
+  split_file: ${workspace}/runs/qwen32-popqa-split-20261112/split/popqa_split.json
+  estimator: ridge
+  targets: [prevalence_popqa]
+  layers: all
+  scored: ${workspace}/runs/qwen32-popqa-split-20261112/split/popqa_targets.tsv.gz
+  output: ${run}/grid
+  threads: 8

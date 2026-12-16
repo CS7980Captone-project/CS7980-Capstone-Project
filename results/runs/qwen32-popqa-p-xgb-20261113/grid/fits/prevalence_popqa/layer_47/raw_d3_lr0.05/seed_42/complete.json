@@ -1,0 +1,27 @@
+{
+  "identity_sha256": "ea2de9293c8caa65864bcd0eeb182509506d71711c797acd3fb3fb5526ef2750",
+  "target": "prevalence_popqa",
+  "layer": 47,
+  "candidate": "raw_d3_lr0.05",
+  "seed": 42,
+  "parameter_file": "model.json",
+  "parameter_sha256": "3ad0e0335f62640a85ee953a4bbe78f96439eb8015c2c345ef481b65853e53b9",
+  "best_iteration": 531,
+  "best_score": 1.2961761126434164,
+  "preprocess_sha256": "814dd81e87da101835373a51724c36ca1db1e69fd562dbdbdac827daa683b824",
+  "input_dimension": 5120,
+  "train": {
+    "r2": 0.7756527730924113,
+    "spearman": 0.8516917219467741,
+    "r2_status": "defined",
+    "spearman_status": "defined"
+  },
+  "validation": {
+    "r2": 0.6515032499569264,
+    "spearman": 0.7454935956417138,
+    "r2_status": "defined",
+    "spearman_status": "defined"
+  },
+  "status": "completed",
+  "record_sha256": "0be052fe1397a15c1ad0a2f302d031064a456685a9ad6a7ecb0d16dec29bb694"
+}

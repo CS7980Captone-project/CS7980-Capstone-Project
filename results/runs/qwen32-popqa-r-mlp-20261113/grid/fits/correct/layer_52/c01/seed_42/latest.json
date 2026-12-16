@@ -1,0 +1,19 @@
+{
+  "identity_sha256": "c2406f10faf892c3788771631e84b37e849a0f640dbfa203447531ebfb00f817",
+  "binding": {
+    "identity_sha256": "c2406f10faf892c3788771631e84b37e849a0f640dbfa203447531ebfb00f817",
+    "target": "correct",
+    "layer_index": 52,
+    "candidate_id": "c01",
+    "seed": 42
+  },
+  "file": "epoch-21.pt",
+  "file_sha256": "190ddf40bab068eb078799c92b99bca37d35104bfd8e4071ddd83a20e07aa34c",
+  "best_file": "best-6.pt",
+  "best_sha256": "ac06fe93b1148190467c631656dd75f2d2178caed97f37edd2b47941127ac23a",
+  "epoch": 21,
+  "best_score": 0.37337765097618103,
+  "patience": 15,
+  "status": "completed",
+  "record_sha256": "6a9eb3812fd60fe47b68d1e3f4b96a33241781a011e7080e84e4e90a256e5e49"
+}

@@ -1,0 +1,33 @@
+{
+  "identity_sha256": "c2406f10faf892c3788771631e84b37e849a0f640dbfa203447531ebfb00f817",
+  "target": "correct",
+  "layer": 52,
+  "candidate": "c01",
+  "seed": 2026,
+  "parameter_file": "best-7.pt",
+  "parameter_sha256": "8ac538b2eeca5a60f9b502b7f28be18b7b45d4fd8ff35c2694bd7cc962b5d7ed",
+  "best_epoch": 7,
+  "epochs": 22,
+  "stop_log_loss": 0.36502206325531006,
+  "pos_weight": 2.574315789473684,
+  "train": {
+    "auroc": 0.9484325370754737,
+    "auprc": 0.8898666154519154,
+    "log_loss": 0.28656757021860996,
+    "brier": 0.0890427562491341,
+    "positive_rate": 0.278261740262341,
+    "n": 9987,
+    "positives": 2779
+  },
+  "validation": {
+    "auroc": 0.9025012728364223,
+    "auprc": 0.7988173035971033,
+    "log_loss": 0.3746254670544315,
+    "brier": 0.11958320708810115,
+    "positive_rate": 0.27897196261682244,
+    "n": 2140,
+    "positives": 597
+  },
+  "status": "completed",
+  "record_sha256": "d815b30eb374ce6605fcc188562897b80944afda5c7dd9c4139739342b23d57a"
+}

@@ -1,0 +1,320 @@
+{
+  "status": "completed",
+  "identity_sha256": "d7fd141a333d339a3453429ffb36778f4609d5e89352b69a241b13b68a62046a",
+  "estimator": "logistic_l2",
+  "task": "classification",
+  "targets": {
+    "R_any": {
+      "selected_layer": 62,
+      "selected_candidate": "C1",
+      "per_seed": [
+        {
+          "seed": 0,
+          "train": {
+            "auroc": 0.8710380809595203,
+            "auprc": 0.5957788697147974,
+            "log_loss": 0.2109988849582468,
+            "brier": 0.05839223840091748,
+            "positive_rate": 0.09019607843137255,
+            "n": 6375,
+            "positives": 575
+          },
+          "validation": {
+            "auroc": 0.8494590544230256,
+            "auprc": 0.4997208711242662,
+            "log_loss": 0.2181866384353992,
+            "brier": 0.06040245015797851,
+            "positive_rate": 0.08565153733528551,
+            "n": 1366,
+            "positives": 117
+          },
+          "test": {
+            "auroc": 0.8163492181130956,
+            "auprc": 0.38608962164200755,
+            "log_loss": 0.25250110291588884,
+            "brier": 0.07216704042137798,
+            "positive_rate": 0.0958302852962692,
+            "n": 1367,
+            "positives": 131
+          }
+        }
+      ],
+      "train": {
+        "auroc": {
+          "mean": 0.8710380809595203,
+          "sd": 0.0
+        },
+        "auprc": {
+          "mean": 0.5957788697147974,
+          "sd": 0.0
+        },
+        "log_loss": {
+          "mean": 0.2109988849582468,
+          "sd": 0.0
+        },
+        "brier": {
+          "mean": 0.05839223840091748,
+          "sd": 0.0
+        },
+        "positive_rate": {
+          "mean": 0.09019607843137255,
+          "sd": 0.0
+        }
+      },
+      "validation": {
+        "auroc": {
+          "mean": 0.8494590544230256,
+          "sd": 0.0
+        },
+        "auprc": {
+          "mean": 0.4997208711242662,
+          "sd": 0.0
+        },
+        "log_loss": {
+          "mean": 0.2181866384353992,
+          "sd": 0.0
+        },
+        "brier": {
+          "mean": 0.06040245015797851,
+          "sd": 0.0
+        },
+        "positive_rate": {
+          "mean": 0.08565153733528551,
+          "sd": 0.0
+        }
+      },
+      "test": {
+        "auroc": {
+          "mean": 0.8163492181130956,
+          "sd": 0.0
+        },
+        "auprc": {
+          "mean": 0.38608962164200755,
+          "sd": 0.0
+        },
+        "log_loss": {
+          "mean": 0.25250110291588884,
+          "sd": 0.0
+        },
+        "brier": {
+          "mean": 0.07216704042137798,
+          "sd": 0.0
+        },
+        "positive_rate": {
+          "mean": 0.0958302852962692,
+          "sd": 0.0
+        }
+      },
+      "comparisons": {
+        "citations_only_logistic": {
+          "train": {
+            "auroc": 0.7824478260869565,
+            "auprc": 0.3205054429485219,
+            "log_loss": 0.25684330342387335,
+            "brier": 0.07224945463394594,
+            "positive_rate": 0.09019607843137255,
+            "n": 6375,
+            "positives": 575
+          },
+          "validation": {
+            "auroc": 0.7920627099970576,
+            "auprc": 0.2874116161378446,
+            "log_loss": 0.24642731156521364,
+            "brier": 0.06938605480363165,
+            "positive_rate": 0.08565153733528551,
+            "n": 1366,
+            "positives": 117
+          },
+          "test": {
+            "auroc": 0.7431291533881766,
+            "auprc": 0.2522612104462712,
+            "log_loss": 0.28410307215124037,
+            "brier": 0.07955260730771462,
+            "positive_rate": 0.0958302852962692,
+            "n": 1367,
+            "positives": 131
+          }
+        },
+        "shuffled_label_control": {
+          "validation": {
+            "auroc": 0.4323390336200585,
+            "auprc": 0.08089440597416897,
+            "log_loss": 0.29872585753013225,
+            "brier": 0.07926967247987687,
+            "positive_rate": 0.08565153733528551,
+            "n": 1366,
+            "positives": 117
+          },
+          "test": {
+            "auroc": 0.3624163146322784,
+            "auprc": 0.07384522721637019,
+            "log_loss": 0.32790398777975066,
+            "brier": 0.0884738918001291,
+            "positive_rate": 0.0958302852962692,
+            "n": 1367,
+            "positives": 131
+          }
+        },
+        "citations_feature": "standardized log1p(citation_count), train-fitted, no penalty"
+      },
+      "predictions_csv": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-r-logistic-l2-20261104/grid/predictions_R_any.csv",
+      "predictions_sha256": "03564d9d5b96880959a2947d115f021da2c2328858e44c894a34d7abc7260018"
+    },
+    "R_strict": {
+      "selected_layer": 53,
+      "selected_candidate": "C0",
+      "per_seed": [
+        {
+          "seed": 0,
+          "train": {
+            "auroc": 0.9539676184279673,
+            "auprc": 0.38548158839340707,
+            "log_loss": 0.05522662717625981,
+            "brier": 0.012709565901248592,
+            "positive_rate": 0.01396078431372549,
+            "n": 6375,
+            "positives": 89
+          },
+          "validation": {
+            "auroc": 0.9773705849978958,
+            "auprc": 0.5533733876164062,
+            "log_loss": 0.06107957351228731,
+            "brier": 0.015090062772294285,
+            "positive_rate": 0.01683748169838946,
+            "n": 1366,
+            "positives": 23
+          },
+          "test": {
+            "auroc": 0.9501855976243503,
+            "auprc": 0.46674698384476204,
+            "log_loss": 0.05796773217552683,
+            "brier": 0.013407390196005158,
+            "positive_rate": 0.014630577907827359,
+            "n": 1367,
+            "positives": 20
+          }
+        }
+      ],
+      "train": {
+        "auroc": {
+          "mean": 0.9539676184279673,
+          "sd": 0.0
+        },
+        "auprc": {
+          "mean": 0.38548158839340707,
+          "sd": 0.0
+        },
+        "log_loss": {
+          "mean": 0.05522662717625981,
+          "sd": 0.0
+        },
+        "brier": {
+          "mean": 0.012709565901248592,
+          "sd": 0.0
+        },
+        "positive_rate": {
+          "mean": 0.01396078431372549,
+          "sd": 0.0
+        }
+      },
+      "validation": {
+        "auroc": {
+          "mean": 0.9773705849978958,
+          "sd": 0.0
+        },
+        "auprc": {
+          "mean": 0.5533733876164062,
+          "sd": 0.0
+        },
+        "log_loss": {
+          "mean": 0.06107957351228731,
+          "sd": 0.0
+        },
+        "brier": {
+          "mean": 0.015090062772294285,
+          "sd": 0.0
+        },
+        "positive_rate": {
+          "mean": 0.01683748169838946,
+          "sd": 0.0
+        }
+      },
+      "test": {
+        "auroc": {
+          "mean": 0.9501855976243503,
+          "sd": 0.0
+        },
+        "auprc": {
+          "mean": 0.46674698384476204,
+          "sd": 0.0
+        },
+        "log_loss": {
+          "mean": 0.05796773217552683,
+          "sd": 0.0
+        },
+        "brier": {
+          "mean": 0.013407390196005158,
+          "sd": 0.0
+        },
+        "positive_rate": {
+          "mean": 0.014630577907827359,
+          "sd": 0.0
+        }
+      },
+      "comparisons": {
+        "citations_only_logistic": {
+          "train": {
+            "auroc": 0.8971023533659602,
+            "auprc": 0.22945376328500341,
+            "log_loss": 0.05365261019281381,
+            "brier": 0.012164321896855365,
+            "positive_rate": 0.01396078431372549,
+            "n": 6375,
+            "positives": 89
+          },
+          "validation": {
+            "auroc": 0.8962737544109554,
+            "auprc": 0.15336815408378077,
+            "log_loss": 0.0647688224660973,
+            "brier": 0.015470178734406365,
+            "positive_rate": 0.01683748169838946,
+            "n": 1366,
+            "positives": 23
+          },
+          "test": {
+            "auroc": 0.8936896807720861,
+            "auprc": 0.11463582089699066,
+            "log_loss": 0.05913900688898629,
+            "brier": 0.013806986652505387,
+            "positive_rate": 0.014630577907827359,
+            "n": 1367,
+            "positives": 20
+          }
+        },
+        "shuffled_label_control": {
+          "validation": {
+            "auroc": 0.5766130337660655,
+            "auprc": 0.024582058408056388,
+            "log_loss": 0.08560031739612388,
+            "brier": 0.016557952399149194,
+            "positive_rate": 0.01683748169838946,
+            "n": 1366,
+            "positives": 23
+          },
+          "test": {
+            "auroc": 0.4981069042316258,
+            "auprc": 0.014333713032782431,
+            "log_loss": 0.07639870939552736,
+            "brier": 0.014418598149275893,
+            "positive_rate": 0.014630577907827359,
+            "n": 1367,
+            "positives": 20
+          }
+        },
+        "citations_feature": "standardized log1p(citation_count), train-fitted, no penalty"
+      },
+      "predictions_csv": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-r-logistic-l2-20261104/grid/predictions_R_strict.csv",
+      "predictions_sha256": "b7d04b51348d0eb00a2aeeb616d877f87b5aca64bcb649f4a775ad29299dfdca"
+    }
+  }
+}

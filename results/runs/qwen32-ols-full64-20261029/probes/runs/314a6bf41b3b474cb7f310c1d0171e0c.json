@@ -1,0 +1,406 @@
+{
+  "schema_version": 1,
+  "run_id": "314a6bf41b3b474cb7f310c1d0171e0c",
+  "identity_sha256": "7c06cb8075bb8173f615ad27b7646b01a0a6efdbf87b4717f70c7e6c51f9f9a3",
+  "code_commit": "44cc3d408b715a646cbabcf5e725a367ff749d2d",
+  "status": "selection_frozen",
+  "phase": "selection",
+  "slurm_job_id": "1586909",
+  "resources": {
+    "SLURM_JOB_PARTITION": "cpu",
+    "SLURM_JOB_NODELIST": "w0002",
+    "SLURM_CPUS_PER_TASK": "4",
+    "SLURM_MEM_PER_NODE": "32768",
+    "OMP_NUM_THREADS": "4",
+    "OPENBLAS_NUM_THREADS": "4",
+    "MKL_NUM_THREADS": "4"
+  },
+  "newly_completed_layers": 64,
+  "skipped_layers": 0,
+  "failed_layers": 0,
+  "fitted_candidates": 64,
+  "resumed_candidates": 0,
+  "legacy_candidates": 0,
+  "legacy_rejected": [],
+  "layers": [
+    {
+      "layer": 0,
+      "read_seconds": 2.0177804650738835,
+      "wall_seconds": 17.321241348981857
+    },
+    {
+      "layer": 1,
+      "read_seconds": 2.2652943989960477,
+      "wall_seconds": 15.881600701948628
+    },
+    {
+      "layer": 2,
+      "read_seconds": 2.1846803720109165,
+      "wall_seconds": 16.848177070962265
+    },
+    {
+      "layer": 3,
+      "read_seconds": 2.7290618289262056,
+      "wall_seconds": 22.21694973798003
+    },
+    {
+      "layer": 4,
+      "read_seconds": 2.673398082028143,
+      "wall_seconds": 22.03246269596275
+    },
+    {
+      "layer": 5,
+      "read_seconds": 2.6585104760015383,
+      "wall_seconds": 21.927717335056514
+    },
+    {
+      "layer": 6,
+      "read_seconds": 2.679075793013908,
+      "wall_seconds": 22.355587598052807
+    },
+    {
+      "layer": 7,
+      "read_seconds": 2.752180660958402,
+      "wall_seconds": 22.058783261105418
+    },
+    {
+      "layer": 8,
+      "read_seconds": 2.6837270339019597,
+      "wall_seconds": 22.118326977011748
+    },
+    {
+      "layer": 9,
+      "read_seconds": 2.732201943988912,
+      "wall_seconds": 22.33058217098005
+    },
+    {
+      "layer": 10,
+      "read_seconds": 2.7240584139944986,
+      "wall_seconds": 22.318526282906532
+    },
+    {
+      "layer": 11,
+      "read_seconds": 2.718283156049438,
+      "wall_seconds": 22.78270376601722
+    },
+    {
+      "layer": 12,
+      "read_seconds": 2.664733538054861,
+      "wall_seconds": 22.250061527010985
+    },
+    {
+      "layer": 13,
+      "read_seconds": 2.7286522939102724,
+      "wall_seconds": 22.32075025397353
+    },
+    {
+      "layer": 14,
+      "read_seconds": 2.6913931529270485,
+      "wall_seconds": 22.208193361992016
+    },
+    {
+      "layer": 15,
+      "read_seconds": 2.7383639230392873,
+      "wall_seconds": 22.242823939071968
+    },
+    {
+      "layer": 16,
+      "read_seconds": 2.651251115021296,
+      "wall_seconds": 22.161218215944245
+    },
+    {
+      "layer": 17,
+      "read_seconds": 2.698531623929739,
+      "wall_seconds": 22.32643884094432
+    },
+    {
+      "layer": 18,
+      "read_seconds": 2.681168274022639,
+      "wall_seconds": 20.92819856700953
+    },
+    {
+      "layer": 19,
+      "read_seconds": 2.7966360609279945,
+      "wall_seconds": 22.917838056921028
+    },
+    {
+      "layer": 20,
+      "read_seconds": 2.745949681964703,
+      "wall_seconds": 22.798373203957453
+    },
+    {
+      "layer": 21,
+      "read_seconds": 2.6795532000251114,
+      "wall_seconds": 22.52849260799121
+    },
+    {
+      "layer": 22,
+      "read_seconds": 2.7789653460495174,
+      "wall_seconds": 22.58317880204413
+    },
+    {
+      "layer": 23,
+      "read_seconds": 2.7374231650028378,
+      "wall_seconds": 22.314723229035735
+    },
+    {
+      "layer": 24,
+      "read_seconds": 2.7163972180569544,
+      "wall_seconds": 21.732970354962163
+    },
+    {
+      "layer": 25,
+      "read_seconds": 2.4334891359321773,
+      "wall_seconds": 21.910532512003556
+    },
+    {
+      "layer": 26,
+      "read_seconds": 2.5156392839271575,
+      "wall_seconds": 21.785250614979304
+    },
+    {
+      "layer": 27,
+      "read_seconds": 2.3793456089915708,
+      "wall_seconds": 21.14262081310153
+    },
+    {
+      "layer": 28,
+      "read_seconds": 2.368213244015351,
+      "wall_seconds": 21.572314840042964
+    },
+    {
+      "layer": 29,
+      "read_seconds": 2.517986630089581,
+      "wall_seconds": 21.8694201069884
+    },
+    {
+      "layer": 30,
+      "read_seconds": 2.4252838490065187,
+      "wall_seconds": 21.55886108498089
+    },
+    {
+      "layer": 31,
+      "read_seconds": 2.5222024099202827,
+      "wall_seconds": 21.90494882001076
+    },
+    {
+      "layer": 32,
+      "read_seconds": 2.4512350579025224,
+      "wall_seconds": 21.691516257007606
+    },
+    {
+      "layer": 33,
+      "read_seconds": 2.6798708549467847,
+      "wall_seconds": 25.533911108970642
+    },
+    {
+      "layer": 34,
+      "read_seconds": 2.6977189170429483,
+      "wall_seconds": 23.86955701408442
+    },
+    {
+      "layer": 35,
+      "read_seconds": 3.1390877600060776,
+      "wall_seconds": 24.145889629027806
+    },
+    {
+      "layer": 36,
+      "read_seconds": 2.7398922389838845,
+      "wall_seconds": 24.236021763063036
+    },
+    {
+      "layer": 37,
+      "read_seconds": 3.1316274129785597,
+      "wall_seconds": 23.294264408992603
+    },
+    {
+      "layer": 38,
+      "read_seconds": 2.4628829759312794,
+      "wall_seconds": 21.166346220998093
+    },
+    {
+      "layer": 39,
+      "read_seconds": 2.407941447920166,
+      "wall_seconds": 21.42407152603846
+    },
+    {
+      "layer": 40,
+      "read_seconds": 2.302135991048999,
+      "wall_seconds": 22.11163515795488
+    },
+    {
+      "layer": 41,
+      "read_seconds": 2.313175957999192,
+      "wall_seconds": 22.3520339820534
+    },
+    {
+      "layer": 42,
+      "read_seconds": 2.273182542063296,
+      "wall_seconds": 22.630756553960964
+    },
+    {
+      "layer": 43,
+      "read_seconds": 2.275056343059987,
+      "wall_seconds": 22.576062176958658
+    },
+    {
+      "layer": 44,
+      "read_seconds": 2.2490231830161065,
+      "wall_seconds": 22.23071848601103
+    },
+    {
+      "layer": 45,
+      "read_seconds": 2.374507983913645,
+      "wall_seconds": 21.89236728393007
+    },
+    {
+      "layer": 46,
+      "read_seconds": 2.256856326945126,
+      "wall_seconds": 21.754879752988927
+    },
+    {
+      "layer": 47,
+      "read_seconds": 2.4526409950340167,
+      "wall_seconds": 21.40404605702497
+    },
+    {
+      "layer": 48,
+      "read_seconds": 2.219850012101233,
+      "wall_seconds": 22.18886215100065
+    },
+    {
+      "layer": 49,
+      "read_seconds": 2.233525422983803,
+      "wall_seconds": 21.354615132091567
+    },
+    {
+      "layer": 50,
+      "read_seconds": 2.245038544991985,
+      "wall_seconds": 21.615164419054054
+    },
+    {
+      "layer": 51,
+      "read_seconds": 2.213937286986038,
+      "wall_seconds": 21.963601432042196
+    },
+    {
+      "layer": 52,
+      "read_seconds": 2.237133343005553,
+      "wall_seconds": 20.578945165965706
+    },
+    {
+      "layer": 53,
+      "read_seconds": 2.217238431912847,
+      "wall_seconds": 18.72139150998555
+    },
+    {
+      "layer": 54,
+      "read_seconds": 2.931634295033291,
+      "wall_seconds": 22.617117177927867
+    },
+    {
+      "layer": 55,
+      "read_seconds": 2.9469552820082754,
+      "wall_seconds": 22.150618855957873
+    },
+    {
+      "layer": 56,
+      "read_seconds": 2.61821485706605,
+      "wall_seconds": 22.340610774001107
+    },
+    {
+      "layer": 57,
+      "read_seconds": 2.6460203879978508,
+      "wall_seconds": 22.72325469192583
+    },
+    {
+      "layer": 58,
+      "read_seconds": 2.597379187005572,
+      "wall_seconds": 21.84142294107005
+    },
+    {
+      "layer": 59,
+      "read_seconds": 2.6441939760698006,
+      "wall_seconds": 22.175177236902528
+    },
+    {
+      "layer": 60,
+      "read_seconds": 2.5948187860194594,
+      "wall_seconds": 22.460200813016854
+    },
+    {
+      "layer": 61,
+      "read_seconds": 2.55690525600221,
+      "wall_seconds": 21.42717109702062
+    },
+    {
+      "layer": 62,
+      "read_seconds": 2.5103824000107124,
+      "wall_seconds": 21.144660686026327
+    },
+    {
+      "layer": 63,
+      "read_seconds": 2.5061222489457577,
+      "wall_seconds": 21.522167097078636
+    }
+  ],
+  "estimator": "ols",
+  "purpose": "formal",
+  "target_layers": 64,
+  "test_evaluated": false,
+  "target_validation": {
+    "comparison": "exact NumPy or scalar math.log1p; stored values unchanged",
+    "numpy_mismatches": 0,
+    "libm_mismatches": 350,
+    "max_numpy_absolute_difference": 0.0
+  },
+  "threadpools": [
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 4,
+      "prefix": "libgomp",
+      "filepath": "/home/liu_ziqu_neu/envs/pgr-aicr-cpu-20261028/lib/python3.12/site-packages/torch/lib/libgomp-a34b3233.so.1",
+      "version": null
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 4,
+      "prefix": "libgomp",
+      "filepath": "/home/liu_ziqu_neu/envs/pgr-aicr-cpu-20261028/lib/python3.12/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+      "version": null
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 4,
+      "prefix": "libscipy_openblas",
+      "filepath": "/home/liu_ziqu_neu/envs/pgr-aicr-cpu-20261028/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-68440149.so",
+      "version": "0.3.28",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 4,
+      "prefix": "libscipy_openblas",
+      "filepath": "/home/liu_ziqu_neu/envs/pgr-aicr-cpu-20261028/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-56d6093b.so",
+      "version": "0.3.29",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    }
+  ],
+  "execution": {
+    "python": "/home/liu_ziqu_neu/envs/pgr-aicr-cpu-20261028/bin/python",
+    "python_version": "3.12.10",
+    "hostname": "w0002",
+    "platform": "Linux-5.14.0-570.60.1+24.1.el9_6_ciq.x86_64-x86_64-with-glibc2.34"
+  },
+  "current_layer": 63,
+  "current_alpha": null,
+  "wall_seconds": 1401.2259845209774,
+  "completed_layers": 64,
+  "evaluated_layers": 0
+}

@@ -1,0 +1,73 @@
+{
+  "stage": "stage4",
+  "status": "selection_frozen",
+  "started_utc": "2026-10-30T00:29:01.364979+00:00",
+  "code_commit": "44cc3d408b715a646cbabcf5e725a367ff749d2d",
+  "config_sha256": "4d421722fdd54fd1f34723005262d318ec64401af939865866f94a0803cd841e",
+  "site_sha256": "83ba3a1743eaf71412c19c41a0a3d6d60fb17ad8208ccc9aaf58222e68666c62",
+  "config": {
+    "dataset": {
+      "path": "/home/liu_ziqu_neu/prevalence-guided-rag/.aicr/checkouts/44cc3d4/data/eval_sample_9108.csv.gz",
+      "expected_count": 9108,
+      "limit": null
+    },
+    "split": {
+      "train": 0.7,
+      "validation": 0.15,
+      "test": 0.15,
+      "seed": 42
+    },
+    "model": {
+      "dtype": "bfloat16",
+      "device_map": "cuda:0",
+      "attention_backend": "sdpa",
+      "require_single_gpu": true,
+      "local_files_only": true,
+      "trust_remote_code": false,
+      "name_or_path": "Qwen/Qwen3-32B",
+      "revision": "9216db5781bf21249d130ec9da846c4624c16137",
+      "adapter": "hf_causal"
+    },
+    "extraction": {
+      "layers": "all",
+      "batch_size": 1,
+      "max_prompt_tokens": 512,
+      "storage_dtype": "float16",
+      "output": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/artifacts/qwen32-full-9108-20261029/hidden_states.h5",
+      "plan": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/artifacts/qwen32-full-9108-20261029/hidden_states.plan.json"
+    },
+    "probe": {
+      "alphas": [],
+      "protocol": "fixed_holdout_v1",
+      "output": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-ols-full64-20261029/probes",
+      "estimator": "ols"
+    },
+    "sharding": {
+      "count": 1
+    }
+  },
+  "python": "/home/liu_ziqu_neu/envs/pgr-aicr-cpu-20261028/bin/python",
+  "hostname": "w0002",
+  "python_version": "3.12.10",
+  "environment": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "h5py": "3.13.0",
+    "torch": "2.6.0+cpu",
+    "transformers": "4.57.6",
+    "accelerate": "1.6.0",
+    "mistral-common": "1.12.0",
+    "tokenizers": "0.22.2",
+    "huggingface-hub": "0.36.2"
+  },
+  "slurm": {
+    "SLURM_JOB_ID": "1586909",
+    "SLURM_JOB_PARTITION": "cpu",
+    "SLURM_CPUS_PER_TASK": "4",
+    "SLURM_JOB_NODELIST": "w0002"
+  },
+  "exit_code": 0,
+  "ended_utc": "2026-10-30T00:52:59.584061+00:00",
+  "input_manifest_sha256": "131bed5266b5b0a5db612e9f61183cb4044019398fc6abe1fa4accabf277a17e"
+}

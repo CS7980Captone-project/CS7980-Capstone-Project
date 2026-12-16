@@ -1,0 +1,20 @@
+{
+  "identity_sha256": "0223e1a9e7b82cbb0b054c4a97a117d6348c09c5b8f34bfd91331bbb46feb72f",
+  "binding": {
+    "identity_sha256": "0223e1a9e7b82cbb0b054c4a97a117d6348c09c5b8f34bfd91331bbb46feb72f",
+    "layer_index": 50,
+    "candidate_id": "c00",
+    "seed": 2026,
+    "inner_split_sha256": "b3c73c104b319fccf1fe9e6eb4ff91c680142b0b5138e579263818dc16ed7174",
+    "scaler_sha256": "79413dbfb8fbe335056e07abbec7967a638137c230a013a0f9791ca25d945c41"
+  },
+  "file": "epoch-18.pt",
+  "file_sha256": "da72a207eb157523901633c188a742719ca305720bbcfa789145f27b6f05a8ee",
+  "best_file": "best-3.pt",
+  "best_sha256": "3d6ebdc244dc6e3b1b79ab267d1eac6787a1a76ab88d6544ebafd1c7d6442e57",
+  "epoch": 18,
+  "best_score": 2.0493130683898926,
+  "patience": 15,
+  "status": "completed",
+  "record_sha256": "33f53a09837dacea6d5f87fc03ea7bcf769bc7b55d6051f7c94710a2eed088f8"
+}

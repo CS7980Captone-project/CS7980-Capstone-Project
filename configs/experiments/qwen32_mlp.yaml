@@ -1,0 +1,8 @@
+extends: qwen32.yaml
+probe:
+  protocol: mlp_fixed_holdout_v1
+  estimator: mlp
+  alphas: []
+  mlp:
+    device: cpu
+    pilot: false

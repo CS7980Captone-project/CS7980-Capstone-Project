@@ -1,0 +1,77 @@
+{
+  "stage": "stage4",
+  "status": "selection_frozen",
+  "started_utc": "2026-10-30T05:49:07.443042+00:00",
+  "code_commit": "38b301d365dc16fce3a10ee2d1ab5f496dcb8ed6",
+  "config_sha256": "d3c21bb5136008aa6a3bcdf2991e7f43806b7b23bd5d5f9d71adefc80cfc674a",
+  "site_sha256": "52450807773a8fddf28153beec6c58b46e2cd78323d47f876a5a15662707b941",
+  "config": {
+    "dataset": {
+      "path": "/home/liu_ziqu_neu/prevalence-guided-rag/data/eval_sample_9108.csv.gz",
+      "expected_count": 9108,
+      "limit": null
+    },
+    "split": {
+      "train": 0.7,
+      "validation": 0.15,
+      "test": 0.15,
+      "seed": 42
+    },
+    "model": {
+      "dtype": "bfloat16",
+      "device_map": "cuda:0",
+      "attention_backend": "sdpa",
+      "require_single_gpu": true,
+      "local_files_only": true,
+      "trust_remote_code": false,
+      "name_or_path": "Qwen/Qwen3-32B",
+      "revision": "9216db5781bf21249d130ec9da846c4624c16137",
+      "adapter": "hf_causal"
+    },
+    "extraction": {
+      "layers": "all",
+      "batch_size": 1,
+      "max_prompt_tokens": 512,
+      "storage_dtype": "float16",
+      "output": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/artifacts/qwen32-full-9108-20261029/hidden_states.h5",
+      "plan": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/artifacts/qwen32-full-9108-20261029/hidden_states.plan.json"
+    },
+    "probe": {
+      "alphas": [],
+      "protocol": "mlp_fixed_holdout_v1",
+      "output": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-mlp-full64-20261029/probes",
+      "estimator": "mlp",
+      "mlp": {
+        "device": "cpu",
+        "pilot": false
+      }
+    },
+    "sharding": {
+      "count": 1
+    }
+  },
+  "python": "/home/liu_ziqu_neu/envs/pgr-aicr-gpu-20261028-cu128/bin/python",
+  "hostname": "w0001",
+  "python_version": "3.12.10",
+  "environment": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "h5py": "3.13.0",
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.6",
+    "accelerate": "1.6.0",
+    "mistral-common": "1.12.0",
+    "tokenizers": "0.22.2",
+    "huggingface-hub": "0.36.2"
+  },
+  "slurm": {
+    "SLURM_JOB_ID": "1589794",
+    "SLURM_JOB_PARTITION": "cpu",
+    "SLURM_CPUS_PER_TASK": "4",
+    "SLURM_JOB_NODELIST": "w0001"
+  },
+  "exit_code": 0,
+  "ended_utc": "2026-10-30T06:10:36.099394+00:00",
+  "input_manifest_sha256": "131bed5266b5b0a5db612e9f61183cb4044019398fc6abe1fa4accabf277a17e"
+}

@@ -1,0 +1,17 @@
+{
+  "site_version": 1,
+  "name": "aicr",
+  "workspace_root": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag",
+  "python": "/home/liu_ziqu_neu/envs/pgr-aicr-gpu-20261028-cu128/bin/python",
+  "hf_home": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/hf-cache",
+  "scheduler": {
+    "account": "p2026_0130_neu",
+    "qos": "normal",
+    "cpus": 4,
+    "memory": "32G",
+    "signal_seconds": 120,
+    "partition": "cpu",
+    "time": "04:00:00",
+    "gpu": {}
+  }
+}

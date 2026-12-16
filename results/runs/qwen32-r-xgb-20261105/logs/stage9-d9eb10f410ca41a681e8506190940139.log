@@ -1,0 +1,6 @@
+{
+  "status": "completed",
+  "identity_sha256": "8fcf27bed9c359ac4c1a59df00acf953afcff224237c449af649bb393eafb05b",
+  "estimator": "xgboost",
+  "task": "classification"
+}

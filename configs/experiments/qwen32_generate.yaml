@@ -1,0 +1,10 @@
+# Step 8: greedy author answers from the frozen Stage 2 prompt; the accepted HDF5 is read-only.
+extends: qwen32.yaml
+generation:
+  protocol: greedy_author_answers_v1
+  max_new_tokens: 96        # as upstream DUA stage1_generate
+  batch_size: 1             # no padding, as upstream and the accepted extraction
+  check_layers: [46, 50, 51]
+  max_relative_l2: 0.02     # stop if the prefill state departs from the stored float16 state
+  min_cosine: 0.999
+  output: ${run}/generation

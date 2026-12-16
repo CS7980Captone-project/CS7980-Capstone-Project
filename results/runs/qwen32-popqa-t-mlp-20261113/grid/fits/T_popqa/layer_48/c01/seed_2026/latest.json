@@ -1,0 +1,19 @@
+{
+  "identity_sha256": "aa472f381e6934e73b2a68e7271ff87fc4ab39f817c9bf08ff6e83459b07fe0b",
+  "binding": {
+    "identity_sha256": "aa472f381e6934e73b2a68e7271ff87fc4ab39f817c9bf08ff6e83459b07fe0b",
+    "target": "T_popqa",
+    "layer_index": 48,
+    "candidate_id": "c01",
+    "seed": 2026
+  },
+  "file": "epoch-46.pt",
+  "file_sha256": "684a4d84879be1f39fac1e28fde52ddc83747b85e35b006ffa90a16119ad93fa",
+  "best_file": "best-31.pt",
+  "best_sha256": "5d3d197ca9d9fc3f8ac489a2f115fc9f5dc793c38645e0e203552f5b10df0319",
+  "epoch": 46,
+  "best_score": 0.22517329454421997,
+  "patience": 15,
+  "status": "completed",
+  "record_sha256": "8988b1c7c3f5fd7fdd5142224b628d1b9f144da0c4d51b97e1794fe5d4d0382f"
+}

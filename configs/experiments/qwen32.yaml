@@ -1,0 +1,10 @@
+# Ordered parents: protocol, model; this experiment wins last.
+extends: [../protocol.yaml, ../models/qwen32.yaml]
+dataset:
+  path: data/eval_sample_9108.csv.gz
+extraction:
+  output: ${artifact}
+  plan: ${artifact}.plan.json
+probe:
+  protocol: fixed_holdout_v1
+  output: ${run}/probes

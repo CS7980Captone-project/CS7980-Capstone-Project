@@ -1,0 +1,14 @@
+# Plan 2 Part 2 A (GPU, stage popqa_self_assess): pre-answer Yes/No self-assessment T on PopQA, 3 fixed prompts
+# (only "main" is the main result). Same pinned PopQA file as Part 1.
+extends: qwen32.yaml
+popqa_self_assess:
+  protocol: popqa_self_assessment_yesno_v2
+  data: ${workspace}/datasets/popqa-098765c79ea10a2cb19c828324e33281b8336ec0/test.tsv
+  data_sha256: 9a5227f41bff0e4c331d4a774d946b12f95307892b58f860a9606ef356e6089b
+  revision: 098765c79ea10a2cb19c828324e33281b8336ec0
+  variants: [main, para1, para2]
+  max_prompt_tokens: 512
+  min_median_mass: 0.5      # validity gate on the main prompt, fixed before any run
+  scored: ${workspace}/runs/qwen32-popqa-full-20261104/popqa/scored_popqa.tsv.gz
+  output: ${run}/t
+  limit: null

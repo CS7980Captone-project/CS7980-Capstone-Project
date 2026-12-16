@@ -1,0 +1,112 @@
+{
+  "protocol": "layer_grid_v1",
+  "task": "regression",
+  "estimator": "ridge",
+  "targets": [
+    "prevalence_popqa"
+  ],
+  "layers": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63
+  ],
+  "candidates": [
+    {
+      "id": "a0",
+      "alpha": 0.01
+    },
+    {
+      "id": "a1",
+      "alpha": 0.1
+    },
+    {
+      "id": "a2",
+      "alpha": 1.0
+    },
+    {
+      "id": "a3",
+      "alpha": 10.0
+    },
+    {
+      "id": "a4",
+      "alpha": 100.0
+    },
+    {
+      "id": "a5",
+      "alpha": 1000.0
+    },
+    {
+      "id": "a6",
+      "alpha": 10000.0
+    }
+  ],
+  "seeds": [
+    0
+  ],
+  "artifact_manifest_sha256": "3413056cc6ca08a65c0b362f347a2bb2c30be918d9bec057139a0cc70923b6e7",
+  "scored_sha256": "61c91b117940ff597ece6ae2247a13e9114493f9ec35589f46ea5e92fdb03826",
+  "implementation_sha256": "eb8fa735761bb843eab7076d0da82d76757841f6ad8299d277fa1047f319f46f",
+  "selection_split": "validation",
+  "metric": "mean validation R2, then Spearman"
+}

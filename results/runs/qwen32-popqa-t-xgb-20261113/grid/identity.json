@@ -1,0 +1,74 @@
+{
+  "protocol": "layer_grid_v1",
+  "task": "regression",
+  "estimator": "xgboost",
+  "targets": [
+    "T_popqa"
+  ],
+  "layers": [
+    16,
+    32,
+    48,
+    63
+  ],
+  "candidates": [
+    {
+      "id": "raw_d3_lr0.05",
+      "input": "raw",
+      "max_depth": 3,
+      "learning_rate": 0.05
+    },
+    {
+      "id": "raw_d3_lr0.1",
+      "input": "raw",
+      "max_depth": 3,
+      "learning_rate": 0.1
+    },
+    {
+      "id": "raw_d6_lr0.05",
+      "input": "raw",
+      "max_depth": 6,
+      "learning_rate": 0.05
+    },
+    {
+      "id": "raw_d6_lr0.1",
+      "input": "raw",
+      "max_depth": 6,
+      "learning_rate": 0.1
+    },
+    {
+      "id": "pca256_d3_lr0.05",
+      "input": "pca256",
+      "max_depth": 3,
+      "learning_rate": 0.05
+    },
+    {
+      "id": "pca256_d3_lr0.1",
+      "input": "pca256",
+      "max_depth": 3,
+      "learning_rate": 0.1
+    },
+    {
+      "id": "pca256_d6_lr0.05",
+      "input": "pca256",
+      "max_depth": 6,
+      "learning_rate": 0.05
+    },
+    {
+      "id": "pca256_d6_lr0.1",
+      "input": "pca256",
+      "max_depth": 6,
+      "learning_rate": 0.1
+    }
+  ],
+  "seeds": [
+    17,
+    42,
+    2026
+  ],
+  "artifact_manifest_sha256": "3413056cc6ca08a65c0b362f347a2bb2c30be918d9bec057139a0cc70923b6e7",
+  "scored_sha256": "61c91b117940ff597ece6ae2247a13e9114493f9ec35589f46ea5e92fdb03826",
+  "implementation_sha256": "eb8fa735761bb843eab7076d0da82d76757841f6ad8299d277fa1047f319f46f",
+  "selection_split": "validation",
+  "metric": "mean validation R2, then Spearman"
+}

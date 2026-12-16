@@ -1,0 +1,2349 @@
+{
+  "status": "selection_frozen",
+  "identity_sha256": "490b1e1c61b0e67526b3895b5c13b93509d31983a3accb4acf6059dfb2769d54",
+  "selections": {
+    "R_any": {
+      "target": "R_any",
+      "selected_layer": 49,
+      "selected_candidate": "none",
+      "validation": {
+        "auroc": 0.7148693313625261,
+        "auprc": 0.24709684742462892,
+        "log_loss": 3.4015538561029333,
+        "brier": 0.12237759060476286,
+        "positive_rate": 0.08565153733528551
+      },
+      "seeds": [
+        0
+      ],
+      "candidate_table": [
+        {
+          "layer": 0,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.5447229578534623,
+            "auprc": 0.1077027341606411,
+            "log_loss": 4.602805337984607,
+            "brier": 0.16925588350312978,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 1,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.5799271896149398,
+            "auprc": 0.11247355344699017,
+            "log_loss": 4.980432151518331,
+            "brier": 0.1746388282913495,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 2,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6232028357728918,
+            "auprc": 0.1270349841804116,
+            "log_loss": 4.478604300945309,
+            "brier": 0.16521545655392555,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 3,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6253720925458316,
+            "auprc": 0.12412345085005791,
+            "log_loss": 4.377292574096234,
+            "brier": 0.16464471473587827,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 4,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6206982680161224,
+            "auprc": 0.1278730680952316,
+            "log_loss": 4.2985818201841175,
+            "brier": 0.16588335142029173,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 5,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.5948108914482013,
+            "auprc": 0.11889374632326027,
+            "log_loss": 4.1009377889558545,
+            "brier": 0.15736392830370816,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 6,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6132153586116758,
+            "auprc": 0.12677186329864878,
+            "log_loss": 4.128142562668535,
+            "brier": 0.16082958439007736,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 7,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6035734570562432,
+            "auprc": 0.12192412306629219,
+            "log_loss": 4.496570062032793,
+            "brier": 0.16429913581863706,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 8,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6483922180479427,
+            "auprc": 0.1359270812069176,
+            "log_loss": 4.427795310282284,
+            "brier": 0.16654560687812683,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 9,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6495726495726495,
+            "auprc": 0.13315002713168525,
+            "log_loss": 4.695378989869388,
+            "brier": 0.16501447704971028,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 10,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6179678785763654,
+            "auprc": 0.1259062992425127,
+            "log_loss": 4.417843619853317,
+            "brier": 0.1580654433317063,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 11,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6510062751055545,
+            "auprc": 0.1320203407948084,
+            "log_loss": 4.335929557690538,
+            "brier": 0.1554637320494689,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 12,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6557622166108956,
+            "auprc": 0.14302250052589105,
+            "log_loss": 4.032923717002496,
+            "brier": 0.15345471625447324,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 13,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.699855610984514,
+            "auprc": 0.19074683114462934,
+            "log_loss": 3.613256532032746,
+            "brier": 0.14101543545429399,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 14,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.7006049283871542,
+            "auprc": 0.18386156568804238,
+            "log_loss": 3.7535079274869054,
+            "brier": 0.14805195406309105,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 15,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6996811124112965,
+            "auprc": 0.176796772920277,
+            "log_loss": 3.9028144859503877,
+            "brier": 0.1582854189849495,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 16,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6765207037424811,
+            "auprc": 0.16295713547724802,
+            "log_loss": 4.017284304244696,
+            "brier": 0.149849374964178,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 17,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6782930617998673,
+            "auprc": 0.1705886692549932,
+            "log_loss": 3.5401552087306034,
+            "brier": 0.15265824189719718,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 18,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6894678135670931,
+            "auprc": 0.15996757621449045,
+            "log_loss": 3.9797281371595923,
+            "brier": 0.14857062313214833,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 19,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6918697351043228,
+            "auprc": 0.18231918695396498,
+            "log_loss": 3.497849237440854,
+            "brier": 0.14013187253630938,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 20,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6830866402523729,
+            "auprc": 0.20297330087321347,
+            "log_loss": 3.3141866246196945,
+            "brier": 0.12894098346584942,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 21,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6731504862009265,
+            "auprc": 0.17508274152748673,
+            "log_loss": 3.51503147770228,
+            "brier": 0.1311659336644731,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 22,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6674775718010306,
+            "auprc": 0.18552507896326623,
+            "log_loss": 3.4060291484918075,
+            "brier": 0.13433879408961735,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 23,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6654520197354465,
+            "auprc": 0.16836629232082811,
+            "log_loss": 3.535475162583773,
+            "brier": 0.134914337870937,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 24,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6544449234601357,
+            "auprc": 0.165779515319255,
+            "log_loss": 3.550998175526532,
+            "brier": 0.1327262400223405,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 25,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6591461203150555,
+            "auprc": 0.16389014453432152,
+            "log_loss": 4.255910784335834,
+            "brier": 0.1417375521423227,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 26,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6260256068102346,
+            "auprc": 0.1349206968412201,
+            "log_loss": 4.6466135151213654,
+            "brier": 0.1663958471570438,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 27,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6526041345897231,
+            "auprc": 0.15561733680745846,
+            "log_loss": 4.0713840285770475,
+            "brier": 0.1488282233995418,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 28,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6547254897935444,
+            "auprc": 0.15129879404512936,
+            "log_loss": 3.7066781712400294,
+            "brier": 0.1494028235767167,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 29,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6606858136081515,
+            "auprc": 0.1745378550137929,
+            "log_loss": 3.4233361578899277,
+            "brier": 0.1463380806808166,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 30,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6476086852387894,
+            "auprc": 0.14162582158575346,
+            "log_loss": 4.399693138227003,
+            "brier": 0.1497689795561306,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 31,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6572848022007349,
+            "auprc": 0.1518354957129035,
+            "log_loss": 3.899239947731037,
+            "brier": 0.14481488536473044,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 32,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6507565026380078,
+            "auprc": 0.1460665129500868,
+            "log_loss": 4.012349233181283,
+            "brier": 0.14606443444179462,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 33,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6429143314651722,
+            "auprc": 0.14214640788425903,
+            "log_loss": 4.2008510778512145,
+            "brier": 0.14409840427297113,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 34,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6489157137675952,
+            "auprc": 0.154500782433404,
+            "log_loss": 4.042251736912348,
+            "brier": 0.13850981551413438,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 35,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6382541930980683,
+            "auprc": 0.1402308617332915,
+            "log_loss": 3.852385226400247,
+            "brier": 0.13395589648263875,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 36,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6435233657011079,
+            "auprc": 0.13728849046214675,
+            "log_loss": 3.9579790902027496,
+            "brier": 0.14881477033805704,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 37,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6347881724182765,
+            "auprc": 0.13838642537043228,
+            "log_loss": 4.366991013469787,
+            "brier": 0.1552863100338128,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 38,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6416312537209254,
+            "auprc": 0.14154596686014018,
+            "log_loss": 4.487949315502281,
+            "brier": 0.1556972931840422,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 39,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6518582387277343,
+            "auprc": 0.14421443160660857,
+            "log_loss": 4.007503022835688,
+            "brier": 0.14999604703422004,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 40,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6611716723806396,
+            "auprc": 0.1589248686030685,
+            "log_loss": 4.198072333391854,
+            "brier": 0.15160833049754985,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 41,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6708306816393286,
+            "auprc": 0.15409601786743576,
+            "log_loss": 4.016353908012468,
+            "brier": 0.14802739556703995,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 42,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6521114327359323,
+            "auprc": 0.1611325833823479,
+            "log_loss": 3.921647555679365,
+            "brier": 0.14373272469080792,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 43,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6420247308958279,
+            "auprc": 0.16190550432987066,
+            "log_loss": 4.0141580536260655,
+            "brier": 0.13992535471462678,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 44,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6636830832187117,
+            "auprc": 0.17572858309151082,
+            "log_loss": 3.7929460344887387,
+            "brier": 0.13562190476942435,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 45,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6870453627859552,
+            "auprc": 0.19081457573248234,
+            "log_loss": 3.8962265899614135,
+            "brier": 0.14287432543819067,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 46,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6984698870207278,
+            "auprc": 0.21081236226520247,
+            "log_loss": 3.9240313547137036,
+            "brier": 0.13758364071434165,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 47,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6895328228394682,
+            "auprc": 0.18306277026526802,
+            "log_loss": 3.906827283436876,
+            "brier": 0.1497151540306151,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 48,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.7031368684691344,
+            "auprc": 0.21717824467289867,
+            "log_loss": 3.6527582989899585,
+            "brier": 0.13035695269324074,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 49,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.7148693313625261,
+            "auprc": 0.24709684742462892,
+            "log_loss": 3.4015538561029333,
+            "brier": 0.12237759060476286,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 50,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.7083444533404502,
+            "auprc": 0.23477225611237926,
+            "log_loss": 3.3003462784251476,
+            "brier": 0.11808144501812795,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 51,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6893172657784346,
+            "auprc": 0.22108343734851038,
+            "log_loss": 3.243727748162209,
+            "brier": 0.12164729383119254,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 52,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6685450924842438,
+            "auprc": 0.21746013831261055,
+            "log_loss": 3.3572493355892914,
+            "brier": 0.12297719871999567,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 53,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.675548986197505,
+            "auprc": 0.19930734437325162,
+            "log_loss": 3.64754740905737,
+            "brier": 0.13385601750869613,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 54,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6157472986936557,
+            "auprc": 0.20446423081116638,
+            "log_loss": 3.427730645850477,
+            "brier": 0.1270508233668754,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 55,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6591803357215686,
+            "auprc": 0.2712314729140203,
+            "log_loss": 3.1465908833305165,
+            "brier": 0.11854377167810617,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 56,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6568571096193193,
+            "auprc": 0.21081875095415836,
+            "log_loss": 3.5299886834758847,
+            "brier": 0.12980881315975182,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 57,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6383431531550027,
+            "auprc": 0.23161573016637588,
+            "log_loss": 3.3194304364609133,
+            "brier": 0.12421956870858807,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 58,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6641757850725024,
+            "auprc": 0.21018214418106945,
+            "log_loss": 3.490934823509502,
+            "brier": 0.12914646890910675,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 59,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.650051665263835,
+            "auprc": 0.19371196515645497,
+            "log_loss": 3.5623208222631257,
+            "brier": 0.13289535923928084,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 60,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.640772447017443,
+            "auprc": 0.21413821846874795,
+            "log_loss": 3.1962614208197264,
+            "brier": 0.1229375159509716,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 61,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6916815503684999,
+            "auprc": 0.2569572671503714,
+            "log_loss": 2.919179043463861,
+            "brier": 0.1212399750649165,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 62,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6514989769593452,
+            "auprc": 0.2617015596958808,
+            "log_loss": 2.8278702550909203,
+            "brier": 0.1027632559194069,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 63,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.6470407094906694,
+            "auprc": 0.25038319683718735,
+            "log_loss": 3.135567197635506,
+            "brier": 0.11722852728436123,
+            "positive_rate": 0.08565153733528551
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        }
+      ],
+      "identity_sha256": "490b1e1c61b0e67526b3895b5c13b93509d31983a3accb4acf6059dfb2769d54",
+      "test_used_for_selection": false
+    },
+    "R_strict": {
+      "target": "R_strict",
+      "selected_layer": 51,
+      "selected_candidate": "none",
+      "validation": {
+        "auroc": 0.9391369095794619,
+        "auprc": 0.34508526258911976,
+        "log_loss": 0.3621613081683976,
+        "brier": 0.01724513640495264,
+        "positive_rate": 0.01683748169838946
+      },
+      "seeds": [
+        0
+      ],
+      "candidate_table": [
+        {
+          "layer": 0,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.7787561915244908,
+            "auprc": 0.05163772578946817,
+            "log_loss": 0.6455821644812658,
+            "brier": 0.025952313365339492,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 1,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.8080870212697077,
+            "auprc": 0.05283802626423908,
+            "log_loss": 0.6713764094203232,
+            "brier": 0.026809013149402084,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 2,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.8006410048884717,
+            "auprc": 0.08508778962524095,
+            "log_loss": 0.582630426114101,
+            "brier": 0.023061101173401717,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 3,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.7329793777720224,
+            "auprc": 0.13555625654448808,
+            "log_loss": 0.5578992328453575,
+            "brier": 0.02125454790191965,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 4,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.7723785166240409,
+            "auprc": 0.05294907213515628,
+            "log_loss": 0.6036762967989221,
+            "brier": 0.027566568347431937,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 5,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.7603353944769983,
+            "auprc": 0.06490210216707165,
+            "log_loss": 0.6303747184866425,
+            "brier": 0.024185021607354005,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 6,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.7865421347405225,
+            "auprc": 0.0784127597095247,
+            "log_loss": 0.6791438801523413,
+            "brier": 0.025517324601795534,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 7,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.7739648418530869,
+            "auprc": 0.06477747097847256,
+            "log_loss": 0.6765880728698439,
+            "brier": 0.026274101412581664,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 8,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.8062578911586649,
+            "auprc": 0.07948841700636877,
+            "log_loss": 0.7004640295225809,
+            "brier": 0.028239809191517504,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 9,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.8169574929586584,
+            "auprc": 0.08831910601700052,
+            "log_loss": 0.642835008604828,
+            "brier": 0.02609129121979012,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 10,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.8007705008255367,
+            "auprc": 0.0844407459162649,
+            "log_loss": 0.6462082164223084,
+            "brier": 0.025042563161516648,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 11,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.8065006960406618,
+            "auprc": 0.11875389961440191,
+            "log_loss": 0.5754526756809545,
+            "brier": 0.02428372547406915,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 12,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.7489721259995468,
+            "auprc": 0.10167578397914677,
+            "log_loss": 0.6027843721455066,
+            "brier": 0.021920637716407284,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 13,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.7671177441807764,
+            "auprc": 0.12120478840051079,
+            "log_loss": 0.5817327580340189,
+            "brier": 0.024039533184012585,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 14,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.7729126873644339,
+            "auprc": 0.18362799090463183,
+            "log_loss": 0.5414964431737007,
+            "brier": 0.02274383541731841,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 15,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.7680727767166305,
+            "auprc": 0.1896001669143866,
+            "log_loss": 0.6415545861389849,
+            "brier": 0.027458743015693537,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 16,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.7845835086924148,
+            "auprc": 0.16405161063896745,
+            "log_loss": 0.542056003474476,
+            "brier": 0.024857916670199855,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 17,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.7978730292337078,
+            "auprc": 0.14640390693122335,
+            "log_loss": 0.5552096026962956,
+            "brier": 0.024094179712022167,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 18,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.7954287934216064,
+            "auprc": 0.12279648563588781,
+            "log_loss": 0.5737010642170146,
+            "brier": 0.022844917734759218,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 19,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.8043963870633558,
+            "auprc": 0.10517816866495258,
+            "log_loss": 0.5833385197545625,
+            "brier": 0.02426296144533349,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 20,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.8020654601961863,
+            "auprc": 0.10840283473743323,
+            "log_loss": 0.6191801548233232,
+            "brier": 0.023723121148186078,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 21,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.8276409077665188,
+            "auprc": 0.14985829852464103,
+            "log_loss": 0.6199219167119585,
+            "brier": 0.027335718329429073,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 22,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.8406714364336819,
+            "auprc": 0.12465296381581964,
+            "log_loss": 0.5832301230354268,
+            "brier": 0.022697585467536224,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 23,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.8225096312603192,
+            "auprc": 0.12368570241884141,
+            "log_loss": 0.5584554964576962,
+            "brier": 0.02087626201252447,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 24,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.8145941921072226,
+            "auprc": 0.12228750888098025,
+            "log_loss": 0.5387277649544665,
+            "brier": 0.022883458661393196,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 25,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.8290006151057011,
+            "auprc": 0.11377967419498634,
+            "log_loss": 0.5725847153860076,
+            "brier": 0.020620965604607893,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 26,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.8636084042863155,
+            "auprc": 0.12134893783340132,
+            "log_loss": 0.5503014606267822,
+            "brier": 0.02294899621066697,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 27,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.8588494285991778,
+            "auprc": 0.13714419606003495,
+            "log_loss": 0.5014644807768296,
+            "brier": 0.019809069091695435,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 28,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.8540904529120399,
+            "auprc": 0.11742512327537045,
+            "log_loss": 0.5142949672306789,
+            "brier": 0.020935536850339345,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 29,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.8540904529120399,
+            "auprc": 0.1449799204670327,
+            "log_loss": 0.5087670380737479,
+            "brier": 0.0194414840691634,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 30,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.8352164200848199,
+            "auprc": 0.1720624874474178,
+            "log_loss": 0.5001933399400924,
+            "brier": 0.019930868432179234,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 31,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.8736767133931174,
+            "auprc": 0.16943946300497814,
+            "log_loss": 0.5128030434169971,
+            "brier": 0.01926189992855627,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 32,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.8791155427498462,
+            "auprc": 0.1934755379756565,
+            "log_loss": 0.49842718638412636,
+            "brier": 0.019219150773180614,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 33,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.8731263556605912,
+            "auprc": 0.16175224262319415,
+            "log_loss": 0.48505632594366893,
+            "brier": 0.01916437662336807,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 34,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.8726083719123313,
+            "auprc": 0.17902219995718244,
+            "log_loss": 0.4629943165829773,
+            "brier": 0.018690019300013305,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 35,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.8807018679788922,
+            "auprc": 0.21080525309248982,
+            "log_loss": 0.485825760693249,
+            "brier": 0.018491768882805504,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 36,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.9011946000194244,
+            "auprc": 0.2660016898136663,
+            "log_loss": 0.4445308241416542,
+            "brier": 0.016976680102039333,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 37,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.9048204862572437,
+            "auprc": 0.2443337443369103,
+            "log_loss": 0.48087009556374305,
+            "brier": 0.0179156168282146,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 38,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.8966946162064164,
+            "auprc": 0.20427888908111583,
+            "log_loss": 0.49946536550940535,
+            "brier": 0.018262636757812655,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 39,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.914435559584318,
+            "auprc": 0.23948344266728858,
+            "log_loss": 0.4275087076703204,
+            "brier": 0.016517966835360748,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 40,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.9058240797694972,
+            "auprc": 0.24196940047418225,
+            "log_loss": 0.44297381148244275,
+            "brier": 0.01888309252306248,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 41,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.9078312667940044,
+            "auprc": 0.23753913040696675,
+            "log_loss": 0.40520846252241355,
+            "brier": 0.017094128772723732,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 42,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.9088996082747904,
+            "auprc": 0.20567950506549884,
+            "log_loss": 0.434605020728447,
+            "brier": 0.02242488960638069,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 43,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.937809576224546,
+            "auprc": 0.324477426638393,
+            "log_loss": 0.30331522879755607,
+            "brier": 0.01851939728761282,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 44,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.9297160801579851,
+            "auprc": 0.33463358160138384,
+            "log_loss": 0.31081225123757056,
+            "brier": 0.01595498497112397,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 45,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.9261873158729645,
+            "auprc": 0.26185765293452734,
+            "log_loss": 0.3856026476715318,
+            "brier": 0.016841493562287178,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 46,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.9123636245912784,
+            "auprc": 0.28717831522771814,
+            "log_loss": 0.3808622971416773,
+            "brier": 0.017016380967125582,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 47,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.913626209977662,
+            "auprc": 0.3363475482024055,
+            "log_loss": 0.3596931195783294,
+            "brier": 0.017130915841787813,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 48,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.8943960633235132,
+            "auprc": 0.3408268530541057,
+            "log_loss": 0.3497062921130907,
+            "brier": 0.018231999530115776,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 49,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.9047557382887113,
+            "auprc": 0.3310854374198587,
+            "log_loss": 0.3609517966963843,
+            "brier": 0.0153560459470597,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 50,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.927579397196413,
+            "auprc": 0.33391450539383544,
+            "log_loss": 0.32679740372270355,
+            "brier": 0.015431135936833389,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 51,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.9391369095794619,
+            "auprc": 0.34508526258911976,
+            "log_loss": 0.3621613081683976,
+            "brier": 0.01724513640495264,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 52,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.9063744375020234,
+            "auprc": 0.44630314543284416,
+            "log_loss": 0.2790461634807836,
+            "brier": 0.011968356128055283,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 53,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.9175434620738775,
+            "auprc": 0.3980562559301574,
+            "log_loss": 0.30191844640621135,
+            "brier": 0.014062695134469531,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 54,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.8005762569199392,
+            "auprc": 0.36410043436026457,
+            "log_loss": 0.2611445124592825,
+            "brier": 0.015613668458615065,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 55,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.7877561591505067,
+            "auprc": 0.3600973017115152,
+            "log_loss": 0.24302520790988114,
+            "brier": 0.013295743151519483,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 56,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.7549289391045355,
+            "auprc": 0.2679053807347823,
+            "log_loss": 0.25698719433333517,
+            "brier": 0.01713644668467399,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 57,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.7400692803263298,
+            "auprc": 0.24539609097404141,
+            "log_loss": 0.2561054732143017,
+            "brier": 0.01690278843259155,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 58,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.7251124995953252,
+            "auprc": 0.19563922106575157,
+            "log_loss": 0.24364192960488618,
+            "brier": 0.016293107946127088,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 59,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.7814756062028553,
+            "auprc": 0.2150142237212265,
+            "log_loss": 0.20914985639651923,
+            "brier": 0.016002887584543147,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 60,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.7856842241574671,
+            "auprc": 0.23877478923935558,
+            "log_loss": 0.2098198808397834,
+            "brier": 0.015530080771970522,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 61,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.8416912169380686,
+            "auprc": 0.2969897189791028,
+            "log_loss": 0.1742943005808299,
+            "brier": 0.015267545768665455,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 62,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.8082165172067727,
+            "auprc": 0.41341147503583114,
+            "log_loss": 0.15009381613395964,
+            "brier": 0.014340200785019144,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        },
+        {
+          "layer": 63,
+          "candidate": "none",
+          "validation": {
+            "auroc": 0.8024863219916475,
+            "auprc": 0.36236216541906324,
+            "log_loss": 0.1558406849198698,
+            "brier": 0.0162066397792637,
+            "positive_rate": 0.01683748169838946
+          },
+          "validation_sd": {
+            "auroc": 0.0,
+            "auprc": 0.0,
+            "log_loss": 0.0,
+            "brier": 0.0,
+            "positive_rate": 0.0
+          }
+        }
+      ],
+      "identity_sha256": "490b1e1c61b0e67526b3895b5c13b93509d31983a3accb4acf6059dfb2769d54",
+      "test_used_for_selection": false
+    }
+  },
+  "test_evaluated": false
+}

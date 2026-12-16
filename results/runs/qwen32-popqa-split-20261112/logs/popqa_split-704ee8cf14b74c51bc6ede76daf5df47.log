@@ -1,0 +1,89 @@
+{
+  "status": "completed",
+  "protocol": "popqa_grouped_split_v1",
+  "n": 14267,
+  "n_groups": 10415,
+  "largest_group": 62,
+  "counts": {
+    "train": {
+      "rows": 9987,
+      "groups": 7272,
+      "positives": 2779,
+      "positive_rate": 0.278261740262341,
+      "relation_mix": {
+        "author": 1066,
+        "capital": 459,
+        "capital of": 264,
+        "color": 24,
+        "composer": 702,
+        "country": 584,
+        "director": 1379,
+        "father": 411,
+        "genre": 1131,
+        "mother": 135,
+        "occupation": 374,
+        "place of birth": 394,
+        "producer": 1067,
+        "religion": 219,
+        "screenwriter": 1387,
+        "sport": 391
+      }
+    },
+    "validation": {
+      "rows": 2140,
+      "groups": 1600,
+      "positives": 597,
+      "positive_rate": 0.27897196261682244,
+      "relation_mix": {
+        "author": 216,
+        "capital": 95,
+        "capital of": 65,
+        "color": 5,
+        "composer": 131,
+        "country": 129,
+        "director": 309,
+        "father": 89,
+        "genre": 249,
+        "mother": 30,
+        "occupation": 80,
+        "place of birth": 102,
+        "producer": 227,
+        "religion": 53,
+        "screenwriter": 278,
+        "sport": 82
+      }
+    },
+    "test": {
+      "rows": 2140,
+      "groups": 1543,
+      "positives": 533,
+      "positive_rate": 0.24906542056074765,
+      "relation_mix": {
+        "author": 232,
+        "capital": 91,
+        "capital of": 34,
+        "color": 5,
+        "composer": 145,
+        "country": 125,
+        "director": 311,
+        "father": 70,
+        "genre": 239,
+        "mother": 22,
+        "occupation": 78,
+        "place of birth": 88,
+        "producer": 226,
+        "religion": 66,
+        "screenwriter": 334,
+        "sport": 74
+      }
+    }
+  },
+  "split_file": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-split-20261112/split/popqa_split.json",
+  "split_sha256": "1a77a3b01b3ecd7a8b6d23b34f038d866ace579ed57c7fb5b968bc691b6af04f",
+  "targets_tsv": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-split-20261112/split/popqa_targets.tsv.gz",
+  "targets_sha256": "61c91b117940ff597ece6ae2247a13e9114493f9ec35589f46ea5e92fdb03826",
+  "inputs": {
+    "scored_popqa_sha256": "bb72ebbca129cb1a6ebf24135a9604d5bce9e751937e9025022edddc05ee4fb4",
+    "t_popqa_scores_sha256": "08be82fed0ac369c888a5524789008a15d33c4e6b66bc778f84a0cba1a3949ff"
+  }
+}

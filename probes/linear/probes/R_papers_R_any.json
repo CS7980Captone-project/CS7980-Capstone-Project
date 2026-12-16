@@ -1,0 +1,55 @@
+{
+  "name": "R_papers_R_any",
+  "family": "R",
+  "trained_on": "papers",
+  "kind": "logistic",
+  "output": "P(model's own greedy author list names at least one true author)  [sigmoid score]",
+  "our_layer_0based": 62,
+  "hf_hidden_states_index": 63,
+  "selected_layer": 62,
+  "candidate": "C1",
+  "C": 0.0001,
+  "selection_rule": "mean validation AUROC, then AUPRC",
+  "selection_split": "validation",
+  "validation": {
+    "auroc": 0.8494590544230256,
+    "auprc": 0.4997208711242662,
+    "log_loss": 0.2181866384353992,
+    "brier": 0.06040245015797851,
+    "positive_rate": 0.08565153733528551
+  },
+  "scaler": "StandardScaler fitted on the training split only (mean, scale = population std)",
+  "formula": "sigmoid(((x - mean) / scale) @ coefficient + intercept)",
+  "test_in_domain": {
+    "auroc": 0.8163492181130956,
+    "ap": 0.38608962164200755,
+    "n": 1367,
+    "positives": 131
+  },
+  "transfer": {
+    "cell": "papers\u2192popqa_test",
+    "metric": "auroc_correct",
+    "value": 0.7940599931584497
+  },
+  "max_abs_diff_vs_saved": {
+    "frozen_code_path": 3.3306690738754696e-16,
+    "exported_float64": 3.3306690738754696e-16
+  },
+  "source_run": "qwen32-r-logistic-l2-20261104",
+  "code_commit": "14057cb99cf651128235797fa4fc120f8db176cc",
+  "jobs": [
+    {
+      "job_id": "1661796",
+      "status": "stage_completed",
+      "exit_code": 0,
+      "started_utc": "2026-11-05T03:52:13.204881+00:00"
+    },
+    {
+      "job_id": "1664433",
+      "status": "stage_completed",
+      "exit_code": 0,
+      "started_utc": "2026-11-05T06:58:19.360355+00:00"
+    }
+  ],
+  "parameter_file_sha256": "cde46d5f62c9757a6446d2de5291da53585ba51aedbf907e23bc07f014b85a76"
+}

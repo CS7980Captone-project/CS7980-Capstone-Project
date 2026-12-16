@@ -1,0 +1,53 @@
+{
+  "protocol": "popqa_self_assessment_yesno_v2",
+  "status": "completed",
+  "phase": "done",
+  "total": 42801,
+  "done": 42801,
+  "skipped_existing": 0,
+  "new": 42801,
+  "slurm_job_id": "1665049",
+  "wall_seconds": 3146.064946257975,
+  "samples_per_second": 15.05001117296073,
+  "eta_seconds": 0.0,
+  "updated_utc": "2026-11-05T09:43:02Z",
+  "load_seconds": 302.1391271180473,
+  "prompt_fingerprint": "cc5cd163a3a7b45c05d4ddc7e6f1a15992ff809355ef87266216321e3225cdf3",
+  "answer_token_ids": {
+    "Yes": 9454,
+    "yes": 9693,
+    "No": 2753,
+    "no": 2152
+  },
+  "model": {
+    "model": "Qwen/Qwen3-32B",
+    "revision_resolved": "9216db5781bf21249d130ec9da846c4624c16137",
+    "dtype": "bfloat16",
+    "attention_backend": "sdpa"
+  },
+  "max_answer_logit_diff": 0.12524032592773438,
+  "gpu_peak_allocated_gib": 61.06264638900757,
+  "validity": {
+    "main": {
+      "n": 14267,
+      "median_mass": 0.9999998966231942,
+      "min_mass": 0.9999653771519661,
+      "share_top_not_answer": 0.0,
+      "share_says_yes": 0.9994392654377234
+    },
+    "para1": {
+      "n": 14267,
+      "median_mass": 0.999997615814209,
+      "min_mass": 0.9911921322345734,
+      "share_top_not_answer": 0.0,
+      "share_says_yes": 0.4309946029298381
+    },
+    "para2": {
+      "n": 14267,
+      "median_mass": 0.9999962449073792,
+      "min_mass": 0.9996079728007317,
+      "share_top_not_answer": 0.0,
+      "share_says_yes": 0.6844466250788533
+    }
+  }
+}

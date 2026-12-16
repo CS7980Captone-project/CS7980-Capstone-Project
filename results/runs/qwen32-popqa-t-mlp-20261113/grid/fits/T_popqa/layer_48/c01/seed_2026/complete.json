@@ -1,0 +1,26 @@
+{
+  "identity_sha256": "aa472f381e6934e73b2a68e7271ff87fc4ab39f817c9bf08ff6e83459b07fe0b",
+  "target": "T_popqa",
+  "layer": 48,
+  "candidate": "c01",
+  "seed": 2026,
+  "parameter_file": "best-31.pt",
+  "parameter_sha256": "5d3d197ca9d9fc3f8ac489a2f115fc9f5dc793c38645e0e203552f5b10df0319",
+  "best_epoch": 31,
+  "epochs": 46,
+  "stop_mse": 0.22517329454421997,
+  "train": {
+    "r2": 0.9766848735898624,
+    "spearman": 0.9880284246576863,
+    "r2_status": "defined",
+    "spearman_status": "defined"
+  },
+  "validation": {
+    "r2": 0.9120903652947256,
+    "spearman": 0.9537719535039771,
+    "r2_status": "defined",
+    "spearman_status": "defined"
+  },
+  "status": "completed",
+  "record_sha256": "1289648d0794d52ec1319eca13db524ac2cebb88ca2cbb99d2615a3d94140d37"
+}

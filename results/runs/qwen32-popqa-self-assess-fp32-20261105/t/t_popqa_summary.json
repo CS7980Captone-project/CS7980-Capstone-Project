@@ -1,0 +1,57 @@
+{
+  "status": "completed",
+  "protocol": "popqa_self_assessment_yesno_v2",
+  "n": 14267,
+  "t_popqa_scores_tsv": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-self-assess-fp32-20261105/t/t_popqa_scores.tsv.gz",
+  "t_popqa_scores_sha256": "08be82fed0ac369c888a5524789008a15d33c4e6b66bc778f84a0cba1a3949ff",
+  "answers_sha256": "dac88db98a686db624aa26f1568b8a7ef411936f2f744cd2d930ae741ee41d1a",
+  "scored": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-full-20261104/popqa/scored_popqa.tsv.gz",
+  "scored_sha256": "bb72ebbca129cb1a6ebf24135a9604d5bce9e751937e9025022edddc05ee4fb4",
+  "validity": {
+    "main": {
+      "n": 14267,
+      "median_mass": 0.9999998966231942,
+      "min_mass": 0.9999653771519661,
+      "share_top_not_answer": 0.0,
+      "share_says_yes": 0.9994392654377234
+    },
+    "para1": {
+      "n": 14267,
+      "median_mass": 0.999997615814209,
+      "min_mass": 0.9911921322345734,
+      "share_top_not_answer": 0.0,
+      "share_says_yes": 0.4309946029298381
+    },
+    "para2": {
+      "n": 14267,
+      "median_mass": 0.9999962449073792,
+      "min_mass": 0.9996079728007317,
+      "share_top_not_answer": 0.0,
+      "share_says_yes": 0.6844466250788533
+    }
+  },
+  "spearman_between_variants": {
+    "main~para1": 0.726200876249185,
+    "main~para2": 0.9400109352125592,
+    "para1~para2": 0.7236703208760003
+  },
+  "mean_T_main_by_prop": {
+    "author": 0.9806364144271761,
+    "capital": 0.9852624806570915,
+    "capital of": 0.9877311216291661,
+    "color": 0.995981956289325,
+    "composer": 0.987275142553506,
+    "country": 0.991496279314992,
+    "director": 0.9860838931288931,
+    "father": 0.9492051600512748,
+    "genre": 0.9892236391448067,
+    "mother": 0.9669758937651571,
+    "occupation": 0.973475575766937,
+    "place of birth": 0.9872785605703553,
+    "producer": 0.9846004625106494,
+    "religion": 0.9677407713699517,
+    "screenwriter": 0.9816395228255078,
+    "sport": 0.9820483991350661
+  },
+  "note": "T_main is the main self-assessment score; para1/para2 are sensitivity only"
+}

@@ -1,0 +1,10 @@
+# Step 10: R probe (logistic_none) for R_any and R_strict on the accepted states; labels from Step 8 scoring.
+extends: qwen32.yaml
+probe_grid:
+  protocol: layer_grid_v1
+  estimator: logistic_none
+  targets: [R_any, R_strict]
+  layers: all
+  scored: ${workspace}/runs/qwen32-score-full-20261104/scored/scored.tsv.gz
+  output: ${run}/grid
+  threads: 8

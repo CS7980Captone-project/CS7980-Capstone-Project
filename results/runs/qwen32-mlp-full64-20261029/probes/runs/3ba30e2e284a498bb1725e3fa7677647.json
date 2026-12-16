@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "run_id": "3ba30e2e284a498bb1725e3fa7677647",
+  "identity_sha256": "0223e1a9e7b82cbb0b054c4a97a117d6348c09c5b8f34bfd91331bbb46feb72f",
+  "code_commit": "38b301d365dc16fce3a10ee2d1ab5f496dcb8ed6",
+  "status": "completed",
+  "phase": "evaluation",
+  "slurm_job_id": "1589805",
+  "resources": {
+    "SLURM_JOB_PARTITION": "cpu",
+    "SLURM_JOB_NODELIST": "w0005",
+    "SLURM_CPUS_PER_TASK": "4",
+    "SLURM_MEM_PER_NODE": "32768",
+    "OMP_NUM_THREADS": "4",
+    "OPENBLAS_NUM_THREADS": "4",
+    "MKL_NUM_THREADS": "4"
+  },
+  "newly_completed_layers": 0,
+  "skipped_layers": 64,
+  "failed_layers": 0,
+  "fitted_candidates": 0,
+  "resumed_candidates": 0,
+  "legacy_candidates": 0,
+  "legacy_rejected": [],
+  "layers": [],
+  "estimator": "mlp",
+  "purpose": "formal",
+  "target_layers": 64,
+  "test_evaluated": false,
+  "target_validation": {
+    "comparison": "exact NumPy or scalar math.log1p; stored values unchanged",
+    "numpy_mismatches": 0,
+    "libm_mismatches": 350,
+    "max_numpy_absolute_difference": 0.0
+  },
+  "threadpools": [
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 4,
+      "prefix": "libgomp",
+      "filepath": "/home/liu_ziqu_neu/envs/pgr-aicr-gpu-20261028-cu128/lib/python3.12/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+      "version": null
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 4,
+      "prefix": "libscipy_openblas",
+      "filepath": "/home/liu_ziqu_neu/envs/pgr-aicr-gpu-20261028-cu128/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-56d6093b.so",
+      "version": "0.3.29",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 4,
+      "prefix": "libscipy_openblas",
+      "filepath": "/home/liu_ziqu_neu/envs/pgr-aicr-gpu-20261028-cu128/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-68440149.so",
+      "version": "0.3.28",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 4,
+      "prefix": "libgomp",
+      "filepath": "/home/liu_ziqu_neu/envs/pgr-aicr-gpu-20261028-cu128/lib/python3.12/site-packages/torch/lib/libgomp.so.1",
+      "version": null
+    }
+  ],
+  "execution": {
+    "python": "/home/liu_ziqu_neu/envs/pgr-aicr-gpu-20261028-cu128/bin/python",
+    "python_version": "3.12.10",
+    "hostname": "w0005",
+    "platform": "Linux-5.14.0-570.60.1+24.1.el9_6_ciq.x86_64-x86_64-with-glibc2.34"
+  },
+  "current_layer": 63,
+  "wall_seconds": 11.045503397006541,
+  "completed_layers": 64,
+  "evaluated_seeds": 3
+}

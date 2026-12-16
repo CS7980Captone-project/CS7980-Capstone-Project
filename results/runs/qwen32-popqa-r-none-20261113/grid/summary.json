@@ -1,0 +1,112 @@
+{
+  "status": "completed",
+  "identity_sha256": "829f89dfcca2ff0654025dbf7220bd04f3805f1e3741534cabb49dff45f7bd84",
+  "estimator": "logistic_none",
+  "task": "classification",
+  "targets": {
+    "correct": {
+      "selected_layer": 57,
+      "selected_candidate": "none",
+      "per_seed": [
+        {
+          "seed": 0,
+          "train": {
+            "auroc": 0.9997948183598329,
+            "auprc": 0.9994663388830248,
+            "log_loss": 0.013727834595047993,
+            "brier": 0.004865492383449512,
+            "positive_rate": 0.278261740262341,
+            "n": 9987,
+            "positives": 2779
+          },
+          "validation": {
+            "auroc": 0.8178117852168598,
+            "auprc": 0.6111069708919368,
+            "log_loss": 5.712930353742482,
+            "brier": 0.2078832895422952,
+            "positive_rate": 0.27897196261682244,
+            "n": 2140,
+            "positives": 597
+          },
+          "test": {
+            "auroc": 0.8179172732802432,
+            "auprc": 0.5826221860315387,
+            "log_loss": 5.445675154384105,
+            "brier": 0.20255497143106896,
+            "positive_rate": 0.24906542056074765,
+            "n": 2140,
+            "positives": 533
+          }
+        }
+      ],
+      "train": {
+        "auroc": {
+          "mean": 0.9997948183598329,
+          "sd": 0.0
+        },
+        "auprc": {
+          "mean": 0.9994663388830248,
+          "sd": 0.0
+        },
+        "log_loss": {
+          "mean": 0.013727834595047993,
+          "sd": 0.0
+        },
+        "brier": {
+          "mean": 0.004865492383449512,
+          "sd": 0.0
+        },
+        "positive_rate": {
+          "mean": 0.278261740262341,
+          "sd": 0.0
+        }
+      },
+      "validation": {
+        "auroc": {
+          "mean": 0.8178117852168598,
+          "sd": 0.0
+        },
+        "auprc": {
+          "mean": 0.6111069708919368,
+          "sd": 0.0
+        },
+        "log_loss": {
+          "mean": 5.712930353742482,
+          "sd": 0.0
+        },
+        "brier": {
+          "mean": 0.2078832895422952,
+          "sd": 0.0
+        },
+        "positive_rate": {
+          "mean": 0.27897196261682244,
+          "sd": 0.0
+        }
+      },
+      "test": {
+        "auroc": {
+          "mean": 0.8179172732802432,
+          "sd": 0.0
+        },
+        "auprc": {
+          "mean": 0.5826221860315387,
+          "sd": 0.0
+        },
+        "log_loss": {
+          "mean": 5.445675154384105,
+          "sd": 0.0
+        },
+        "brier": {
+          "mean": 0.20255497143106896,
+          "sd": 0.0
+        },
+        "positive_rate": {
+          "mean": 0.24906542056074765,
+          "sd": 0.0
+        }
+      },
+      "predictions_csv": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-r-none-20261113/grid/predictions_correct.csv",
+      "predictions_sha256": "152ade009662702dd0c66d48f9a6bdf5b136725f00ee783861f0723da3a5ddba"
+    }
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "status": "completed",
+  "protocol": "popqa_t_transfer_v1",
+  "main_fixed_in_advance": "ridge",
+  "probes": [
+    {
+      "estimator": "ridge",
+      "layer": 49,
+      "paper_test_r2": 0.9266513050399299,
+      "check": "exact",
+      "main": true,
+      "spearman_vs_popqa_logit_T_main": 0.6981755413461569,
+      "auroc_vs_correct": 0.7913671748635978,
+      "auprc_vs_correct": 0.603919972291655,
+      "bootstrap_vs_T_main": {
+        "auroc_ci95": [
+          0.7835739522513292,
+          0.7996449858244993
+        ],
+        "diff_ci95": [
+          0.01451601737595721,
+          0.02767981370701899
+        ],
+        "resamples": 1000,
+        "seed": 0
+      },
+      "bootstrap_vs_log_s_pop": {
+        "auroc_ci95": [
+          0.7835739522513292,
+          0.7996449858244993
+        ],
+        "diff_ci95": [
+          0.10828216256138477,
+          0.13349015416937282
+        ],
+        "resamples": 1000,
+        "seed": 0
+      }
+    },
+    {
+      "estimator": "ols",
+      "layer": 48,
+      "paper_test_r2": 0.7054192143037399,
+      "check": "exact",
+      "main": false,
+      "spearman_vs_popqa_logit_T_main": 0.5146858245868051,
+      "auroc_vs_correct": 0.6966559809127431,
+      "auprc_vs_correct": 0.4599925802382109,
+      "bootstrap_vs_T_main": {
+        "auroc_ci95": [
+          0.6864255623908663,
+          0.7065853840837077
+        ],
+        "diff_ci95": [
+          -0.08337130460934646,
+          -0.06322699697589784
+        ],
+        "resamples": 1000,
+        "seed": 0
+      },
+      "bootstrap_vs_log_s_pop": {
+        "auroc_ci95": [
+          0.6864255623908663,
+          0.7065853840837077
+        ],
+        "diff_ci95": [
+          0.010846472507346367,
+          0.0409419318583001
+        ],
+        "resamples": 1000,
+        "seed": 0
+      }
+    },
+    {
+      "estimator": "mlp",
+      "layer": 48,
+      "paper_test_r2": 0.9042261165252384,
+      "check": "seed-ensemble, within 0.02",
+      "main": false,
+      "spearman_vs_popqa_logit_T_main": 0.7941352227981351,
+      "auroc_vs_correct": 0.6790745246993153,
+      "auprc_vs_correct": 0.4381450202010556,
+      "bootstrap_vs_T_main": {
+        "auroc_ci95": [
+          0.6691612568319686,
+          0.6889309075180249
+        ],
+        "diff_ci95": [
+          -0.09818388670534482,
+          -0.08407424202824919
+        ],
+        "resamples": 1000,
+        "seed": 0
+      },
+      "bootstrap_vs_log_s_pop": {
+        "auroc_ci95": [
+          0.6691612568319686,
+          0.6889309075180249
+        ],
+        "diff_ci95": [
+          -0.0023934147677695137,
+          0.018489596964706492
+        ],
+        "resamples": 1000,
+        "seed": 0
+      }
+    },
+    {
+      "estimator": "xgboost",
+      "layer": 48,
+      "paper_test_r2": 0.9037457907707441,
+      "check": "seed-ensemble, within 0.02",
+      "main": false,
+      "spearman_vs_popqa_logit_T_main": 0.8082882388715068,
+      "auroc_vs_correct": 0.722738842752559,
+      "auprc_vs_correct": 0.5565380082778528,
+      "bootstrap_vs_T_main": {
+        "auroc_ci95": [
+          0.7130191609204963,
+          0.732207676389641
+        ],
+        "diff_ci95": [
+          -0.054570312080272756,
+          -0.041045067196242534
+        ],
+        "resamples": 1000,
+        "seed": 0
+      },
+      "bootstrap_vs_log_s_pop": {
+        "auroc_ci95": [
+          0.7130191609204963,
+          0.732207676389641
+        ],
+        "diff_ci95": [
+          0.041689164235757865,
+          0.06235550221466975
+        ],
+        "resamples": 1000,
+        "seed": 0
+      }
+    }
+  ],
+  "predictions_csv": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-t-transfer-20261105/t_transfer/predictions_t_popqa.csv",
+  "predictions_sha256": "ffcbb58d079d823d0b2aac613fbf75fb098198887f88ae0e24ee8e7d5abbe37e",
+  "note": "appendix rows (non-main) are not used to choose a best-transferring probe"
+}

@@ -1,0 +1,19 @@
+{
+  "identity_sha256": "c819422cc82585190e06ba13a15697357dd682fd10956181a4793395595d560f",
+  "binding": {
+    "identity_sha256": "c819422cc82585190e06ba13a15697357dd682fd10956181a4793395595d560f",
+    "target": "prevalence_popqa",
+    "layer_index": 49,
+    "candidate_id": "c01",
+    "seed": 2026
+  },
+  "file": "epoch-27.pt",
+  "file_sha256": "adc90e527660b58177690a409ea7a59a3e32c5c291a7b5ee46710886b6832f2b",
+  "best_file": "best-12.pt",
+  "best_sha256": "c1339b74fba63c6aee49ae67150ddd2ac4a2f4e5597321bc62c1d7b6726880d8",
+  "epoch": 27,
+  "best_score": 1.6623618602752686,
+  "patience": 15,
+  "status": "completed",
+  "record_sha256": "6c76e46667e989a2a8f8fb5923332582bd23b61c5fe5b00329d0b0884c399096"
+}

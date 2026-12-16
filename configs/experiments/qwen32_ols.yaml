@@ -1,0 +1,4 @@
+extends: qwen32.yaml
+probe:
+  estimator: ols
+  alphas: []

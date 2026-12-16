@@ -1,0 +1,5 @@
+# Step 8 scoring (CPU): upstream NameMatcher at L4; labels fixed before any R probe.
+extends: qwen32.yaml
+scoring:
+  answers: ${workspace}/runs/qwen32-generate-full-20261104/generation/answers.jsonl
+  output: ${run}/scored

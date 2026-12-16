@@ -1,0 +1,46 @@
+{
+  "name": "P_papers",
+  "family": "P",
+  "trained_on": "papers",
+  "kind": "ridge",
+  "output": "predicted log1p(citation_count) of the paper  [regression]",
+  "our_layer_0based": 51,
+  "hf_hidden_states_index": 52,
+  "selected_layer": 51,
+  "alpha": 10000.0,
+  "selection_rule": "validation R2, then Spearman, then lowest layer/alpha",
+  "selection_split": "validation",
+  "scaler": "StandardScaler fitted on the training split only (mean, scale = population std)",
+  "formula": "((x - mean) / scale) @ coefficient + intercept",
+  "test_in_domain": {
+    "r2": 0.6207919185165992,
+    "spearman": 0.7796690027099437,
+    "n": 1367
+  },
+  "transfer": {
+    "cell": "papers\u2192popqa_test",
+    "metric": "spearman_vs_popularity",
+    "value": 0.4838202347660091
+  },
+  "max_abs_diff_vs_saved": {
+    "frozen_code_path": 4.76837158203125e-07,
+    "exported_float64": 1.6806768989852117e-06
+  },
+  "source_run": "qwen32-fixed-ridge-20261029-continue01",
+  "code_commit": "a5463e291ae3cf45159466c7d20eccd79084b08f",
+  "jobs": [
+    {
+      "job_id": "1585568",
+      "status": "selection_frozen",
+      "exit_code": 0,
+      "started_utc": "2026-10-29T22:30:13.945620+00:00"
+    },
+    {
+      "job_id": "1585568",
+      "status": "completed",
+      "exit_code": 0,
+      "started_utc": "2026-10-29T23:44:24.125887+00:00"
+    }
+  ],
+  "parameter_file_sha256": "1295e2ffa088a08cdecd003570df232c8ef88aeaa151b301c594dc6c6b9cc6b9"
+}

@@ -1,0 +1,27 @@
+{
+  "identity_sha256": "fd14d06d544c74214e1b1c4104d88134e06b2b5669c6d515fe28a295d3a3b23f",
+  "target": "T_popqa",
+  "layer": 48,
+  "candidate": "raw_d6_lr0.05",
+  "seed": 17,
+  "parameter_file": "model.json",
+  "parameter_sha256": "0229cb55ddb6babddcb9f1f5d0a0b1f8f7f114f3b62bb5524e7071295c3ad3e5",
+  "best_iteration": 999,
+  "best_score": 0.5115756689415529,
+  "preprocess_sha256": "6b669d92f38e263a38bd285affad167bdf20c9c8f3d2bf61fa72c693db150e13",
+  "input_dimension": 5120,
+  "train": {
+    "r2": 0.9882106506662603,
+    "spearman": 0.9940566540046225,
+    "r2_status": "defined",
+    "spearman_status": "defined"
+  },
+  "validation": {
+    "r2": 0.9025735273003241,
+    "spearman": 0.9492229172774543,
+    "r2_status": "defined",
+    "spearman_status": "defined"
+  },
+  "status": "completed",
+  "record_sha256": "3037555fd0daccb88858c0f64df89a01227ac45e4e5eec6b297e0dec3bad79d1"
+}

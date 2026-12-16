@@ -1,0 +1,409 @@
+{
+  "status": "completed",
+  "estimator": "mlp",
+  "protocol": "mlp_fixed_holdout_v1",
+  "n_samples": 9108,
+  "n_layers": 64,
+  "selected_layer": 50,
+  "selected_candidate_id": "c01",
+  "seed_metrics": [
+    {
+      "seed": 17,
+      "layer_index": 50,
+      "candidate_id": "c01",
+      "best_epoch": 8,
+      "train_fit": {
+        "r2": 0.7639869794295141,
+        "spearman": 0.8693971950557241,
+        "r2_status": "defined",
+        "spearman_status": "defined"
+      },
+      "inner_stop": {
+        "r2": 0.6308746719439392,
+        "spearman": 0.7832017472739368,
+        "r2_status": "defined",
+        "spearman_status": "defined"
+      },
+      "train": {
+        "r2": 0.7433154776391502,
+        "spearman": 0.8564121472367551,
+        "r2_status": "defined",
+        "spearman_status": "defined"
+      },
+      "validation": {
+        "r2": 0.6063848882950937,
+        "spearman": 0.7727653056880777,
+        "r2_status": "defined",
+        "spearman_status": "defined"
+      },
+      "test": {
+        "r2": 0.5784164189426533,
+        "spearman": 0.7516201502791159,
+        "r2_status": "defined",
+        "spearman_status": "defined"
+      }
+    },
+    {
+      "seed": 42,
+      "layer_index": 50,
+      "candidate_id": "c01",
+      "best_epoch": 7,
+      "train_fit": {
+        "r2": 0.7547119337242503,
+        "spearman": 0.8649898048022494,
+        "r2_status": "defined",
+        "spearman_status": "defined"
+      },
+      "inner_stop": {
+        "r2": 0.629520313525697,
+        "spearman": 0.7832499047923677,
+        "r2_status": "defined",
+        "spearman_status": "defined"
+      },
+      "train": {
+        "r2": 0.7352716731925588,
+        "spearman": 0.8526734475080893,
+        "r2_status": "defined",
+        "spearman_status": "defined"
+      },
+      "validation": {
+        "r2": 0.5974435042951489,
+        "spearman": 0.7660598491420758,
+        "r2_status": "defined",
+        "spearman_status": "defined"
+      },
+      "test": {
+        "r2": 0.5788675330514073,
+        "spearman": 0.7501224313175807,
+        "r2_status": "defined",
+        "spearman_status": "defined"
+      }
+    },
+    {
+      "seed": 2026,
+      "layer_index": 50,
+      "candidate_id": "c01",
+      "best_epoch": 6,
+      "train_fit": {
+        "r2": 0.7505169558938113,
+        "spearman": 0.8638139953590985,
+        "r2_status": "defined",
+        "spearman_status": "defined"
+      },
+      "inner_stop": {
+        "r2": 0.6335069837807938,
+        "spearman": 0.7857615415858924,
+        "r2_status": "defined",
+        "spearman_status": "defined"
+      },
+      "train": {
+        "r2": 0.7323482230375717,
+        "spearman": 0.8519932924321592,
+        "r2_status": "defined",
+        "spearman_status": "defined"
+      },
+      "validation": {
+        "r2": 0.5999548532624712,
+        "spearman": 0.7702947236509035,
+        "r2_status": "defined",
+        "spearman_status": "defined"
+      },
+      "test": {
+        "r2": 0.5856079510799344,
+        "spearman": 0.7565868187724649,
+        "r2_status": "defined",
+        "spearman_status": "defined"
+      }
+    }
+  ],
+  "aggregate_metrics": {
+    "train": {
+      "r2": {
+        "mean": 0.7369784579564268,
+        "sample_sd": 0.005679348910446518,
+        "status": "defined"
+      },
+      "spearman": {
+        "mean": 0.8536929623923345,
+        "sample_sd": 0.0023793123786975266,
+        "status": "defined"
+      }
+    },
+    "validation": {
+      "r2": {
+        "mean": 0.6012610819509047,
+        "sample_sd": 0.004611589964262016,
+        "status": "defined"
+      },
+      "spearman": {
+        "mean": 0.7697066261603522,
+        "sample_sd": 0.003391191658749796,
+        "status": "defined"
+      }
+    },
+    "test": {
+      "r2": {
+        "mean": 0.5809639676913316,
+        "sample_sd": 0.004028127638244939,
+        "status": "defined"
+      },
+      "spearman": {
+        "mean": 0.7527764667897205,
+        "sample_sd": 0.003383766717171664,
+        "status": "defined"
+      }
+    }
+  },
+  "selection": {
+    "estimator": "mlp",
+    "protocol": "mlp_fixed_holdout_v1",
+    "selected_layer": 50,
+    "selected_candidate_id": "c01",
+    "seeds": [
+      17,
+      42,
+      2026
+    ],
+    "selected_parameters": [
+      {
+        "seed": 17,
+        "binding": {
+          "identity_sha256": "0223e1a9e7b82cbb0b054c4a97a117d6348c09c5b8f34bfd91331bbb46feb72f",
+          "layer_index": 50,
+          "candidate_id": "c01",
+          "seed": 17,
+          "inner_split_sha256": "b3c73c104b319fccf1fe9e6eb4ff91c680142b0b5138e579263818dc16ed7174",
+          "scaler_sha256": "79413dbfb8fbe335056e07abbec7967a638137c230a013a0f9791ca25d945c41"
+        },
+        "best_file": "best-8.pt",
+        "best_sha256": "fc0e4fc7c27ffe2fb6615ebc95021b2ce061587ec2b4095d358360d474a9d647"
+      },
+      {
+        "seed": 42,
+        "binding": {
+          "identity_sha256": "0223e1a9e7b82cbb0b054c4a97a117d6348c09c5b8f34bfd91331bbb46feb72f",
+          "layer_index": 50,
+          "candidate_id": "c01",
+          "seed": 42,
+          "inner_split_sha256": "b3c73c104b319fccf1fe9e6eb4ff91c680142b0b5138e579263818dc16ed7174",
+          "scaler_sha256": "79413dbfb8fbe335056e07abbec7967a638137c230a013a0f9791ca25d945c41"
+        },
+        "best_file": "best-7.pt",
+        "best_sha256": "4aeed52775355e2fc2df0fcceddf023f828eb8d302d74a6e5c5fce60d942b39a"
+      },
+      {
+        "seed": 2026,
+        "binding": {
+          "identity_sha256": "0223e1a9e7b82cbb0b054c4a97a117d6348c09c5b8f34bfd91331bbb46feb72f",
+          "layer_index": 50,
+          "candidate_id": "c01",
+          "seed": 2026,
+          "inner_split_sha256": "b3c73c104b319fccf1fe9e6eb4ff91c680142b0b5138e579263818dc16ed7174",
+          "scaler_sha256": "79413dbfb8fbe335056e07abbec7967a638137c230a013a0f9791ca25d945c41"
+        },
+        "best_file": "best-6.pt",
+        "best_sha256": "5522c66cec4bb9c3fdd01ea3f85dfddc77f68d92b1b4462e1007809874cb5019"
+      }
+    ],
+    "selection_metric": "mean validation R2 across all seeds, mean rho, lower layer, lower config ID",
+    "fit_split": "inner_fit_only",
+    "selection_split": "validation",
+    "test_used_for_selection": false,
+    "identity_sha256": "0223e1a9e7b82cbb0b054c4a97a117d6348c09c5b8f34bfd91331bbb46feb72f",
+    "artifact_manifest_sha256": "131bed5266b5b0a5db612e9f61183cb4044019398fc6abe1fa4accabf277a17e",
+    "inner_split_sha256": "b3c73c104b319fccf1fe9e6eb4ff91c680142b0b5138e579263818dc16ed7174",
+    "candidate_table_sha256": "91e587072e0c45f9e5069b95d082d4a13fe71eaa97e93256029416b2b4681ae7",
+    "aggregation": "mean and sample SD of metrics, not ensemble predictions",
+    "refit": false,
+    "prior_test_results_observed": true
+  },
+  "identity": {
+    "schema_version": 1,
+    "artifact_manifest_sha256": "131bed5266b5b0a5db612e9f61183cb4044019398fc6abe1fa4accabf277a17e",
+    "n_samples": 9108,
+    "layer_indices": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63
+    ],
+    "hidden_dim": 5120,
+    "target_definition": "natural_log(1 + citation_count)",
+    "scaler": "StandardScaler(defaults), train only",
+    "selection": "mean validation R2 across three seeds, rho, lower layer/config",
+    "fit_split": "inner_fit_only",
+    "selection_split": "validation",
+    "test_used_for_selection": false,
+    "code_commit": "38b301d365dc16fce3a10ee2d1ab5f496dcb8ed6",
+    "implementation_sha256": {
+      "stages/probing/__init__.py": "0c9ee3ee72bae9bc80c1446c04a8df8658849b955e72b501d29dffc90b439637",
+      "stages/probing/checkpoints.py": "298e0e737780be693fa35aa10b1edb2739683837414782bc6dfd59ff5c278af3",
+      "stages/probing/data.py": "da1431e8f7707bf3e59571596e79f5a16f07f4c14f5a4fa18590ddf6bc246523",
+      "stages/probing/engine.py": "8bb79dae884cb6c759fea2bc89875d4601ecc56d7955c32f13981430baa74555",
+      "stages/probing/estimators/__init__.py": "185cb3e040db50f195da515ab1a41f49739be7a2bc51668d8a35a586b90bc160",
+      "stages/probing/estimators/mlp.py": "3e0459dd57a1063d76dc2857bae2480da36278542e4c58730fc36ce29bf1dc30",
+      "stages/probing/estimators/ols.py": "d835b069a59135b257785b8c13fde2f464a1320b486e524254597a45725f24ec",
+      "stages/probing/estimators/ridge.py": "774bb6b6bafd7401f493f255633670497636965a2e789c6a242ac94545e3b385",
+      "stages/probing/evaluation.py": "d16084dc2d4837665f93c4e268457cecb9523913ef4593096327264b7f0f3f7e",
+      "stages/probing/fit.py": "8aa8d6b5ff9dc66f0b326d3f55dd538cafde68812e234aa4a69bbd79dccb9d94",
+      "stages/probing/records.py": "869ce1b44e33c1f83a021cc3bcb1d6c3d27aae33f5e4626152249d37a26d78d3",
+      "stages/probing/report.py": "35b5e752e243158d25478632fabf2ccc0fb34f21de0f697673e2fb55f8df639e",
+      "stages/probing/reporting.py": "0f010f211536817371180003df0bcf1d67de975ec59d6862891cf67b481fbe1d",
+      "stages/probing/selection.py": "0e6a6c7a2f13e5facd33aa2c480063361baf276ea1a66d68211ac1ec0a57eb6c",
+      "stages/probing/source_guard.py": "544c30cd7fa7871b692c54d0f8ecad5ebda955637a7f33752a3dda56e92b3a47",
+      "stage7_mlp.py": "8ec80ddda7a85b808237b133f4c416fb4c194de382aad7a6d868984600ba2ed7"
+    },
+    "numeric_environment": {
+      "numpy": "2.2.6",
+      "scipy": "1.15.3",
+      "scikit-learn": "1.6.1",
+      "h5py": "3.13.0",
+      "torch": "2.8.0+cu128"
+    },
+    "source_provenance": null,
+    "legacy_audit_sha256": null,
+    "estimator": "mlp",
+    "protocol": "mlp_fixed_holdout_v1",
+    "mlp": {
+      "device": "cpu",
+      "width": 64,
+      "batch_size": 128,
+      "max_epochs": 200,
+      "patience": 15,
+      "min_delta": 0.0001,
+      "weight_decay": 0.001,
+      "seeds": [
+        17,
+        42,
+        2026
+      ],
+      "configs": [
+        {
+          "id": "c00",
+          "learning_rate": 0.001
+        },
+        {
+          "id": "c01",
+          "learning_rate": 0.0003
+        }
+      ],
+      "pilot": false,
+      "development": false
+    },
+    "numerical_policy": {
+      "dtype": "float32",
+      "activation": "ReLU",
+      "loss": "MSE(mean)",
+      "optimizer": "AdamW",
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "foreach": false,
+      "fused": false,
+      "bias_weight_decay": 0.0,
+      "dropout": 0.0,
+      "tf32": false,
+      "amp": false,
+      "initializer": "Linear.reset_parameters uniform +/-1/sqrt(fan_in)",
+      "deterministic_algorithms": true,
+      "cublas_workspace": ":4096:8",
+      "scaler_fit": "inner_fit_only",
+      "target": "unchanged log1p(citations)"
+    },
+    "preflight_layers": null,
+    "prior_test_results_observed": true,
+    "device_identity": {
+      "device": "cpu"
+    },
+    "artifact_file_sha256": "94b67f187181dbd57fac9279c6c6dffab2413c0ca31722a6a7629648b5c8ef7a"
+  },
+  "identity_sha256": "0223e1a9e7b82cbb0b054c4a97a117d6348c09c5b8f34bfd91331bbb46feb72f",
+  "artifact": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/artifacts/qwen32-full-9108-20261029/hidden_states.h5",
+  "code_commit": "38b301d365dc16fce3a10ee2d1ab5f496dcb8ed6",
+  "slurm_job_id": "1589805",
+  "split_counts": {
+    "train": 6375,
+    "validation": 1366,
+    "test": 1367
+  },
+  "test_evaluated": true,
+  "prediction_rows": 27324,
+  "resources": {
+    "SLURM_JOB_PARTITION": "cpu",
+    "SLURM_JOB_NODELIST": "w0005",
+    "SLURM_CPUS_PER_TASK": "4",
+    "SLURM_MEM_PER_NODE": "32768",
+    "OMP_NUM_THREADS": "4",
+    "OPENBLAS_NUM_THREADS": "4",
+    "MKL_NUM_THREADS": "4"
+  },
+  "execution": {
+    "python": "/home/liu_ziqu_neu/envs/pgr-aicr-gpu-20261028-cu128/bin/python",
+    "python_version": "3.12.10",
+    "hostname": "w0005",
+    "platform": "Linux-5.14.0-570.60.1+24.1.el9_6_ciq.x86_64-x86_64-with-glibc2.34"
+  },
+  "wall_seconds": 11.04054769105278
+}

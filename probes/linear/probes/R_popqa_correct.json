@@ -1,0 +1,55 @@
+{
+  "name": "R_popqa_correct",
+  "family": "R",
+  "trained_on": "popqa",
+  "kind": "logistic",
+  "output": "P(model's own greedy answer to the PopQA question is correct)  [sigmoid score]",
+  "our_layer_0based": 51,
+  "hf_hidden_states_index": 52,
+  "selected_layer": 51,
+  "candidate": "C2",
+  "C": 0.001,
+  "selection_rule": "mean validation AUROC, then AUPRC",
+  "selection_split": "validation",
+  "validation": {
+    "auroc": 0.906258447128709,
+    "auprc": 0.8089007638325592,
+    "log_loss": 0.33671545397007746,
+    "brier": 0.10663969394394893,
+    "positive_rate": 0.27897196261682244
+  },
+  "scaler": "StandardScaler fitted on the training split only (mean, scale = population std)",
+  "formula": "sigmoid(((x - mean) / scale) @ coefficient + intercept)",
+  "test_in_domain": {
+    "auroc": 0.9033169844407266,
+    "ap": 0.7664910054676155,
+    "n": 2140,
+    "positives": 533
+  },
+  "transfer": {
+    "cell": "popqa\u2192papers",
+    "metric": "auroc_R_any",
+    "value": 0.7847711158872501
+  },
+  "max_abs_diff_vs_saved": {
+    "frozen_code_path": 4.440892098500626e-16,
+    "exported_float64": 4.440892098500626e-16
+  },
+  "source_run": "qwen32-popqa-r-l2-20261112",
+  "code_commit": "65cf3b190d06bf6d2bff35de3957b25201cff6c1",
+  "jobs": [
+    {
+      "job_id": "1770948",
+      "status": "stage_completed",
+      "exit_code": 0,
+      "started_utc": "2026-11-12T23:46:14.670136+00:00"
+    },
+    {
+      "job_id": "1774002",
+      "status": "stage_completed",
+      "exit_code": 0,
+      "started_utc": "2026-11-13T04:50:03.683099+00:00"
+    }
+  ],
+  "parameter_file_sha256": "3122c96e280a88eccefecd7a64e5e384c0cb9ec8a4f2a60c30b8c3d3c7cc5fbe"
+}

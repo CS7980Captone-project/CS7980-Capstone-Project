@@ -1,0 +1,42 @@
+{
+  "protocol": "greedy_author_answers_v1",
+  "settings": {
+    "protocol": "greedy_author_answers_v1",
+    "max_new_tokens": 96,
+    "batch_size": 1,
+    "check_layers": [
+      46,
+      50,
+      51
+    ],
+    "max_relative_l2": 0.02,
+    "min_cosine": 0.999,
+    "output": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-generate-full-20261104/generation"
+  },
+  "status": "completed",
+  "total": 9108,
+  "done": 9108,
+  "skipped_existing": 0,
+  "new": 9108,
+  "slurm_job_id": "1660956",
+  "max_relative_l2": 0.0,
+  "min_cosine": 0.9999999999999998,
+  "phase": "done",
+  "wall_seconds": 15419.80015837797,
+  "samples_per_second": 0.6022575982100337,
+  "eta_seconds": 0.0,
+  "updated_utc": "2026-11-05T03:51:05Z",
+  "load_seconds": 296.63690893608145,
+  "model": {
+    "model": "Qwen/Qwen3-32B",
+    "revision_resolved": "9216db5781bf21249d130ec9da846c4624c16137",
+    "dtype": "bfloat16",
+    "attention_backend": "sdpa"
+  },
+  "finish_reasons": {
+    "eos": 8374,
+    "length": 734
+  },
+  "gpu_peak_allocated_gib": 61.243494510650635,
+  "last_sample": "d5c225b8dea7f54004b1f4461f051da05ab7b796"
+}

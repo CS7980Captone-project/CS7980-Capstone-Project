@@ -1,0 +1,216 @@
+{
+  "status": "completed",
+  "identity_sha256": "490b1e1c61b0e67526b3895b5c13b93509d31983a3accb4acf6059dfb2769d54",
+  "estimator": "logistic_none",
+  "task": "classification",
+  "targets": {
+    "R_any": {
+      "selected_layer": 49,
+      "selected_candidate": "none",
+      "per_seed": [
+        {
+          "seed": 0,
+          "train": {
+            "auroc": 1.0,
+            "auprc": 1.0,
+            "log_loss": 1.7225598603290063e-06,
+            "brier": 4.561286724135831e-10,
+            "positive_rate": 0.09019607843137255,
+            "n": 6375,
+            "positives": 575
+          },
+          "validation": {
+            "auroc": 0.7148693313625261,
+            "auprc": 0.24709684742462892,
+            "log_loss": 3.4015538561029333,
+            "brier": 0.12237759060476286,
+            "positive_rate": 0.08565153733528551,
+            "n": 1366,
+            "positives": 117
+          },
+          "test": {
+            "auroc": 0.6634273326910249,
+            "auprc": 0.21233107288174516,
+            "log_loss": 3.7641368763914818,
+            "brier": 0.1382702973806681,
+            "positive_rate": 0.0958302852962692,
+            "n": 1367,
+            "positives": 131
+          }
+        }
+      ],
+      "train": {
+        "auroc": {
+          "mean": 1.0,
+          "sd": 0.0
+        },
+        "auprc": {
+          "mean": 1.0,
+          "sd": 0.0
+        },
+        "log_loss": {
+          "mean": 1.7225598603290063e-06,
+          "sd": 0.0
+        },
+        "brier": {
+          "mean": 4.561286724135831e-10,
+          "sd": 0.0
+        },
+        "positive_rate": {
+          "mean": 0.09019607843137255,
+          "sd": 0.0
+        }
+      },
+      "validation": {
+        "auroc": {
+          "mean": 0.7148693313625261,
+          "sd": 0.0
+        },
+        "auprc": {
+          "mean": 0.24709684742462892,
+          "sd": 0.0
+        },
+        "log_loss": {
+          "mean": 3.4015538561029333,
+          "sd": 0.0
+        },
+        "brier": {
+          "mean": 0.12237759060476286,
+          "sd": 0.0
+        },
+        "positive_rate": {
+          "mean": 0.08565153733528551,
+          "sd": 0.0
+        }
+      },
+      "test": {
+        "auroc": {
+          "mean": 0.6634273326910249,
+          "sd": 0.0
+        },
+        "auprc": {
+          "mean": 0.21233107288174516,
+          "sd": 0.0
+        },
+        "log_loss": {
+          "mean": 3.7641368763914818,
+          "sd": 0.0
+        },
+        "brier": {
+          "mean": 0.1382702973806681,
+          "sd": 0.0
+        },
+        "positive_rate": {
+          "mean": 0.0958302852962692,
+          "sd": 0.0
+        }
+      },
+      "predictions_csv": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-r-logistic-none-20261104/grid/predictions_R_any.csv",
+      "predictions_sha256": "6767e0aaeece71121381cf1da5ec2e4689bf0022cd95692042d06fdc8c82bae5"
+    },
+    "R_strict": {
+      "selected_layer": 51,
+      "selected_candidate": "none",
+      "per_seed": [
+        {
+          "seed": 0,
+          "train": {
+            "auroc": 1.0,
+            "auprc": 1.0,
+            "log_loss": 1.3460704055372283e-06,
+            "brier": 3.442252180450716e-10,
+            "positive_rate": 0.01396078431372549,
+            "n": 6375,
+            "positives": 89
+          },
+          "validation": {
+            "auroc": 0.9391369095794619,
+            "auprc": 0.34508526258911976,
+            "log_loss": 0.3621613081683976,
+            "brier": 0.01724513640495264,
+            "positive_rate": 0.01683748169838946,
+            "n": 1366,
+            "positives": 23
+          },
+          "test": {
+            "auroc": 0.8935412026726057,
+            "auprc": 0.3956408136849572,
+            "log_loss": 0.2860740882410028,
+            "brier": 0.013133952782533643,
+            "positive_rate": 0.014630577907827359,
+            "n": 1367,
+            "positives": 20
+          }
+        }
+      ],
+      "train": {
+        "auroc": {
+          "mean": 1.0,
+          "sd": 0.0
+        },
+        "auprc": {
+          "mean": 1.0,
+          "sd": 0.0
+        },
+        "log_loss": {
+          "mean": 1.3460704055372283e-06,
+          "sd": 0.0
+        },
+        "brier": {
+          "mean": 3.442252180450716e-10,
+          "sd": 0.0
+        },
+        "positive_rate": {
+          "mean": 0.01396078431372549,
+          "sd": 0.0
+        }
+      },
+      "validation": {
+        "auroc": {
+          "mean": 0.9391369095794619,
+          "sd": 0.0
+        },
+        "auprc": {
+          "mean": 0.34508526258911976,
+          "sd": 0.0
+        },
+        "log_loss": {
+          "mean": 0.3621613081683976,
+          "sd": 0.0
+        },
+        "brier": {
+          "mean": 0.01724513640495264,
+          "sd": 0.0
+        },
+        "positive_rate": {
+          "mean": 0.01683748169838946,
+          "sd": 0.0
+        }
+      },
+      "test": {
+        "auroc": {
+          "mean": 0.8935412026726057,
+          "sd": 0.0
+        },
+        "auprc": {
+          "mean": 0.3956408136849572,
+          "sd": 0.0
+        },
+        "log_loss": {
+          "mean": 0.2860740882410028,
+          "sd": 0.0
+        },
+        "brier": {
+          "mean": 0.013133952782533643,
+          "sd": 0.0
+        },
+        "positive_rate": {
+          "mean": 0.014630577907827359,
+          "sd": 0.0
+        }
+      },
+      "predictions_csv": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-r-logistic-none-20261104/grid/predictions_R_strict.csv",
+      "predictions_sha256": "5946115f4bd0d7fe61db6dccd4476e98bca089b8a57893c7b718c611d0df4ed9"
+    }
+  }
+}

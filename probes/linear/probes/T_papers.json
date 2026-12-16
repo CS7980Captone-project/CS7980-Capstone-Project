@@ -1,0 +1,51 @@
+{
+  "name": "T_papers",
+  "family": "T",
+  "trained_on": "papers",
+  "kind": "ridge",
+  "output": "predicted logit T = logsumexp(Yes logits) - logsumexp(No logits) for 'Do you know the authors of the paper titled ...?'  [regression]",
+  "our_layer_0based": 49,
+  "hf_hidden_states_index": 50,
+  "selected_layer": 49,
+  "candidate": "a5",
+  "alpha": 1000.0,
+  "selection_rule": "mean validation R2, then Spearman",
+  "selection_split": "validation",
+  "validation": {
+    "r2": 0.9270156082083756,
+    "spearman": 0.9589477265961426
+  },
+  "scaler": "StandardScaler fitted on the training split only (mean, scale = population std)",
+  "formula": "((x - mean) / scale) @ coefficient + intercept",
+  "test_in_domain": {
+    "r2": 0.9266513050399299,
+    "spearman": 0.953764183202074,
+    "n": 1367
+  },
+  "transfer": {
+    "cell": "papers\u2192popqa_test",
+    "metric": "spearman_vs_logit_T",
+    "value": 0.7053642046261366
+  },
+  "max_abs_diff_vs_saved": {
+    "frozen_code_path": 9.5367431640625e-07,
+    "exported_float64": 2.0688445339089867e-06
+  },
+  "source_run": "qwen32-t-ridge-fp32-20261105",
+  "code_commit": "cfc878f88b51f3837e51390205dcd5ae6e12704e",
+  "jobs": [
+    {
+      "job_id": "1665045",
+      "status": "stage_completed",
+      "exit_code": 0,
+      "started_utc": "2026-11-05T09:24:25.539739+00:00"
+    },
+    {
+      "job_id": "1671114",
+      "status": "stage_completed",
+      "exit_code": 0,
+      "started_utc": "2026-11-05T18:23:01.995474+00:00"
+    }
+  ],
+  "parameter_file_sha256": "0f9eee542cb0c011f48c7144b2050d05f73b5cba82160619ac2665e2f20ec1e4"
+}

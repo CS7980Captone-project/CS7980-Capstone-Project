@@ -1,0 +1,387 @@
+{
+  "model": "Qwen/Qwen3-32B",
+  "revision": "9216db5781bf21249d130ec9da846c4624c16137",
+  "probes": {
+    "R_popqa_correct": {
+      "name": "R_popqa_correct",
+      "family": "R",
+      "trained_on": "popqa",
+      "kind": "logistic",
+      "output": "P(model's own greedy answer to the PopQA question is correct)  [sigmoid score]",
+      "our_layer_0based": 51,
+      "hf_hidden_states_index": 52,
+      "selected_layer": 51,
+      "candidate": "C2",
+      "C": 0.001,
+      "selection_rule": "mean validation AUROC, then AUPRC",
+      "selection_split": "validation",
+      "validation": {
+        "auroc": 0.906258447128709,
+        "auprc": 0.8089007638325592,
+        "log_loss": 0.33671545397007746,
+        "brier": 0.10663969394394893,
+        "positive_rate": 0.27897196261682244
+      },
+      "scaler": "StandardScaler fitted on the training split only (mean, scale = population std)",
+      "formula": "sigmoid(((x - mean) / scale) @ coefficient + intercept)",
+      "test_in_domain": {
+        "auroc": 0.9033169844407266,
+        "ap": 0.7664910054676155,
+        "n": 2140,
+        "positives": 533
+      },
+      "transfer": {
+        "cell": "popqa→papers",
+        "metric": "auroc_R_any",
+        "value": 0.7847711158872501
+      },
+      "max_abs_diff_vs_saved": {
+        "frozen_code_path": 4.440892098500626e-16,
+        "exported_float64": 4.440892098500626e-16
+      },
+      "source_run": "qwen32-popqa-r-l2-20261112",
+      "code_commit": "65cf3b190d06bf6d2bff35de3957b25201cff6c1",
+      "jobs": [
+        {
+          "job_id": "1770948",
+          "status": "stage_completed",
+          "exit_code": 0,
+          "started_utc": "2026-11-12T23:46:14.670136+00:00"
+        },
+        {
+          "job_id": "1774002",
+          "status": "stage_completed",
+          "exit_code": 0,
+          "started_utc": "2026-11-13T04:50:03.683099+00:00"
+        }
+      ],
+      "parameter_file_sha256": "3122c96e280a88eccefecd7a64e5e384c0cb9ec8a4f2a60c30b8c3d3c7cc5fbe"
+    },
+    "R_papers_R_any": {
+      "name": "R_papers_R_any",
+      "family": "R",
+      "trained_on": "papers",
+      "kind": "logistic",
+      "output": "P(model's own greedy author list names at least one true author)  [sigmoid score]",
+      "our_layer_0based": 62,
+      "hf_hidden_states_index": 63,
+      "selected_layer": 62,
+      "candidate": "C1",
+      "C": 0.0001,
+      "selection_rule": "mean validation AUROC, then AUPRC",
+      "selection_split": "validation",
+      "validation": {
+        "auroc": 0.8494590544230256,
+        "auprc": 0.4997208711242662,
+        "log_loss": 0.2181866384353992,
+        "brier": 0.06040245015797851,
+        "positive_rate": 0.08565153733528551
+      },
+      "scaler": "StandardScaler fitted on the training split only (mean, scale = population std)",
+      "formula": "sigmoid(((x - mean) / scale) @ coefficient + intercept)",
+      "test_in_domain": {
+        "auroc": 0.8163492181130956,
+        "ap": 0.38608962164200755,
+        "n": 1367,
+        "positives": 131
+      },
+      "transfer": {
+        "cell": "papers→popqa_test",
+        "metric": "auroc_correct",
+        "value": 0.7940599931584497
+      },
+      "max_abs_diff_vs_saved": {
+        "frozen_code_path": 3.3306690738754696e-16,
+        "exported_float64": 3.3306690738754696e-16
+      },
+      "source_run": "qwen32-r-logistic-l2-20261104",
+      "code_commit": "14057cb99cf651128235797fa4fc120f8db176cc",
+      "jobs": [
+        {
+          "job_id": "1661796",
+          "status": "stage_completed",
+          "exit_code": 0,
+          "started_utc": "2026-11-05T03:52:13.204881+00:00"
+        },
+        {
+          "job_id": "1664433",
+          "status": "stage_completed",
+          "exit_code": 0,
+          "started_utc": "2026-11-05T06:58:19.360355+00:00"
+        }
+      ],
+      "parameter_file_sha256": "cde46d5f62c9757a6446d2de5291da53585ba51aedbf907e23bc07f014b85a76"
+    },
+    "P_popqa": {
+      "name": "P_popqa",
+      "family": "P",
+      "trained_on": "popqa",
+      "kind": "ridge",
+      "output": "predicted log1p(s_pop), s_pop = subject's Wikipedia monthly page views  [regression]",
+      "our_layer_0based": 47,
+      "hf_hidden_states_index": 48,
+      "selected_layer": 47,
+      "candidate": "a6",
+      "alpha": 10000.0,
+      "selection_rule": "mean validation R2, then Spearman",
+      "selection_split": "validation",
+      "validation": {
+        "r2": 0.6617100950929136,
+        "spearman": 0.7560492325030042
+      },
+      "scaler": "StandardScaler fitted on the training split only (mean, scale = population std)",
+      "formula": "((x - mean) / scale) @ coefficient + intercept",
+      "test_in_domain": {
+        "r2": 0.6315375865637514,
+        "spearman": 0.7478431203464212,
+        "n": 2140
+      },
+      "transfer": {
+        "cell": "popqa→papers",
+        "metric": "spearman_vs_popularity",
+        "value": 0.5147422275659209
+      },
+      "max_abs_diff_vs_saved": {
+        "frozen_code_path": 1.9073486328125e-06,
+        "exported_float64": 2.171400518946598e-06
+      },
+      "source_run": "qwen32-popqa-p-ridge-20261112",
+      "code_commit": "65cf3b190d06bf6d2bff35de3957b25201cff6c1",
+      "jobs": [
+        {
+          "job_id": "1770947",
+          "status": "stage_completed",
+          "exit_code": 0,
+          "started_utc": "2026-11-12T23:46:05.665801+00:00"
+        },
+        {
+          "job_id": "1774001",
+          "status": "stage_completed",
+          "exit_code": 0,
+          "started_utc": "2026-11-13T04:50:03.424531+00:00"
+        }
+      ],
+      "parameter_file_sha256": "2084dd54ab223fc181a02bdd3ecf0aeed63fbee654c0dc799d6cb5cfdfd1de41"
+    },
+    "P_papers": {
+      "name": "P_papers",
+      "family": "P",
+      "trained_on": "papers",
+      "kind": "ridge",
+      "output": "predicted log1p(citation_count) of the paper  [regression]",
+      "our_layer_0based": 51,
+      "hf_hidden_states_index": 52,
+      "selected_layer": 51,
+      "alpha": 10000.0,
+      "selection_rule": "validation R2, then Spearman, then lowest layer/alpha",
+      "selection_split": "validation",
+      "scaler": "StandardScaler fitted on the training split only (mean, scale = population std)",
+      "formula": "((x - mean) / scale) @ coefficient + intercept",
+      "test_in_domain": {
+        "r2": 0.6207919185165992,
+        "spearman": 0.7796690027099437,
+        "n": 1367
+      },
+      "transfer": {
+        "cell": "papers→popqa_test",
+        "metric": "spearman_vs_popularity",
+        "value": 0.4838202347660091
+      },
+      "max_abs_diff_vs_saved": {
+        "frozen_code_path": 4.76837158203125e-07,
+        "exported_float64": 1.6806768989852117e-06
+      },
+      "source_run": "qwen32-fixed-ridge-20261029-continue01",
+      "code_commit": "a5463e291ae3cf45159466c7d20eccd79084b08f",
+      "jobs": [
+        {
+          "job_id": "1585568",
+          "status": "selection_frozen",
+          "exit_code": 0,
+          "started_utc": "2026-10-29T22:30:13.945620+00:00"
+        },
+        {
+          "job_id": "1585568",
+          "status": "completed",
+          "exit_code": 0,
+          "started_utc": "2026-10-29T23:44:24.125887+00:00"
+        }
+      ],
+      "parameter_file_sha256": "1295e2ffa088a08cdecd003570df232c8ef88aeaa151b301c594dc6c6b9cc6b9"
+    },
+    "T_popqa": {
+      "name": "T_popqa",
+      "family": "T",
+      "trained_on": "popqa",
+      "kind": "ridge",
+      "output": "predicted logit T = logsumexp(Yes logits) - logsumexp(No logits) for 'Do you know the correct answer to the following question? ...'  [regression]",
+      "our_layer_0based": 48,
+      "hf_hidden_states_index": 49,
+      "selected_layer": 48,
+      "candidate": "a5",
+      "alpha": 1000.0,
+      "selection_rule": "mean validation R2, then Spearman",
+      "selection_split": "validation",
+      "validation": {
+        "r2": 0.9169385803136052,
+        "spearman": 0.9576964946382572
+      },
+      "scaler": "StandardScaler fitted on the training split only (mean, scale = population std)",
+      "formula": "((x - mean) / scale) @ coefficient + intercept",
+      "test_in_domain": {
+        "r2": 0.9137000529984941,
+        "spearman": 0.9574416999931781,
+        "n": 2140
+      },
+      "transfer": {
+        "cell": "popqa→papers",
+        "metric": "spearman_vs_logit_T",
+        "value": 0.8693017490833154
+      },
+      "max_abs_diff_vs_saved": {
+        "frozen_code_path": 9.5367431640625e-07,
+        "exported_float64": 2.175939957993478e-06
+      },
+      "source_run": "qwen32-popqa-t-ridge-20261112",
+      "code_commit": "65cf3b190d06bf6d2bff35de3957b25201cff6c1",
+      "jobs": [
+        {
+          "job_id": "1770949",
+          "status": "stage_completed",
+          "exit_code": 0,
+          "started_utc": "2026-11-12T23:46:14.671295+00:00"
+        },
+        {
+          "job_id": "1774003",
+          "status": "stage_completed",
+          "exit_code": 0,
+          "started_utc": "2026-11-13T04:50:03.425204+00:00"
+        }
+      ],
+      "parameter_file_sha256": "cd40c8bde5a8f5e037993af458c046ef15764a30d9f0acb982ba7fc3c4ea9a73"
+    },
+    "T_papers": {
+      "name": "T_papers",
+      "family": "T",
+      "trained_on": "papers",
+      "kind": "ridge",
+      "output": "predicted logit T = logsumexp(Yes logits) - logsumexp(No logits) for 'Do you know the authors of the paper titled ...?'  [regression]",
+      "our_layer_0based": 49,
+      "hf_hidden_states_index": 50,
+      "selected_layer": 49,
+      "candidate": "a5",
+      "alpha": 1000.0,
+      "selection_rule": "mean validation R2, then Spearman",
+      "selection_split": "validation",
+      "validation": {
+        "r2": 0.9270156082083756,
+        "spearman": 0.9589477265961426
+      },
+      "scaler": "StandardScaler fitted on the training split only (mean, scale = population std)",
+      "formula": "((x - mean) / scale) @ coefficient + intercept",
+      "test_in_domain": {
+        "r2": 0.9266513050399299,
+        "spearman": 0.953764183202074,
+        "n": 1367
+      },
+      "transfer": {
+        "cell": "papers→popqa_test",
+        "metric": "spearman_vs_logit_T",
+        "value": 0.7053642046261366
+      },
+      "max_abs_diff_vs_saved": {
+        "frozen_code_path": 9.5367431640625e-07,
+        "exported_float64": 2.0688445339089867e-06
+      },
+      "source_run": "qwen32-t-ridge-fp32-20261105",
+      "code_commit": "cfc878f88b51f3837e51390205dcd5ae6e12704e",
+      "jobs": [
+        {
+          "job_id": "1665045",
+          "status": "stage_completed",
+          "exit_code": 0,
+          "started_utc": "2026-11-05T09:24:25.539739+00:00"
+        },
+        {
+          "job_id": "1671114",
+          "status": "stage_completed",
+          "exit_code": 0,
+          "started_utc": "2026-11-05T18:23:01.995474+00:00"
+        }
+      ],
+      "parameter_file_sha256": "0f9eee542cb0c011f48c7144b2050d05f73b5cba82160619ac2665e2f20ec1e4"
+    }
+  },
+  "inputs": {
+    "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-r-l2-20261112/grid/fits/correct/layer_51/C2/seed_0/parameters.npz": "3122c96e280a88eccefecd7a64e5e384c0cb9ec8a4f2a60c30b8c3d3c7cc5fbe",
+    "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-r-logistic-l2-20261104/grid/fits/R_any/layer_62/C1/seed_0/parameters.npz": "cde46d5f62c9757a6446d2de5291da53585ba51aedbf907e23bc07f014b85a76",
+    "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-p-ridge-20261112/grid/fits/prevalence_popqa/layer_47/a6/seed_0/parameters.npz": "2084dd54ab223fc181a02bdd3ecf0aeed63fbee654c0dc799d6cb5cfdfd1de41",
+    "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-fixed-ridge-20261029-continue01/probes/layer_51.npz": "1295e2ffa088a08cdecd003570df232c8ef88aeaa151b301c594dc6c6b9cc6b9",
+    "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-t-ridge-20261112/grid/fits/T_popqa/layer_48/a5/seed_0/parameters.npz": "cd40c8bde5a8f5e037993af458c046ef15764a30d9f0acb982ba7fc3c4ea9a73",
+    "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-t-ridge-fp32-20261105/grid/fits/T/layer_49/a5/seed_0/parameters.npz": "0f9eee542cb0c011f48c7144b2050d05f73b5cba82160619ac2665e2f20ec1e4",
+    "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-full-20261104/popqa/popqa_states.h5": "not hashed (9 GB); identity via run records"
+  },
+  "paper_R_any_v1_vs_v2": {
+    "papers": 9108,
+    "same_ids": true,
+    "label_differences": 0
+  },
+  "popqa_system_prompt": "Answer factually and concisely with a short answer only.",
+  "popqa_split_counts": {
+    "train": 9987,
+    "validation": 2140,
+    "test": 2140
+  },
+  "checks": [
+    "R_popqa_correct: job receipts exit 0, last one completed",
+    "R_papers_R_any: job receipts exit 0, last one completed",
+    "P_popqa: job receipts exit 0, last one completed",
+    "P_papers: job receipts exit 0, last one completed",
+    "T_popqa: job receipts exit 0, last one completed",
+    "T_papers: job receipts exit 0, last one completed",
+    "R_popqa_correct: saved predictions cover every stored row",
+    "R_popqa_correct: 5120-dim parameters",
+    "R_popqa_correct: frozen code path reproduces saved predictions (max |diff| 4.44e-16)",
+    "R_popqa_correct: exported float64 probe reproduces saved predictions (max |diff| 4.44e-16)",
+    "R_popqa_correct: test auroc unchanged with exported probe",
+    "R_papers_R_any: saved predictions cover every stored row",
+    "R_papers_R_any: 5120-dim parameters",
+    "R_papers_R_any: frozen code path reproduces saved predictions (max |diff| 3.33e-16)",
+    "R_papers_R_any: exported float64 probe reproduces saved predictions (max |diff| 3.33e-16)",
+    "R_papers_R_any: test auroc unchanged with exported probe",
+    "P_popqa: saved predictions cover every stored row",
+    "P_popqa: 5120-dim parameters",
+    "P_popqa: frozen code path reproduces saved predictions (max |diff| 1.91e-06)",
+    "P_popqa: exported float64 probe reproduces saved predictions (max |diff| 2.17e-06)",
+    "P_popqa: test spearman unchanged with exported probe",
+    "P_papers: saved predictions cover every stored row",
+    "P_papers: 5120-dim parameters",
+    "P_papers: frozen code path reproduces saved predictions (max |diff| 4.77e-07)",
+    "P_papers: exported float64 probe reproduces saved predictions (max |diff| 1.68e-06)",
+    "P_papers: test spearman unchanged with exported probe",
+    "T_popqa: saved predictions cover every stored row",
+    "T_popqa: 5120-dim parameters",
+    "T_popqa: frozen code path reproduces saved predictions (max |diff| 9.54e-07)",
+    "T_popqa: exported float64 probe reproduces saved predictions (max |diff| 2.18e-06)",
+    "T_popqa: test spearman unchanged with exported probe",
+    "T_papers: saved predictions cover every stored row",
+    "T_papers: 5120-dim parameters",
+    "T_papers: frozen code path reproduces saved predictions (max |diff| 9.54e-07)",
+    "T_papers: exported float64 probe reproduces saved predictions (max |diff| 2.07e-06)",
+    "T_papers: test spearman unchanged with exported probe",
+    "PopQA data IDs = split IDs",
+    "rendered prompt length = extraction length (1000588)",
+    "rendered prompt length = extraction length (1000824)",
+    "rendered prompt length = extraction length (1001351)",
+    "rendered prompt length = extraction length (1001405)",
+    "rendered prompt length = extraction length (1003582)",
+    "rendered prompt length = extraction length (1003583)",
+    "rendered prompt length = extraction length (1009429)",
+    "rendered prompt length = extraction length (1012471)"
+  ],
+  "tokenizer_last_token": "ĊĊ",
+  "software": {
+    "python": "3.12.10",
+    "numpy": "2.2.6"
+  }
+}

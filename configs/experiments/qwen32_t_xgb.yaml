@@ -1,0 +1,11 @@
+# Plan 3 Step 4: T probe (XGBoost) on logit(T_main); layers = T Ridge's chosen layer 49 (job 1665045, selection
+# verified) plus 16, 32, 48, 63.
+extends: qwen32.yaml
+probe_grid:
+  protocol: layer_grid_v1
+  estimator: xgboost
+  targets: [T]
+  layers: [16, 32, 48, 49, 63]
+  scored: ${workspace}/runs/qwen32-self-assess-fp32-20261105/t/t_scores.tsv.gz
+  output: ${run}/grid
+  threads: 8

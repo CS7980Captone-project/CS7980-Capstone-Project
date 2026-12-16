@@ -1,0 +1,11 @@
+# Representation protocol, independent of a machine or scheduler.
+model:
+  name_or_path: Qwen/Qwen3-32B
+  revision: 9216db5781bf21249d130ec9da846c4624c16137
+  adapter: hf_causal
+  dtype: bfloat16
+  attention_backend: sdpa
+  device_map: cuda:0
+  require_single_gpu: true
+  local_files_only: true
+  trust_remote_code: false

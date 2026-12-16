@@ -1,0 +1,14 @@
+{
+  "status": "completed",
+  "phase": "test_evaluated",
+  "estimator": "xgboost",
+  "task": "classification",
+  "total_fits": 288,
+  "completed_fits": 0,
+  "fitted_now": 0,
+  "resumed": 0,
+  "best_validation": null,
+  "wall_seconds": 9.749547529034317,
+  "eta_seconds": null,
+  "updated_utc": "2026-11-05T08:05:53Z"
+}

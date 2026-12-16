@@ -1,0 +1,51 @@
+{
+  "name": "T_popqa",
+  "family": "T",
+  "trained_on": "popqa",
+  "kind": "ridge",
+  "output": "predicted logit T = logsumexp(Yes logits) - logsumexp(No logits) for 'Do you know the correct answer to the following question? ...'  [regression]",
+  "our_layer_0based": 48,
+  "hf_hidden_states_index": 49,
+  "selected_layer": 48,
+  "candidate": "a5",
+  "alpha": 1000.0,
+  "selection_rule": "mean validation R2, then Spearman",
+  "selection_split": "validation",
+  "validation": {
+    "r2": 0.9169385803136052,
+    "spearman": 0.9576964946382572
+  },
+  "scaler": "StandardScaler fitted on the training split only (mean, scale = population std)",
+  "formula": "((x - mean) / scale) @ coefficient + intercept",
+  "test_in_domain": {
+    "r2": 0.9137000529984941,
+    "spearman": 0.9574416999931781,
+    "n": 2140
+  },
+  "transfer": {
+    "cell": "popqa\u2192papers",
+    "metric": "spearman_vs_logit_T",
+    "value": 0.8693017490833154
+  },
+  "max_abs_diff_vs_saved": {
+    "frozen_code_path": 9.5367431640625e-07,
+    "exported_float64": 2.175939957993478e-06
+  },
+  "source_run": "qwen32-popqa-t-ridge-20261112",
+  "code_commit": "65cf3b190d06bf6d2bff35de3957b25201cff6c1",
+  "jobs": [
+    {
+      "job_id": "1770949",
+      "status": "stage_completed",
+      "exit_code": 0,
+      "started_utc": "2026-11-12T23:46:14.671295+00:00"
+    },
+    {
+      "job_id": "1774003",
+      "status": "stage_completed",
+      "exit_code": 0,
+      "started_utc": "2026-11-13T04:50:03.425204+00:00"
+    }
+  ],
+  "parameter_file_sha256": "cd40c8bde5a8f5e037993af458c046ef15764a30d9f0acb982ba7fc3c4ea9a73"
+}

@@ -1,0 +1,10 @@
+extends: protocol.yaml
+model:
+  name_or_path: Qwen/Qwen3-32B
+  revision: 9216db5781bf21249d130ec9da846c4624c16137
+  adapter: hf_causal
+extraction:
+  output: outputs/v2/qwen32/hidden_states.h5
+  plan: outputs/v2/qwen32/plan.json
+probe:
+  output: outputs/v2/qwen32/probes

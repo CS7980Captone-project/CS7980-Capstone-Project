@@ -1,0 +1,23 @@
+{
+  "site_version": 1,
+  "name": "aicr",
+  "workspace_root": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag",
+  "python": "/home/liu_ziqu_neu/envs/pgr-aicr-gpu-20261028-cu128/bin/python",
+  "hf_home": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/hf-cache",
+  "scheduler": {
+    "partition": "rtx-batch",
+    "account": "p2026_0130_neu",
+    "qos": "normal",
+    "cpus": 8,
+    "memory": "96G",
+    "time": "04:00:00",
+    "signal_seconds": 120,
+    "gpu": {
+      "gres": "gpu:rtx_pro_6000:1",
+      "gpus": null,
+      "constraint": null,
+      "expected_name_regex": "(?i)RTX.*PRO.*6000",
+      "minimum_memory_mib": 90000
+    }
+  }
+}

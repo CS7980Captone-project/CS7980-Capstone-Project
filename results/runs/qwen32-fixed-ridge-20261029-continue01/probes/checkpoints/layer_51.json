@@ -1,0 +1,111 @@
+{
+  "identity_sha256": "92f9a9b29155405a6278056e1c7551745b9a7baf33ef692ae6b42160d9469042",
+  "layer_index": 51,
+  "position": 51,
+  "alpha": 10000.0,
+  "validation": {
+    "r2": 0.6417838907623086,
+    "spearman": 0.7940449928213238,
+    "r2_status": "defined",
+    "spearman_status": "defined"
+  },
+  "train": {
+    "r2": 0.6751629461750566,
+    "spearman": 0.8145077144913262,
+    "r2_status": "defined",
+    "spearman_status": "defined"
+  },
+  "candidates": [
+    {
+      "alpha": 0.01,
+      "r2": -1.0762180734498217,
+      "spearman": 0.4526663890615437,
+      "r2_status": "defined",
+      "spearman_status": "defined"
+    },
+    {
+      "alpha": 0.1,
+      "r2": -0.9836879371043079,
+      "spearman": 0.46119321384615947,
+      "r2_status": "defined",
+      "spearman_status": "defined"
+    },
+    {
+      "alpha": 1.0,
+      "r2": -0.501607200070918,
+      "spearman": 0.5149027437938462,
+      "r2_status": "defined",
+      "spearman_status": "defined"
+    },
+    {
+      "alpha": 10.0,
+      "r2": 0.20104726522540328,
+      "spearman": 0.6440486174600606,
+      "r2_status": "defined",
+      "spearman_status": "defined"
+    },
+    {
+      "alpha": 100.0,
+      "r2": 0.5408240346527116,
+      "spearman": 0.750275687370291,
+      "r2_status": "defined",
+      "spearman_status": "defined"
+    },
+    {
+      "alpha": 1000.0,
+      "r2": 0.6334354025894589,
+      "spearman": 0.7893888528930271,
+      "r2_status": "defined",
+      "spearman_status": "defined"
+    },
+    {
+      "alpha": 10000.0,
+      "r2": 0.6417838907623086,
+      "spearman": 0.7940449928213238,
+      "r2_status": "defined",
+      "spearman_status": "defined"
+    }
+  ],
+  "parameter_sha256": "1295e2ffa088a08cdecd003570df232c8ef88aeaa151b301c594dc6c6b9cc6b9",
+  "read_seconds": 2.2422016309574246,
+  "candidate_times": [
+    {
+      "alpha": 0.01,
+      "source": "fitted",
+      "seconds": 23.951072149910033
+    },
+    {
+      "alpha": 0.1,
+      "source": "fitted",
+      "seconds": 22.604653061018325
+    },
+    {
+      "alpha": 1.0,
+      "source": "fitted",
+      "seconds": 15.640569101087749
+    },
+    {
+      "alpha": 10.0,
+      "source": "fitted",
+      "seconds": 6.734212815063074
+    },
+    {
+      "alpha": 100.0,
+      "source": "fitted",
+      "seconds": 2.514537405106239
+    },
+    {
+      "alpha": 1000.0,
+      "source": "fitted",
+      "seconds": 1.0271248010685667
+    },
+    {
+      "alpha": 10000.0,
+      "source": "fitted",
+      "seconds": 0.5199597370810807
+    }
+  ],
+  "wall_seconds": 75.46096692606807,
+  "status": "completed",
+  "record_sha256": "da447cd8bfe9b56a64e7a09a463b31cb4e8c5292aea894bb203f74043b460e37"
+}

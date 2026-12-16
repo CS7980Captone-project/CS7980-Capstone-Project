@@ -1,0 +1,13 @@
+# STEP 08 reverse transfer, Stage 2: R probe (XGBoost); layers = PopQA R L2's chosen layer 51 (job 1770948, selection verified) plus 16, 32, 48, 63.
+extends: qwen32.yaml
+probe_grid:
+  protocol: layer_grid_v1
+  source: popqa
+  states: ${workspace}/runs/qwen32-popqa-full-20261104/popqa/popqa_states.h5
+  split_file: ${workspace}/runs/qwen32-popqa-split-20261112/split/popqa_split.json
+  estimator: xgboost
+  targets: [correct]
+  layers: [16, 32, 48, 51, 63]
+  scored: ${workspace}/runs/qwen32-popqa-split-20261112/split/popqa_targets.tsv.gz
+  output: ${run}/grid
+  threads: 8

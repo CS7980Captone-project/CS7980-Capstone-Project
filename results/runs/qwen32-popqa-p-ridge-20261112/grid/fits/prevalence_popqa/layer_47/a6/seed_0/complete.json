@@ -1,0 +1,23 @@
+{
+  "identity_sha256": "638012d5bb4539a952ee2685f82f6836141c077befc2f7659e6e9d52c680bf64",
+  "target": "prevalence_popqa",
+  "layer": 47,
+  "candidate": "a6",
+  "seed": 0,
+  "parameter_file": "parameters.npz",
+  "parameter_sha256": "2084dd54ab223fc181a02bdd3ecf0aeed63fbee654c0dc799d6cb5cfdfd1de41",
+  "train": {
+    "r2": 0.6928623264452474,
+    "spearman": 0.786695156853702,
+    "r2_status": "defined",
+    "spearman_status": "defined"
+  },
+  "validation": {
+    "r2": 0.6617100950929136,
+    "spearman": 0.7560492325030042,
+    "r2_status": "defined",
+    "spearman_status": "defined"
+  },
+  "status": "completed",
+  "record_sha256": "04fa8e2665e0819cd1af36986213055030369d15eaa05fee2ddd012d53ee86dc"
+}

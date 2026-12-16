@@ -1,0 +1,26 @@
+{
+  "identity_sha256": "c819422cc82585190e06ba13a15697357dd682fd10956181a4793395595d560f",
+  "target": "prevalence_popqa",
+  "layer": 49,
+  "candidate": "c01",
+  "seed": 2026,
+  "parameter_file": "best-12.pt",
+  "parameter_sha256": "c1339b74fba63c6aee49ae67150ddd2ac4a2f4e5597321bc62c1d7b6726880d8",
+  "best_epoch": 12,
+  "epochs": 27,
+  "stop_mse": 1.6623618602752686,
+  "train": {
+    "r2": 0.7497482315592398,
+    "spearman": 0.8309591960154099,
+    "r2_status": "defined",
+    "spearman_status": "defined"
+  },
+  "validation": {
+    "r2": 0.6461586773446568,
+    "spearman": 0.7484577536215549,
+    "r2_status": "defined",
+    "spearman_status": "defined"
+  },
+  "status": "completed",
+  "record_sha256": "b300a1e2806feec75db26f90bc913f2ef778a246e931df578b1a2d002d2c9593"
+}

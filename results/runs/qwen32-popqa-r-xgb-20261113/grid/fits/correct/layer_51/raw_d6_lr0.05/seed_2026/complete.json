@@ -1,0 +1,33 @@
+{
+  "identity_sha256": "ed34c0895608c422902055bf533a929e776b8e217904a2ec00d5958b8d0c799d",
+  "target": "correct",
+  "layer": 51,
+  "candidate": "raw_d6_lr0.05",
+  "seed": 2026,
+  "parameter_file": "model.json",
+  "parameter_sha256": "8626eb704ca2f515351c264915b50ccdaebb4e356ef46aa27765bc167bd11887",
+  "best_iteration": 273,
+  "best_score": 0.327552713767073,
+  "preprocess_sha256": "d2c15c7acc955ced70ea1a53aae2a070343413cb8f99721db67e0ad90c8e7637",
+  "input_dimension": 5120,
+  "train": {
+    "auroc": 0.9917713675461155,
+    "auprc": 0.9823582231711383,
+    "log_loss": 0.12778469894019323,
+    "brier": 0.03043973427906255,
+    "positive_rate": 0.278261740262341,
+    "n": 9987,
+    "positives": 2779
+  },
+  "validation": {
+    "auroc": 0.9027889501514919,
+    "auprc": 0.8031839456985417,
+    "log_loss": 0.3590344843890637,
+    "brier": 0.1126516352740172,
+    "positive_rate": 0.27897196261682244,
+    "n": 2140,
+    "positives": 597
+  },
+  "status": "completed",
+  "record_sha256": "a1137712bfce80396610a3980f1c8eb5e0b54f3a42c873ddec9f20b2b8459e6c"
+}

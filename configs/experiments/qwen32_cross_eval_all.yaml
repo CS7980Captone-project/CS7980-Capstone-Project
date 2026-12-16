@@ -1,0 +1,72 @@
+# STEP 08 reverse transfer, Stage 2: 2×2 matrices for all 12 methods (linear rerun included; must match the Stage 1 values).
+extends: qwen32.yaml
+cross_eval:
+  protocol: cross_eval_2x2_v1
+  popqa_split_run: ${workspace}/runs/qwen32-popqa-split-20261112/split
+  popqa_states: ${workspace}/runs/qwen32-popqa-full-20261104/popqa/popqa_states.h5
+  paper_scored: ${workspace}/runs/qwen32-score-full-v2-20261104/scored/scored.tsv.gz
+  paper_t_scores: ${workspace}/runs/qwen32-self-assess-fp32-20261105/t/t_scores.tsv.gz
+  transfer_predictions: ${workspace}/runs/qwen32-popqa-transfer-all-v2-20261105/transfer/predictions_popqa.csv
+  t_transfer_predictions: ${workspace}/runs/qwen32-popqa-t-transfer-20261105/t_transfer/predictions_t_popqa.csv
+  entries:
+    - family: P
+      method: ridge
+      paper_run: ${workspace}/runs/qwen32-fixed-ridge-20261029-continue01
+      paper_column: p_ridge
+      popqa_run: ${workspace}/runs/qwen32-popqa-p-ridge-20261112
+    - family: P
+      method: ols
+      paper_run: ${workspace}/runs/qwen32-ols-full64-20261029
+      paper_column: p_ols
+      popqa_run: ${workspace}/runs/qwen32-popqa-p-ols-20261113
+    - family: P
+      method: mlp
+      paper_run: ${workspace}/runs/qwen32-mlp-full64-20261029
+      paper_column: p_mlp
+      popqa_run: ${workspace}/runs/qwen32-popqa-p-mlp-20261113
+    - family: P
+      method: xgboost
+      paper_run: ${workspace}/runs/qwen32-xgb-p-20261104
+      paper_column: p_xgboost
+      popqa_run: ${workspace}/runs/qwen32-popqa-p-xgb-20261113
+    - family: R
+      method: logistic_l2
+      paper_run: ${workspace}/runs/qwen32-r-logistic-l2-20261104
+      paper_column: r_logistic_l2_R_any
+      popqa_run: ${workspace}/runs/qwen32-popqa-r-l2-20261112
+    - family: R
+      method: logistic_none
+      paper_run: ${workspace}/runs/qwen32-r-logistic-none-20261104
+      paper_column: r_logistic_none_R_any
+      popqa_run: ${workspace}/runs/qwen32-popqa-r-none-20261113
+    - family: R
+      method: mlp
+      paper_run: ${workspace}/runs/qwen32-r-mlp-20261104
+      paper_column: r_mlp_R_any
+      popqa_run: ${workspace}/runs/qwen32-popqa-r-mlp-20261113
+    - family: R
+      method: xgboost
+      paper_run: ${workspace}/runs/qwen32-r-xgb-20261105
+      paper_column: r_xgboost_R_any
+      popqa_run: ${workspace}/runs/qwen32-popqa-r-xgb-20261113
+    - family: T
+      method: ridge
+      paper_run: ${workspace}/runs/qwen32-t-ridge-fp32-20261105
+      paper_column: t_ridge
+      popqa_run: ${workspace}/runs/qwen32-popqa-t-ridge-20261112
+    - family: T
+      method: ols
+      paper_run: ${workspace}/runs/qwen32-t-ols-fp32-20261105
+      paper_column: t_ols
+      popqa_run: ${workspace}/runs/qwen32-popqa-t-ols-20261113
+    - family: T
+      method: mlp
+      paper_run: ${workspace}/runs/qwen32-t-mlp-fp32-20261105
+      paper_column: t_mlp
+      popqa_run: ${workspace}/runs/qwen32-popqa-t-mlp-20261113
+    - family: T
+      method: xgboost
+      paper_run: ${workspace}/runs/qwen32-t-xgb-fp32-20261105
+      paper_column: t_xgboost
+      popqa_run: ${workspace}/runs/qwen32-popqa-t-xgb-20261113
+  output: ${run}/cross_eval

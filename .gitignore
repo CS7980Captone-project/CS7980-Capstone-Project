@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+*.egg-info/
+configs/sites/*.local.yaml
+# Large files live in the Hugging Face dataset (see data/MANIFEST.tsv)
+*.h5
+*.writer.lock
+hf-download/

@@ -1,0 +1,135 @@
+{
+  "run_id": "e3c9a940b176409fa673baf6439e8821",
+  "artifact": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/artifacts/qwen32-full-9108-20261029/hidden_states.h5",
+  "plan_sha256": "7efb9f840d1d46c3b147c409fbe118721151b3a4bc7ae145199f7563bb97b432",
+  "model": {
+    "model": "Qwen/Qwen3-32B",
+    "revision_requested": "9216db5781bf21249d130ec9da846c4624c16137",
+    "revision_resolved": "9216db5781bf21249d130ec9da846c4624c16137",
+    "tokenizer_revision": "9216db5781bf21249d130ec9da846c4624c16137",
+    "local_checkpoint_sha256": null,
+    "dtype": "bfloat16",
+    "device_map": "cuda:0",
+    "adapter": "hf_causal",
+    "attention_backend": "sdpa",
+    "attention_backend_resolved": "sdpa",
+    "placement": {
+      "parameter_devices": [
+        "cuda:0"
+      ],
+      "hf_device_map": {
+        "": "cuda:0"
+      }
+    },
+    "model_class": "Qwen3ForCausalLM",
+    "final_layer_semantics": "HF tuple final entry includes final text decoder normalization",
+    "trust_remote_code": false,
+    "n_blocks": 64,
+    "hidden_dim": 5120,
+    "hardware": {
+      "platform": "Linux-5.14.0-570.60.1+24.1.el9_6_ciq.x86_64-x86_64-with-glibc2.34",
+      "python": "3.12.10",
+      "cuda_version": "12.8",
+      "devices": [
+        "NVIDIA RTX PRO 6000 Blackwell Server Edition"
+      ]
+    }
+  },
+  "load_seconds": 296.1603450180264,
+  "load_gpu_peaks": [
+    {
+      "device": 0,
+      "allocated_bytes": 65524541952,
+      "reserved_bytes": 65527611392,
+      "current_allocated_bytes": 65524541952,
+      "current_reserved_bytes": 65527611392
+    }
+  ],
+  "errors": [],
+  "status": "completed",
+  "new_success": 9108,
+  "batches": 9108,
+  "telemetry_schema_version": 1,
+  "cuda_telemetry": {
+    "schema_version": 1,
+    "status": "available",
+    "pid": 3632984,
+    "python": "/home/liu_ziqu_neu/envs/pgr-aicr-gpu-20261028-cu128/bin/python",
+    "torch": "2.8.0+cu128",
+    "torch_file": "/home/liu_ziqu_neu/envs/pgr-aicr-gpu-20261028-cu128/lib/python3.12/site-packages/torch/__init__.py",
+    "torch_git_version": "a1cb3cc05d46d198467bebbb6e8fba50a325d4e7",
+    "cuda_build": "12.8",
+    "environment": {
+      "SLURM_JOB_ID": "1584342",
+      "SLURM_JOB_PARTITION": "rtx-batch",
+      "SLURM_JOB_NODELIST": "a0004",
+      "SLURM_JOB_GPUS": "0",
+      "SLURM_STEP_GPUS": null,
+      "CUDA_VISIBLE_DEVICES": "0",
+      "CUDA_DEVICE_ORDER": null,
+      "CUDA_MODULE_LOADING": "LAZY",
+      "PYTORCH_CUDA_ALLOC_CONF": null,
+      "PYTORCH_ALLOC_CONF": null,
+      "PYTORCH_NVML_BASED_CUDA_CHECK": null
+    },
+    "initialized_before": true,
+    "initialized_after": true,
+    "init_seconds": 2.479401882737875e-05,
+    "device_count": 1,
+    "current_device": 0,
+    "allocator_backend": "native",
+    "devices": [
+      {
+        "logical_device": 0,
+        "name": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+        "total_memory_bytes": 101975851008,
+        "uuid": "1982eb8c-6e57-385f-95ff-8aee71042b60"
+      }
+    ]
+  },
+  "model_loaded_here": true,
+  "load_metrics_owner": "extraction",
+  "load_gpu_baseline": [
+    {
+      "device": 0,
+      "allocated_bytes": 0,
+      "reserved_bytes": 0,
+      "current_allocated_bytes": 0,
+      "current_reserved_bytes": 0
+    }
+  ],
+  "extraction_gpu_baseline": [
+    {
+      "device": 0,
+      "allocated_bytes": 65524541952,
+      "reserved_bytes": 65527611392,
+      "current_allocated_bytes": 65524541952,
+      "current_reserved_bytes": 65527611392
+    }
+  ],
+  "commit": "a5463e291ae3cf45159466c7d20eccd79084b08f",
+  "python": "/home/liu_ziqu_neu/envs/pgr-aicr-gpu-20261028-cu128/bin/python",
+  "slurm": {
+    "SLURM_JOB_ID": "1584342",
+    "SLURM_JOB_PARTITION": "rtx-batch",
+    "SLURM_JOB_NODELIST": "a0004",
+    "CUDA_VISIBLE_DEVICES": "0"
+  },
+  "initial_pending": 9108,
+  "counts": {
+    "success": 9108
+  },
+  "extraction_seconds": 703.9383705019718,
+  "wall_seconds": 1004.6338098080596,
+  "samples_per_second": 12.938632672495421,
+  "gpu_peaks": [
+    {
+      "device": 0,
+      "allocated_bytes": 65667563008,
+      "reserved_bytes": 65766686720,
+      "current_allocated_bytes": 65533061632,
+      "current_reserved_bytes": 65766686720
+    }
+  ],
+  "gpu_metrics_status": "available"
+}

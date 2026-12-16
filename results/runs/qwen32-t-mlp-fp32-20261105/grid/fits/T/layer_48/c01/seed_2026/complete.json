@@ -1,0 +1,26 @@
+{
+  "identity_sha256": "211f4bf7c849ec7d2365f97e581a9455099407d396e66bb9ccda7687315691e0",
+  "target": "T",
+  "layer": 48,
+  "candidate": "c01",
+  "seed": 2026,
+  "parameter_file": "best-14.pt",
+  "parameter_sha256": "3a1e32920b8c3de559eaa3094745da7fcec90c9211917674b2a7754ca9916cb4",
+  "best_epoch": 14,
+  "epochs": 29,
+  "stop_mse": 0.38933107256889343,
+  "train": {
+    "r2": 0.9635961405053598,
+    "spearman": 0.9788578925336028,
+    "r2_status": "defined",
+    "spearman_status": "defined"
+  },
+  "validation": {
+    "r2": 0.9098962389760518,
+    "spearman": 0.9472609589859267,
+    "r2_status": "defined",
+    "spearman_status": "defined"
+  },
+  "status": "completed",
+  "record_sha256": "804f122b7c565ce31ba31cedd81df847839e21bf4b68865aed61ede1e352a2ae"
+}

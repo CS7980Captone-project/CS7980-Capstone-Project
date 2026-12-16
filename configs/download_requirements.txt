@@ -1,0 +1,5 @@
+# Transfer-node Python 3.8 only; inference requirements remain unchanged.
+huggingface-hub==0.34.6
+PyYAML==6.0.2
+# Cluster module links OpenSSL 1.0.2; urllib3 2.x refuses that runtime.
+urllib3==1.26.20

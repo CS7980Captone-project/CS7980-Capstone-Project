@@ -1,0 +1,884 @@
+{
+  "status": "completed",
+  "protocol": "cross_eval_2x2_v1",
+  "entries": [
+    {
+      "family": "P",
+      "method": "ridge",
+      "popqa_layer": 47,
+      "paper_column": "p_ridge",
+      "matrix": {
+        "papers\u2192papers": {
+          "n": 1367,
+          "spearman_vs_popularity": 0.7796690027099437,
+          "spearman_ci95": [
+            0.7524215450027116,
+            0.803472452064601
+          ]
+        },
+        "papers\u2192popqa_test": {
+          "n": 2140,
+          "spearman_vs_popularity": 0.4838202347660091,
+          "spearman_ci95": [
+            0.45276691462520663,
+            0.5150607413396674
+          ]
+        },
+        "popqa\u2192popqa_test": {
+          "n": 2140,
+          "spearman_vs_popularity": 0.7478431203464211,
+          "spearman_ci95": [
+            0.7234363699904772,
+            0.7695032117067123
+          ]
+        },
+        "popqa\u2192papers": {
+          "n": 1367,
+          "spearman_vs_popularity": 0.5147422275659209,
+          "spearman_ci95": [
+            0.473686911828904,
+            0.5524430679100846
+          ]
+        }
+      },
+      "papers\u2192popqa_all_rows (beside the matrix)": {
+        "n": 14267,
+        "spearman_vs_popularity": 0.4873200787069552,
+        "spearman_ci95": [
+          0.47516161108006416,
+          0.49962725936199465
+        ]
+      }
+    },
+    {
+      "family": "P",
+      "method": "ols",
+      "popqa_layer": 51,
+      "paper_column": "p_ols",
+      "matrix": {
+        "papers\u2192papers": {
+          "n": 1367,
+          "spearman_vs_popularity": 0.45372127085709424,
+          "spearman_ci95": [
+            0.4083438088452225,
+            0.49695661387762446
+          ]
+        },
+        "papers\u2192popqa_test": {
+          "n": 2140,
+          "spearman_vs_popularity": -0.03593447273491937,
+          "spearman_ci95": [
+            -0.07773388031270134,
+            0.004866706284834339
+          ]
+        },
+        "popqa\u2192popqa_test": {
+          "n": 2140,
+          "spearman_vs_popularity": 0.5527236070712493,
+          "spearman_ci95": [
+            0.5195379749564211,
+            0.5842181739736514
+          ]
+        },
+        "popqa\u2192papers": {
+          "n": 1367,
+          "spearman_vs_popularity": 0.15092653379485532,
+          "spearman_ci95": [
+            0.09390342764347559,
+            0.20569312305313814
+          ]
+        }
+      },
+      "papers\u2192popqa_all_rows (beside the matrix)": {
+        "n": 14267,
+        "spearman_vs_popularity": -0.04546695938909636,
+        "spearman_ci95": [
+          -0.06206964210842708,
+          -0.028764905525089892
+        ]
+      }
+    },
+    {
+      "family": "P",
+      "method": "mlp",
+      "popqa_layer": 49,
+      "paper_column": "p_mlp",
+      "matrix": {
+        "papers\u2192papers": {
+          "n": 1367,
+          "spearman_vs_popularity": 0.7587496964982802,
+          "spearman_ci95": [
+            0.7306097558440177,
+            0.7836772390489289
+          ]
+        },
+        "papers\u2192popqa_test": {
+          "n": 2140,
+          "spearman_vs_popularity": 0.27715460872022796,
+          "spearman_ci95": [
+            0.23892286859811757,
+            0.31939817781717517
+          ]
+        },
+        "popqa\u2192popqa_test": {
+          "n": 2140,
+          "spearman_vs_popularity": 0.7353354776750867,
+          "spearman_ci95": [
+            0.7111982246971482,
+            0.7577545996889951
+          ]
+        },
+        "popqa\u2192papers": {
+          "n": 1367,
+          "spearman_vs_popularity": 0.5693011377274336,
+          "spearman_ci95": [
+            0.5302961869212979,
+            0.603350342321807
+          ]
+        }
+      },
+      "papers\u2192popqa_all_rows (beside the matrix)": {
+        "n": 14267,
+        "spearman_vs_popularity": 0.26454466422798345,
+        "spearman_ci95": [
+          0.24774567037318704,
+          0.2809597369753025
+        ]
+      }
+    },
+    {
+      "family": "P",
+      "method": "xgboost",
+      "popqa_layer": 47,
+      "paper_column": "p_xgboost",
+      "matrix": {
+        "papers\u2192papers": {
+          "n": 1367,
+          "spearman_vs_popularity": 0.764905619914979,
+          "spearman_ci95": [
+            0.7366586372388378,
+            0.7900071699449014
+          ]
+        },
+        "papers\u2192popqa_test": {
+          "n": 2140,
+          "spearman_vs_popularity": 0.40914911622373445,
+          "spearman_ci95": [
+            0.3760745933590799,
+            0.4457995257314702
+          ]
+        },
+        "popqa\u2192popqa_test": {
+          "n": 2140,
+          "spearman_vs_popularity": 0.7322646248462504,
+          "spearman_ci95": [
+            0.7087913562275221,
+            0.7548320613033981
+          ]
+        },
+        "popqa\u2192papers": {
+          "n": 1367,
+          "spearman_vs_popularity": 0.46027487540629347,
+          "spearman_ci95": [
+            0.41618592454573256,
+            0.5043092334641451
+          ]
+        }
+      },
+      "papers\u2192popqa_all_rows (beside the matrix)": {
+        "n": 14267,
+        "spearman_vs_popularity": 0.4019230755275192,
+        "spearman_ci95": [
+          0.3874064003735918,
+          0.41598908546531427
+        ]
+      }
+    },
+    {
+      "family": "R",
+      "method": "logistic_l2",
+      "popqa_layer": 51,
+      "paper_column": "r_logistic_l2_R_any",
+      "matrix": {
+        "papers\u2192papers": {
+          "n": 1367,
+          "auroc_R_any": 0.8163492181130957,
+          "auroc_R_any_ci95": [
+            0.7767271398192451,
+            0.8529573451972755
+          ],
+          "auprc_R_any": 0.3860896216420076,
+          "positives_R_any": 131,
+          "auroc_R_strict": 0.958648849294729,
+          "auroc_R_strict_ci95": [
+            0.9244592999750587,
+            0.9859068795519037
+          ],
+          "auprc_R_strict": 0.31020873599112897,
+          "positives_R_strict": 20
+        },
+        "papers\u2192popqa_test": {
+          "n": 2140,
+          "auroc_correct": 0.7940599931584497,
+          "auroc_correct_ci95": [
+            0.7729490879918729,
+            0.8134657573814175
+          ],
+          "auprc_correct": 0.5389666370465611,
+          "positives_correct": 533
+        },
+        "popqa\u2192popqa_test": {
+          "n": 2140,
+          "auroc_correct": 0.9033169844407266,
+          "auroc_correct_ci95": [
+            0.8882827363298532,
+            0.9164732721075125
+          ],
+          "auprc_correct": 0.7664910054676155,
+          "positives_correct": 533
+        },
+        "popqa\u2192papers": {
+          "n": 1367,
+          "auroc_R_any": 0.7847711158872501,
+          "auroc_R_any_ci95": [
+            0.7418540782862965,
+            0.8252395919599467
+          ],
+          "auprc_R_any": 0.3576955860729674,
+          "positives_R_any": 131,
+          "auroc_R_strict": 0.9459910913140311,
+          "auroc_R_strict_ci95": [
+            0.8963619823557438,
+            0.9828191359634907
+          ],
+          "auprc_R_strict": 0.34920824492532127,
+          "positives_R_strict": 20
+        }
+      },
+      "papers\u2192popqa_all_rows (beside the matrix)": {
+        "n": 14267,
+        "auroc_correct": 0.7988656148265095,
+        "auroc_correct_ci95": [
+          0.7918518376816194,
+          0.805516997587911
+        ],
+        "auprc_correct": 0.5714871957220073,
+        "positives_correct": 3909
+      }
+    },
+    {
+      "family": "R",
+      "method": "logistic_none",
+      "popqa_layer": 57,
+      "paper_column": "r_logistic_none_R_any",
+      "matrix": {
+        "papers\u2192papers": {
+          "n": 1367,
+          "auroc_R_any": 0.6634273326910249,
+          "auroc_R_any_ci95": [
+            0.6078538299276118,
+            0.7157085950411668
+          ],
+          "auprc_R_any": 0.2123310728817452,
+          "positives_R_any": 131,
+          "auroc_R_strict": 0.782256867112101,
+          "auroc_R_strict_ci95": [
+            0.6647835110787504,
+            0.8914040911723339
+          ],
+          "auprc_R_strict": 0.06439328278917904,
+          "positives_R_strict": 20
+        },
+        "papers\u2192popqa_test": {
+          "n": 2140,
+          "auroc_correct": 0.5697703877617973,
+          "auroc_correct_ci95": [
+            0.5565237748122103,
+            0.5831136748250185
+          ],
+          "auprc_correct": 0.2793802542961143,
+          "positives_correct": 533
+        },
+        "popqa\u2192popqa_test": {
+          "n": 2140,
+          "auroc_correct": 0.8179172732802432,
+          "auroc_correct_ci95": [
+            0.7978251372994695,
+            0.8391873461902055
+          ],
+          "auprc_correct": 0.5826221860315387,
+          "positives_correct": 533
+        },
+        "popqa\u2192papers": {
+          "n": 1367,
+          "auroc_R_any": 0.4840534598186714,
+          "auroc_R_any_ci95": [
+            0.42675733602192506,
+            0.5387835792813989
+          ],
+          "auprc_R_any": 0.10497418356296406,
+          "positives_R_any": 131,
+          "auroc_R_strict": 0.5519487750556793,
+          "auroc_R_strict_ci95": [
+            0.4230252544055597,
+            0.6824639611403517
+          ],
+          "auprc_R_strict": 0.01910847005234769,
+          "positives_R_strict": 20
+        }
+      },
+      "papers\u2192popqa_all_rows (beside the matrix)": {
+        "n": 14267,
+        "auroc_correct": 0.5666708702337119,
+        "auroc_correct_ci95": [
+          0.5618916663784451,
+          0.5717107611262149
+        ],
+        "auprc_correct": 0.30421496772905476,
+        "positives_correct": 3909
+      }
+    },
+    {
+      "family": "R",
+      "method": "mlp",
+      "popqa_layer": 52,
+      "paper_column": "r_mlp_R_any",
+      "matrix": {
+        "papers\u2192papers": {
+          "n": 1367,
+          "auroc_R_any": 0.7786321302403716,
+          "auroc_R_any_ci95": [
+            0.7355054772285111,
+            0.8192003905181953
+          ],
+          "auprc_R_any": 0.32042656922840146,
+          "positives_R_any": 131,
+          "auroc_R_strict": 0.9016332590942836,
+          "auroc_R_strict_ci95": [
+            0.8279694580554474,
+            0.9592225209052125
+          ],
+          "auprc_R_strict": 0.25444671560220344,
+          "positives_R_strict": 20
+        },
+        "papers\u2192popqa_test": {
+          "n": 2140,
+          "auroc_correct": 0.7858472139362148,
+          "auroc_correct_ci95": [
+            0.7619614847492853,
+            0.8082922879942573
+          ],
+          "auprc_correct": 0.556258602414681,
+          "positives_correct": 533
+        },
+        "popqa\u2192popqa_test": {
+          "n": 2140,
+          "auroc_correct": 0.9026818644042072,
+          "auroc_correct_ci95": [
+            0.8879941455800054,
+            0.9165983062735586
+          ],
+          "auprc_correct": 0.7687059123299542,
+          "positives_correct": 533
+        },
+        "popqa\u2192papers": {
+          "n": 1367,
+          "auroc_R_any": 0.7482645322265866,
+          "auroc_R_any_ci95": [
+            0.7047117287627115,
+            0.7912660711064845
+          ],
+          "auprc_R_any": 0.28805309282840713,
+          "positives_R_any": 131,
+          "auroc_R_strict": 0.8847438752783965,
+          "auroc_R_strict_ci95": [
+            0.7965256218012513,
+            0.9556662272845711
+          ],
+          "auprc_R_strict": 0.34912665327685716,
+          "positives_R_strict": 20
+        }
+      },
+      "papers\u2192popqa_all_rows (beside the matrix)": {
+        "n": 14267,
+        "auroc_correct": 0.788904976218233,
+        "auroc_correct_ci95": [
+          0.7810149602794033,
+          0.7965389186327513
+        ],
+        "auprc_correct": 0.5762470842120538,
+        "positives_correct": 3909
+      }
+    },
+    {
+      "family": "R",
+      "method": "xgboost",
+      "popqa_layer": 51,
+      "paper_column": "r_xgboost_R_any",
+      "matrix": {
+        "papers\u2192papers": {
+          "n": 1367,
+          "auroc_R_any": 0.8057326020899725,
+          "auroc_R_any_ci95": [
+            0.7629823045422098,
+            0.8433640974326589
+          ],
+          "auprc_R_any": 0.3636608129289033,
+          "positives_R_any": 131,
+          "auroc_R_strict": 0.9282850779510022,
+          "auroc_R_strict_ci95": [
+            0.8762896627695851,
+            0.9728291425894112
+          ],
+          "auprc_R_strict": 0.284595582733684,
+          "positives_R_strict": 20
+        },
+        "papers\u2192popqa_test": {
+          "n": 2140,
+          "auroc_correct": 0.5950187442135778,
+          "auroc_correct_ci95": [
+            0.5661045908242514,
+            0.6261796175171819
+          ],
+          "auprc_correct": 0.3483268367745289,
+          "positives_correct": 533
+        },
+        "popqa\u2192popqa_test": {
+          "n": 2140,
+          "auroc_correct": 0.90469113201974,
+          "auroc_correct_ci95": [
+            0.88936339237402,
+            0.9186681848894652
+          ],
+          "auprc_correct": 0.7783801355499533,
+          "positives_correct": 533
+        },
+        "popqa\u2192papers": {
+          "n": 1367,
+          "auroc_R_any": 0.7711344153758739,
+          "auroc_R_any_ci95": [
+            0.7258172897858071,
+            0.8113633943867004
+          ],
+          "auprc_R_any": 0.31730165826775275,
+          "positives_R_any": 131,
+          "auroc_R_strict": 0.8747587230883445,
+          "auroc_R_strict_ci95": [
+            0.7989598436031682,
+            0.9363773248498111
+          ],
+          "auprc_R_strict": 0.1176086545687002,
+          "positives_R_strict": 20
+        }
+      },
+      "papers\u2192popqa_all_rows (beside the matrix)": {
+        "n": 14267,
+        "auroc_correct": 0.6045988752321533,
+        "auroc_correct_ci95": [
+          0.5950696901736267,
+          0.6139297250226013
+        ],
+        "auprc_correct": 0.35535890777952395,
+        "positives_correct": 3909
+      }
+    },
+    {
+      "family": "T",
+      "method": "ridge",
+      "popqa_layer": 48,
+      "paper_column": "t_ridge",
+      "matrix": {
+        "papers\u2192papers": {
+          "n": 1367,
+          "spearman_vs_logit_T": 0.953764183202074,
+          "spearman_ci95": [
+            0.9468316340430116,
+            0.9594266001553644
+          ],
+          "auroc_R_any": 0.7455408977494503,
+          "auroc_R_any_ci95": [
+            0.6968616614978639,
+            0.7911238402634315
+          ],
+          "auprc_R_any": 0.2997044258590416,
+          "positives_R_any": 131,
+          "auroc_R_strict": 0.8912769116555308,
+          "auroc_R_strict_ci95": [
+            0.8030231729055258,
+            0.9590427629006882
+          ],
+          "auprc_R_strict": 0.2848572050385266,
+          "positives_R_strict": 20
+        },
+        "papers\u2192popqa_test": {
+          "n": 2140,
+          "spearman_vs_logit_T": 0.7053642046261366,
+          "spearman_ci95": [
+            0.6828185020252727,
+            0.7274293993774424
+          ],
+          "auroc_correct": 0.7885388853409859,
+          "auroc_correct_ci95": [
+            0.7660092829182067,
+            0.8096643302365916
+          ],
+          "auprc_correct": 0.5694237024767514,
+          "positives_correct": 533
+        },
+        "popqa\u2192popqa_test": {
+          "n": 2140,
+          "spearman_vs_logit_T": 0.9574416999931782,
+          "spearman_ci95": [
+            0.9518270630655953,
+            0.9622956487459872
+          ],
+          "auroc_correct": 0.7841339075876997,
+          "auroc_correct_ci95": [
+            0.7614467669770132,
+            0.8068388205234746
+          ],
+          "auprc_correct": 0.5887583491290039,
+          "positives_correct": 533
+        },
+        "popqa\u2192papers": {
+          "n": 1367,
+          "spearman_vs_logit_T": 0.8693017490833154,
+          "spearman_ci95": [
+            0.8521723741986252,
+            0.8840570894292181
+          ],
+          "auroc_R_any": 0.7486968551594654,
+          "auroc_R_any_ci95": [
+            0.6996636244124823,
+            0.7918409937380678
+          ],
+          "auprc_R_any": 0.31085977696877276,
+          "positives_R_any": 131,
+          "auroc_R_strict": 0.9120638455827765,
+          "auroc_R_strict_ci95": [
+            0.84906843528219,
+            0.9669416603973938
+          ],
+          "auprc_R_strict": 0.3744497591369922,
+          "positives_R_strict": 20
+        }
+      },
+      "papers\u2192popqa_all_rows (beside the matrix)": {
+        "n": 14267,
+        "spearman_vs_logit_T": 0.6981755413461569,
+        "spearman_ci95": [
+          0.6892934993372163,
+          0.7066076173631541
+        ],
+        "auroc_correct": 0.7913671748635978,
+        "auroc_correct_ci95": [
+          0.7834935306755196,
+          0.7998213031025968
+        ],
+        "auprc_correct": 0.603919972291655,
+        "positives_correct": 3909
+      }
+    },
+    {
+      "family": "T",
+      "method": "ols",
+      "popqa_layer": 49,
+      "paper_column": "t_ols",
+      "matrix": {
+        "papers\u2192papers": {
+          "n": 1367,
+          "spearman_vs_logit_T": 0.8538954190837929,
+          "spearman_ci95": [
+            0.8340780757628647,
+            0.8694115654657109
+          ],
+          "auroc_R_any": 0.7116158996022629,
+          "auroc_R_any_ci95": [
+            0.6628836019780807,
+            0.7565215528817384
+          ],
+          "auprc_R_any": 0.26613392755303783,
+          "positives_R_any": 131,
+          "auroc_R_strict": 0.850445434298441,
+          "auroc_R_strict_ci95": [
+            0.7597393774703557,
+            0.9266886365244463
+          ],
+          "auprc_R_strict": 0.24875271906457094,
+          "positives_R_strict": 20
+        },
+        "papers\u2192popqa_test": {
+          "n": 2140,
+          "spearman_vs_logit_T": 0.5343406305268249,
+          "spearman_ci95": [
+            0.4981844935461008,
+            0.5623561443520314
+          ],
+          "auroc_correct": 0.7145941010891608,
+          "auroc_correct_ci95": [
+            0.6898236608635233,
+            0.7382054606621096
+          ],
+          "auprc_correct": 0.432259471461919,
+          "positives_correct": 533
+        },
+        "popqa\u2192popqa_test": {
+          "n": 2140,
+          "spearman_vs_logit_T": 0.9174868098424075,
+          "spearman_ci95": [
+            0.9076815495286152,
+            0.9263774743520703
+          ],
+          "auroc_correct": 0.773649756984861,
+          "auroc_correct_ci95": [
+            0.7500283789556204,
+            0.798151569999987
+          ],
+          "auprc_correct": 0.5851997411270273,
+          "positives_correct": 533
+        },
+        "popqa\u2192papers": {
+          "n": 1367,
+          "spearman_vs_logit_T": 0.482555597915371,
+          "spearman_ci95": [
+            0.43993508947209153,
+            0.5251675668744893
+          ],
+          "auroc_R_any": 0.66066355394155,
+          "auroc_R_any_ci95": [
+            0.6101248804748917,
+            0.7138204816347471
+          ],
+          "auprc_R_any": 0.18553820957321582,
+          "positives_R_any": 131,
+          "auroc_R_strict": 0.7150705270972532,
+          "auroc_R_strict_ci95": [
+            0.579226677673701,
+            0.8357710379051843
+          ],
+          "auprc_R_strict": 0.062214761113434006,
+          "positives_R_strict": 20
+        }
+      },
+      "papers\u2192popqa_all_rows (beside the matrix)": {
+        "n": 14267,
+        "spearman_vs_logit_T": 0.5146858245868051,
+        "spearman_ci95": [
+          0.5022272909815712,
+          0.5279524880738793
+        ],
+        "auroc_correct": 0.6966559809127431,
+        "auroc_correct_ci95": [
+          0.6869938323985942,
+          0.7061888858564211
+        ],
+        "auprc_correct": 0.4599925802382109,
+        "positives_correct": 3909
+      }
+    },
+    {
+      "family": "T",
+      "method": "mlp",
+      "popqa_layer": 48,
+      "paper_column": "t_mlp",
+      "matrix": {
+        "papers\u2192papers": {
+          "n": 1367,
+          "spearman_vs_logit_T": 0.9417155278023918,
+          "spearman_ci95": [
+            0.9319872689847779,
+            0.9488532521903119
+          ],
+          "auroc_R_any": 0.7391733985523358,
+          "auroc_R_any_ci95": [
+            0.689536666628001,
+            0.7855119004106109
+          ],
+          "auprc_R_any": 0.3005079441913492,
+          "positives_R_any": 131,
+          "auroc_R_strict": 0.8905716406829992,
+          "auroc_R_strict_ci95": [
+            0.8091110569521064,
+            0.9590451104049581
+          ],
+          "auprc_R_strict": 0.30963130205900696,
+          "positives_R_strict": 20
+        },
+        "papers\u2192popqa_test": {
+          "n": 2140,
+          "spearman_vs_logit_T": 0.7851390050143942,
+          "spearman_ci95": [
+            0.7677993166237277,
+            0.802219106039933
+          ],
+          "auroc_correct": 0.6783140365030571,
+          "auroc_correct_ci95": [
+            0.6522602504313766,
+            0.7034746936177463
+          ],
+          "auprc_correct": 0.4259650433166199,
+          "positives_correct": 533
+        },
+        "popqa\u2192popqa_test": {
+          "n": 2140,
+          "spearman_vs_logit_T": 0.9593119309341552,
+          "spearman_ci95": [
+            0.9542354250691589,
+            0.9635814515200777
+          ],
+          "auroc_correct": 0.7794440598180334,
+          "auroc_correct_ci95": [
+            0.7563986947693427,
+            0.8024149634264514
+          ],
+          "auprc_correct": 0.5756773319468743,
+          "positives_correct": 533
+        },
+        "popqa\u2192papers": {
+          "n": 1367,
+          "spearman_vs_logit_T": 0.8716762772964086,
+          "spearman_ci95": [
+            0.8547815938003595,
+            0.8866425534164116
+          ],
+          "auroc_R_any": 0.7416252871859482,
+          "auroc_R_any_ci95": [
+            0.6918397387260689,
+            0.7862435350720799
+          ],
+          "auprc_R_any": 0.2736641445735406,
+          "positives_R_any": 131,
+          "auroc_R_strict": 0.8759836674090572,
+          "auroc_R_strict_ci95": [
+            0.7899271811373799,
+            0.9484617855257973
+          ],
+          "auprc_R_strict": 0.22310310389996615,
+          "positives_R_strict": 20
+        }
+      },
+      "papers\u2192popqa_all_rows (beside the matrix)": {
+        "n": 14267,
+        "spearman_vs_logit_T": 0.7941352227981351,
+        "spearman_ci95": [
+          0.7880353883080043,
+          0.8000426467831322
+        ],
+        "auroc_correct": 0.6790745246993153,
+        "auroc_correct_ci95": [
+          0.6696155712552402,
+          0.6884192475972943
+        ],
+        "auprc_correct": 0.4381450202010556,
+        "positives_correct": 3909
+      }
+    },
+    {
+      "family": "T",
+      "method": "xgboost",
+      "popqa_layer": 48,
+      "paper_column": "t_xgboost",
+      "matrix": {
+        "papers\u2192papers": {
+          "n": 1367,
+          "spearman_vs_logit_T": 0.9388282190855667,
+          "spearman_ci95": [
+            0.9284533666350607,
+            0.9474134472859621
+          ],
+          "auroc_R_any": 0.7544776303762445,
+          "auroc_R_any_ci95": [
+            0.7048779852777086,
+            0.8010554771390858
+          ],
+          "auprc_R_any": 0.2985081188179194,
+          "positives_R_any": 131,
+          "auroc_R_strict": 0.8946176688938382,
+          "auroc_R_strict_ci95": [
+            0.8121713259281836,
+            0.9598709761106515
+          ],
+          "auprc_R_strict": 0.2196385378258688,
+          "positives_R_strict": 20
+        },
+        "papers\u2192popqa_test": {
+          "n": 2140,
+          "spearman_vs_logit_T": 0.7967979859580044,
+          "spearman_ci95": [
+            0.7783746475231526,
+            0.8145872950662686
+          ],
+          "auroc_correct": 0.7169396087240275,
+          "auroc_correct_ci95": [
+            0.6911209265754192,
+            0.7421351079392389
+          ],
+          "auprc_correct": 0.5281891146692376,
+          "positives_correct": 533
+        },
+        "popqa\u2192popqa_test": {
+          "n": 2140,
+          "spearman_vs_logit_T": 0.953536674398704,
+          "spearman_ci95": [
+            0.9481734223341299,
+            0.9580833680360419
+          ],
+          "auroc_correct": 0.7842378150936744,
+          "auroc_correct_ci95": [
+            0.7623107146300475,
+            0.8067882014421188
+          ],
+          "auprc_correct": 0.5950521221021393,
+          "positives_correct": 533
+        },
+        "popqa\u2192papers": {
+          "n": 1367,
+          "spearman_vs_logit_T": 0.8417177723151594,
+          "spearman_ci95": [
+            0.8228014609791631,
+            0.8585895245472275
+          ],
+          "auroc_R_any": 0.7467452259196127,
+          "auroc_R_any_ci95": [
+            0.6998509983285106,
+            0.7910447005054191
+          ],
+          "auprc_R_any": 0.2812450592486235,
+          "positives_R_any": 131,
+          "auroc_R_strict": 0.8878619153674833,
+          "auroc_R_strict_ci95": [
+            0.8140371175170292,
+            0.9522231943412467
+          ],
+          "auprc_R_strict": 0.27823167957180456,
+          "positives_R_strict": 20
+        }
+      },
+      "papers\u2192popqa_all_rows (beside the matrix)": {
+        "n": 14267,
+        "spearman_vs_logit_T": 0.8082882388715068,
+        "spearman_ci95": [
+          0.8025002321808148,
+          0.8141088006888085
+        ],
+        "auroc_correct": 0.722738842752559,
+        "auroc_correct_ci95": [
+          0.7135399327411837,
+          0.7324255486048379
+        ],
+        "auprc_correct": 0.5565380082778528,
+        "positives_correct": 3909
+      }
+    }
+  ],
+  "n_paper_test": 1367,
+  "n_popqa_test": 2140,
+  "n_popqa_all": 14267,
+  "inputs": {
+    "popqa_split_sha256": "1a77a3b01b3ecd7a8b6d23b34f038d866ace579ed57c7fb5b968bc691b6af04f",
+    "popqa_targets_sha256": "61c91b117940ff597ece6ae2247a13e9114493f9ec35589f46ea5e92fdb03826",
+    "transfer_predictions_sha256": "8d1232c2a238e8178a2cda11b69c1677c7949bdcdc51d9f89529ee092af60801",
+    "t_transfer_predictions_sha256": "ffcbb58d079d823d0b2aac613fbf75fb098198887f88ae0e24ee8e7d5abbe37e"
+  },
+  "note": "Matrix cells use each domain's fixed test split; the papers\u2192PopQA all-row value is reported beside the matrix only. Paper test and PopQA were viewed before; no reselection on any test."
+}

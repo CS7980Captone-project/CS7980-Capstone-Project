@@ -1,0 +1,83 @@
+{"fit": ["prevalence_popqa", 0, "ols", 0], "seconds": 12.95699968887493, "validation": {"r2": -0.8999532167898141, "spearman": 0.22622909725793483, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 1, "ols", 0], "seconds": 14.743029505945742, "validation": {"r2": -0.7877410014583999, "spearman": 0.27884409508393315, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 2, "ols", 0], "seconds": 13.799003817141056, "validation": {"r2": -0.6331660503505736, "spearman": 0.26553199051296994, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 3, "ols", 0], "seconds": 13.253759220708162, "validation": {"r2": -0.8204705731239768, "spearman": 0.26988138619063357, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 4, "ols", 0], "seconds": 14.588464468251914, "validation": {"r2": -0.7067340940671469, "spearman": 0.29331167150821574, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 5, "ols", 0], "seconds": 14.382955868728459, "validation": {"r2": -0.5594512645858747, "spearman": 0.3186192249011951, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 6, "ols", 0], "seconds": 13.943332175724208, "validation": {"r2": -0.5308432136428292, "spearman": 0.35996999470408436, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 7, "ols", 0], "seconds": 13.797958838287741, "validation": {"r2": -0.5309015905853065, "spearman": 0.3178279522709235, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 8, "ols", 0], "seconds": 13.62579060671851, "validation": {"r2": -0.46860774861024845, "spearman": 0.37345176247359096, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 9, "ols", 0], "seconds": 13.887112932279706, "validation": {"r2": -0.3640839163207168, "spearman": 0.3797952220429078, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 10, "ols", 0], "seconds": 13.453611153177917, "validation": {"r2": -0.3613867488083997, "spearman": 0.4053012119397327, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 11, "ols", 0], "seconds": 13.578338406980038, "validation": {"r2": -0.2784896321528514, "spearman": 0.4111394256634068, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 12, "ols", 0], "seconds": 13.053838477935642, "validation": {"r2": -0.14483475231592968, "spearman": 0.4481022633466085, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 13, "ols", 0], "seconds": 13.523078034166247, "validation": {"r2": -0.2340706696681083, "spearman": 0.43935398286123106, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 14, "ols", 0], "seconds": 13.733057834208012, "validation": {"r2": -0.12591819920250558, "spearman": 0.4551259019846239, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 15, "ols", 0], "seconds": 13.877931927796453, "validation": {"r2": -0.09379519592741548, "spearman": 0.4922646916316795, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 16, "ols", 0], "seconds": 14.431701857130975, "validation": {"r2": -0.05482598494471347, "spearman": 0.5108178833338378, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 17, "ols", 0], "seconds": 14.035204645246267, "validation": {"r2": 0.0022829842213576423, "spearman": 0.5135558986110282, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 18, "ols", 0], "seconds": 14.450392870232463, "validation": {"r2": -0.02779853359840656, "spearman": 0.49847566040932173, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 19, "ols", 0], "seconds": 14.483363609761, "validation": {"r2": -0.01039666573444098, "spearman": 0.5198727264347254, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 20, "ols", 0], "seconds": 14.029147919267416, "validation": {"r2": 0.06599601820554668, "spearman": 0.5392633126650004, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 21, "ols", 0], "seconds": 14.46341342292726, "validation": {"r2": 0.05419399884331211, "spearman": 0.5221280483631329, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 22, "ols", 0], "seconds": 12.801341688726097, "validation": {"r2": 0.1037005632228537, "spearman": 0.52115465377516, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 23, "ols", 0], "seconds": 13.117569725960493, "validation": {"r2": 0.08282414566584695, "spearman": 0.5401085179473845, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 24, "ols", 0], "seconds": 13.037930725608021, "validation": {"r2": 0.1041344373099452, "spearman": 0.545189705628982, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 25, "ols", 0], "seconds": 13.389902204275131, "validation": {"r2": 0.07001484613560005, "spearman": 0.5391861871296855, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 26, "ols", 0], "seconds": 13.45676815090701, "validation": {"r2": 0.0523706300421376, "spearman": 0.537082242492277, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 27, "ols", 0], "seconds": 12.78226522821933, "validation": {"r2": 0.10312116190124776, "spearman": 0.5419491382919127, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 28, "ols", 0], "seconds": 13.846107962075621, "validation": {"r2": 0.05443956032748165, "spearman": 0.5418911147587835, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 29, "ols", 0], "seconds": 14.018952878192067, "validation": {"r2": 0.048000998276571005, "spearman": 0.5440812029915754, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 30, "ols", 0], "seconds": 14.078900777734816, "validation": {"r2": 0.08119222338727583, "spearman": 0.544066662058467, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 31, "ols", 0], "seconds": 13.995774696581066, "validation": {"r2": 0.04476889091452807, "spearman": 0.534143538951232, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 32, "ols", 0], "seconds": 14.086017497815192, "validation": {"r2": 0.04750574890682102, "spearman": 0.5466221862068618, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 33, "ols", 0], "seconds": 14.134839152917266, "validation": {"r2": 0.08888196926266623, "spearman": 0.559516997649596, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 34, "ols", 0], "seconds": 13.622329001314938, "validation": {"r2": 0.0023385584742744436, "spearman": 0.5432893309939713, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 35, "ols", 0], "seconds": 13.834536904003471, "validation": {"r2": 0.053965849789411324, "spearman": 0.5590996586045641, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 36, "ols", 0], "seconds": 13.326713754795492, "validation": {"r2": 0.05570894787609404, "spearman": 0.5522304663366467, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 37, "ols", 0], "seconds": 13.947387476917356, "validation": {"r2": 0.13337072245998904, "spearman": 0.56269135173259, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 38, "ols", 0], "seconds": 13.911048987414688, "validation": {"r2": 0.09802551636395085, "spearman": 0.5641474139559362, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 39, "ols", 0], "seconds": 14.12174918781966, "validation": {"r2": 0.12051620031464583, "spearman": 0.5590924472176295, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 40, "ols", 0], "seconds": 14.073634861037135, "validation": {"r2": 0.127085517883756, "spearman": 0.565987944915755, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 41, "ols", 0], "seconds": 13.551766850054264, "validation": {"r2": 0.18136706380378975, "spearman": 0.5781993220945846, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 42, "ols", 0], "seconds": 13.834539026021957, "validation": {"r2": 0.18989390960915875, "spearman": 0.6081829367692243, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 43, "ols", 0], "seconds": 13.603926795069128, "validation": {"r2": 0.1405932250321803, "spearman": 0.5822567744545233, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 44, "ols", 0], "seconds": 13.977011468727142, "validation": {"r2": 0.1784647055136085, "spearman": 0.5903546758762146, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 45, "ols", 0], "seconds": 13.633998536970466, "validation": {"r2": 0.11457016860760527, "spearman": 0.5857748023374926, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 46, "ols", 0], "seconds": 14.385411634109914, "validation": {"r2": 0.13553996747434038, "spearman": 0.5829184135427022, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 47, "ols", 0], "seconds": 14.025803278200328, "validation": {"r2": 0.18739708301957247, "spearman": 0.5815846963342854, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 48, "ols", 0], "seconds": 15.177504883147776, "validation": {"r2": 0.18125392889138503, "spearman": 0.5860372382932947, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 49, "ols", 0], "seconds": 14.098893703892827, "validation": {"r2": 0.19548760796894993, "spearman": 0.5989925748165742, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 50, "ols", 0], "seconds": 14.512585142161697, "validation": {"r2": 0.15805129722877187, "spearman": 0.5803175523676778, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 51, "ols", 0], "seconds": 14.567024214193225, "validation": {"r2": 0.20956320357910374, "spearman": 0.5817207539432009, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 52, "ols", 0], "seconds": 14.522492000833154, "validation": {"r2": 0.2073338347954562, "spearman": 0.5807011633782742, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 53, "ols", 0], "seconds": 14.39513401594013, "validation": {"r2": 0.16781087042783804, "spearman": 0.5817810745409178, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 54, "ols", 0], "seconds": 13.708584908396006, "validation": {"r2": 0.19523325563620963, "spearman": 0.5736577450060638, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 55, "ols", 0], "seconds": 14.017267178744078, "validation": {"r2": 0.1658521284612121, "spearman": 0.5770126170197815, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 56, "ols", 0], "seconds": 14.321835602633655, "validation": {"r2": 0.18813311264693156, "spearman": 0.5977191004534216, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 57, "ols", 0], "seconds": 13.675871970131993, "validation": {"r2": 0.09748756215252496, "spearman": 0.5652091677780833, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 58, "ols", 0], "seconds": 14.376200625672936, "validation": {"r2": 0.17653854333575958, "spearman": 0.5635800463494591, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 59, "ols", 0], "seconds": 14.409432935994118, "validation": {"r2": 0.1430920651382449, "spearman": 0.555781491258551, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 60, "ols", 0], "seconds": 14.40532185928896, "validation": {"r2": 0.11829678540913602, "spearman": 0.5527222499879345, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 61, "ols", 0], "seconds": 14.310586720239371, "validation": {"r2": 0.1373690488743171, "spearman": 0.5521004195433289, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 62, "ols", 0], "seconds": 14.354568202979863, "validation": {"r2": 0.14283154266532916, "spearman": 0.5674976502092439, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence_popqa", 63, "ols", 0], "seconds": 14.369381771888584, "validation": {"r2": 0.08064319837890532, "spearman": 0.5504901570639478, "r2_status": "defined", "spearman_status": "defined"}}
+{
+  "status": "selection_frozen",
+  "phase": "selection_frozen",
+  "estimator": "ols",
+  "task": "regression",
+  "total_fits": 64,
+  "completed_fits": 64,
+  "fitted_now": 64,
+  "resumed": 0,
+  "best_validation": {
+    "prevalence_popqa": 0.2096
+  },
+  "wall_seconds_per_fit": 17.969137187465094,
+  "current_layer": 63,
+  "current_label": "prevalence_popqa",
+  "wall_seconds": 1150.036337820813,
+  "eta_seconds": 0.0,
+  "updated_utc": "2026-11-13T20:48:19Z"
+}

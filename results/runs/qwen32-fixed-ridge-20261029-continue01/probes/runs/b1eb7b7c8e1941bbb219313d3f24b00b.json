@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "run_id": "b1eb7b7c8e1941bbb219313d3f24b00b",
+  "identity_sha256": "92f9a9b29155405a6278056e1c7551745b9a7baf33ef692ae6b42160d9469042",
+  "code_commit": "a5463e291ae3cf45159466c7d20eccd79084b08f",
+  "status": "completed",
+  "phase": "evaluation",
+  "slurm_job_id": "1585568",
+  "resources": {
+    "SLURM_JOB_PARTITION": "cpu",
+    "SLURM_JOB_NODELIST": "w0001",
+    "SLURM_CPUS_PER_TASK": "4",
+    "SLURM_MEM_PER_NODE": "32768",
+    "OMP_NUM_THREADS": "4",
+    "OPENBLAS_NUM_THREADS": "4",
+    "MKL_NUM_THREADS": "4"
+  },
+  "newly_completed_layers": 0,
+  "skipped_layers": 64,
+  "failed_layers": 0,
+  "fitted_candidates": 0,
+  "resumed_candidates": 0,
+  "legacy_candidates": 0,
+  "legacy_rejected": [],
+  "layers": [],
+  "target_validation": {
+    "comparison": "exact NumPy or scalar math.log1p; stored values unchanged",
+    "numpy_mismatches": 0,
+    "libm_mismatches": 350,
+    "max_numpy_absolute_difference": 0.0
+  },
+  "threadpools": [
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 4,
+      "prefix": "libgomp",
+      "filepath": "/home/liu_ziqu_neu/envs/pgr-aicr-cpu-20261028/lib/python3.12/site-packages/torch/lib/libgomp-a34b3233.so.1",
+      "version": null
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 4,
+      "prefix": "libscipy_openblas",
+      "filepath": "/home/liu_ziqu_neu/envs/pgr-aicr-cpu-20261028/lib/python3.12/site-packages/numpy.libs/libscipy_openblas64_-56d6093b.so",
+      "version": "0.3.29",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 4,
+      "prefix": "libscipy_openblas",
+      "filepath": "/home/liu_ziqu_neu/envs/pgr-aicr-cpu-20261028/lib/python3.12/site-packages/scipy.libs/libscipy_openblas-68440149.so",
+      "version": "0.3.28",
+      "threading_layer": "pthreads",
+      "architecture": "SkylakeX"
+    },
+    {
+      "user_api": "openmp",
+      "internal_api": "openmp",
+      "num_threads": 4,
+      "prefix": "libgomp",
+      "filepath": "/home/liu_ziqu_neu/envs/pgr-aicr-cpu-20261028/lib/python3.12/site-packages/scikit_learn.libs/libgomp-a34b3233.so.1.0.0",
+      "version": null
+    }
+  ],
+  "execution": {
+    "python": "/home/liu_ziqu_neu/envs/pgr-aicr-cpu-20261028/bin/python",
+    "python_version": "3.12.10",
+    "hostname": "w0001",
+    "platform": "Linux-5.14.0-570.60.1+24.1.el9_6_ciq.x86_64-x86_64-with-glibc2.34"
+  },
+  "current_layer": 63,
+  "wall_seconds": 178.7619782020338,
+  "evaluated_layers": 64,
+  "completed_layers": 64
+}

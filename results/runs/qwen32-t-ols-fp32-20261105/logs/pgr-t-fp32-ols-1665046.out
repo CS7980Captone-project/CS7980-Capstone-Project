@@ -1,0 +1,83 @@
+{"fit": ["T", 0, "ols", 0], "seconds": 13.030027441913262, "validation": {"r2": -3.9874345859537605, "spearman": 0.06917402118145785, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 1, "ols", 0], "seconds": 12.243361906846985, "validation": {"r2": -4.403744562444703, "spearman": 0.06149169074660577, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 2, "ols", 0], "seconds": 11.866802860982716, "validation": {"r2": -3.7921081489245916, "spearman": 0.11658859746925886, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 3, "ols", 0], "seconds": 12.011978080961853, "validation": {"r2": -3.9659500957531115, "spearman": 0.1812560155416741, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 4, "ols", 0], "seconds": 12.072012919001281, "validation": {"r2": -4.217141234165947, "spearman": 0.16744442795847392, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 5, "ols", 0], "seconds": 11.635501807089895, "validation": {"r2": -3.492001797199892, "spearman": 0.25269840598625914, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 6, "ols", 0], "seconds": 12.307455092901364, "validation": {"r2": -3.872185133043727, "spearman": 0.18374979311178063, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 7, "ols", 0], "seconds": 12.19583606091328, "validation": {"r2": -3.3551915789669318, "spearman": 0.19155333374059225, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 8, "ols", 0], "seconds": 12.348226139089093, "validation": {"r2": -4.210729220739563, "spearman": 0.22430480976900774, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 9, "ols", 0], "seconds": 12.437329143984243, "validation": {"r2": -3.081502492314562, "spearman": 0.21805971887513886, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 10, "ols", 0], "seconds": 12.156773736933246, "validation": {"r2": -3.1085633384350464, "spearman": 0.23272055933132768, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 11, "ols", 0], "seconds": 12.479555930942297, "validation": {"r2": -3.298622125327552, "spearman": 0.28440407805073525, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 12, "ols", 0], "seconds": 12.983161994954571, "validation": {"r2": -3.3014313137587843, "spearman": 0.2348904176528133, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 13, "ols", 0], "seconds": 12.609563045902178, "validation": {"r2": -3.139221195850266, "spearman": 0.2111572441694838, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 14, "ols", 0], "seconds": 13.013089790008962, "validation": {"r2": -2.5581078045498415, "spearman": 0.22163478873521858, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 15, "ols", 0], "seconds": 12.139747974928468, "validation": {"r2": -2.4185295860905445, "spearman": 0.2528029736712601, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 16, "ols", 0], "seconds": 11.772031233180314, "validation": {"r2": -2.08106016612069, "spearman": 0.266778804221584, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 17, "ols", 0], "seconds": 11.841268866090104, "validation": {"r2": -1.8819749628020275, "spearman": 0.27739991220123167, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 18, "ols", 0], "seconds": 10.97205945989117, "validation": {"r2": -1.9911066168245042, "spearman": 0.25261979072859453, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 19, "ols", 0], "seconds": 11.811558969086036, "validation": {"r2": -2.2105675881154823, "spearman": 0.2892266063545908, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 20, "ols", 0], "seconds": 11.595434037037194, "validation": {"r2": -1.6098570667338756, "spearman": 0.3413896058791294, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 21, "ols", 0], "seconds": 11.488086757948622, "validation": {"r2": -1.5459934309192, "spearman": 0.32786246631538235, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 22, "ols", 0], "seconds": 10.927568258950487, "validation": {"r2": -1.5150712923079563, "spearman": 0.338167552587789, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 23, "ols", 0], "seconds": 12.662923919036984, "validation": {"r2": -1.779499504555079, "spearman": 0.32447239901033376, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 24, "ols", 0], "seconds": 11.855369945056736, "validation": {"r2": -1.1284016542923259, "spearman": 0.3930515152304692, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 25, "ols", 0], "seconds": 11.8667734391056, "validation": {"r2": -1.3151934241563246, "spearman": 0.35406711358206, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 26, "ols", 0], "seconds": 11.579113740008324, "validation": {"r2": -1.131711263039222, "spearman": 0.37571760065221405, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 27, "ols", 0], "seconds": 10.377017089864239, "validation": {"r2": -1.256827355304821, "spearman": 0.39299398911534483, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 28, "ols", 0], "seconds": 10.500986453145742, "validation": {"r2": -1.23478648813958, "spearman": 0.3846581918609141, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 29, "ols", 0], "seconds": 10.471521786879748, "validation": {"r2": -1.0835171377598147, "spearman": 0.3811445062591246, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 30, "ols", 0], "seconds": 10.823083986062557, "validation": {"r2": -1.0714315571089474, "spearman": 0.3719508147384398, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 31, "ols", 0], "seconds": 10.869747531134635, "validation": {"r2": -1.2801203695648562, "spearman": 0.3740025112463196, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 32, "ols", 0], "seconds": 10.871847012080252, "validation": {"r2": -1.0214591202988434, "spearman": 0.38898125893304175, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 33, "ols", 0], "seconds": 10.88503455882892, "validation": {"r2": -1.2614184820018473, "spearman": 0.36199101933259403, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 34, "ols", 0], "seconds": 10.923837225185707, "validation": {"r2": -1.3394389935637578, "spearman": 0.3961904548434067, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 35, "ols", 0], "seconds": 10.585916562005877, "validation": {"r2": -1.0869078957823737, "spearman": 0.41125881549668375, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 36, "ols", 0], "seconds": 10.731121300021186, "validation": {"r2": -1.0950255302892544, "spearman": 0.4115292150729311, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 37, "ols", 0], "seconds": 10.692758393008262, "validation": {"r2": -1.0474435684763672, "spearman": 0.41534794115080304, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 38, "ols", 0], "seconds": 10.72574314312078, "validation": {"r2": -1.0198227790222574, "spearman": 0.4091883320207702, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 39, "ols", 0], "seconds": 10.688423126004636, "validation": {"r2": -0.6112132243074546, "spearman": 0.48369135518960604, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 40, "ols", 0], "seconds": 10.730140981031582, "validation": {"r2": -0.3933680479456838, "spearman": 0.5169252944925798, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 41, "ols", 0], "seconds": 11.152983746025711, "validation": {"r2": -0.22044001609895592, "spearman": 0.5850973330604197, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 42, "ols", 0], "seconds": 11.117549474118277, "validation": {"r2": 0.18035328194403766, "spearman": 0.6529356198817715, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 43, "ols", 0], "seconds": 11.224902150919661, "validation": {"r2": 0.2922435231656343, "spearman": 0.7031327695263241, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 44, "ols", 0], "seconds": 11.332002118928358, "validation": {"r2": 0.41655482203324423, "spearman": 0.7572205658394431, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 45, "ols", 0], "seconds": 11.24065822805278, "validation": {"r2": 0.5870495737891018, "spearman": 0.8066234252618801, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 46, "ols", 0], "seconds": 11.176215840969235, "validation": {"r2": 0.6220341252343042, "spearman": 0.8213164749755061, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 47, "ols", 0], "seconds": 11.017601185012609, "validation": {"r2": 0.6641276084575543, "spearman": 0.8436081199997021, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 48, "ols", 0], "seconds": 11.124067018041387, "validation": {"r2": 0.6844779177596774, "spearman": 0.8521854572603897, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 49, "ols", 0], "seconds": 11.331710726954043, "validation": {"r2": 0.6657892593809345, "spearman": 0.8496598329429423, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 50, "ols", 0], "seconds": 11.370851729996502, "validation": {"r2": 0.6668001481815731, "spearman": 0.8506351169233767, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 51, "ols", 0], "seconds": 11.308807496214285, "validation": {"r2": 0.6475383941723141, "spearman": 0.8362533362683939, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 52, "ols", 0], "seconds": 11.350873320130631, "validation": {"r2": 0.6283482724233708, "spearman": 0.82878493386949, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 53, "ols", 0], "seconds": 11.456497941166162, "validation": {"r2": 0.6347715743556293, "spearman": 0.8267330349209071, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 54, "ols", 0], "seconds": 11.60398670611903, "validation": {"r2": 0.5222464060625693, "spearman": 0.7897783790878687, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 55, "ols", 0], "seconds": 11.813809816958383, "validation": {"r2": 0.46436646458251074, "spearman": 0.7847868998935631, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 56, "ols", 0], "seconds": 13.665255036205053, "validation": {"r2": 0.29600293405318734, "spearman": 0.7408616551201845, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 57, "ols", 0], "seconds": 14.54555059899576, "validation": {"r2": 0.20072969652272787, "spearman": 0.729845185155439, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 58, "ols", 0], "seconds": 11.995839467039332, "validation": {"r2": 0.1725886906228158, "spearman": 0.7130691971547397, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 59, "ols", 0], "seconds": 18.197200238937512, "validation": {"r2": 0.08275893907914178, "spearman": 0.6891802267187339, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 60, "ols", 0], "seconds": 14.287547643994913, "validation": {"r2": 0.01695755827193013, "spearman": 0.6731887976626347, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 61, "ols", 0], "seconds": 16.885787297971547, "validation": {"r2": -0.11961845855452768, "spearman": 0.6243047019575636, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 62, "ols", 0], "seconds": 13.892823153175414, "validation": {"r2": -0.05539803829108303, "spearman": 0.6499441065338362, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["T", 63, "ols", 0], "seconds": 15.957060966873541, "validation": {"r2": -0.5362451042824719, "spearman": 0.5729259294690305, "r2_status": "defined", "spearman_status": "defined"}}
+{
+  "status": "selection_frozen",
+  "phase": "selection_frozen",
+  "estimator": "ols",
+  "task": "regression",
+  "total_fits": 64,
+  "completed_fits": 64,
+  "fitted_now": 64,
+  "resumed": 0,
+  "best_validation": {
+    "T": 0.6845
+  },
+  "wall_seconds_per_fit": 14.200007030765846,
+  "current_layer": 63,
+  "current_label": "T",
+  "wall_seconds": 908.8197521159891,
+  "eta_seconds": 0.0,
+  "updated_utc": "2026-11-05T09:40:00Z"
+}

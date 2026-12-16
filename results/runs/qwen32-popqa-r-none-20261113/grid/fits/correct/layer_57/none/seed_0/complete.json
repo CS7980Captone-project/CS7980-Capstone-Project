@@ -1,0 +1,32 @@
+{
+  "identity_sha256": "829f89dfcca2ff0654025dbf7220bd04f3805f1e3741534cabb49dff45f7bd84",
+  "target": "correct",
+  "layer": 57,
+  "candidate": "none",
+  "seed": 0,
+  "parameter_file": "parameters.npz",
+  "parameter_sha256": "4cf379bd8a87a2dd7aa5138bb1de0bafedeae303e01f59ab5618c49d8ef11ecf",
+  "n_iter": 466,
+  "converged": true,
+  "coefficient_l2": 143.84674481710405,
+  "train": {
+    "auroc": 0.9997948183598329,
+    "auprc": 0.9994663388830248,
+    "log_loss": 0.013727834595047993,
+    "brier": 0.004865492383449512,
+    "positive_rate": 0.278261740262341,
+    "n": 9987,
+    "positives": 2779
+  },
+  "validation": {
+    "auroc": 0.8178117852168598,
+    "auprc": 0.6111069708919368,
+    "log_loss": 5.712930353742482,
+    "brier": 0.2078832895422952,
+    "positive_rate": 0.27897196261682244,
+    "n": 2140,
+    "positives": 597
+  },
+  "status": "completed",
+  "record_sha256": "ea7ec34e23b2c134a5182673689b568e61e272c7f35d7abf076d8c22a8827d70"
+}

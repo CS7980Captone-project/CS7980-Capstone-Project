@@ -1,0 +1,27 @@
+{
+  "identity_sha256": "f787eaf218f7755de2bba504cee087e66cbdf9cb7beaa71496b3f5f4384984ff",
+  "target": "T",
+  "layer": 48,
+  "candidate": "raw_d3_lr0.05",
+  "seed": 17,
+  "parameter_file": "model.json",
+  "parameter_sha256": "9e42f32f78ae64fa540613e4ae7fd5291b74d6d6f77eced627bc6c6ddc0af1f3",
+  "best_iteration": 859,
+  "best_score": 0.6293553075910703,
+  "preprocess_sha256": "473bcca1d90d9696472317bc549c9faadd5eccebd510395c15951038f3e459bb",
+  "input_dimension": 5120,
+  "train": {
+    "r2": 0.9693854138098713,
+    "spearman": 0.9812234216365952,
+    "r2_status": "defined",
+    "spearman_status": "defined"
+  },
+  "validation": {
+    "r2": 0.9128356667926211,
+    "spearman": 0.9474636374390865,
+    "r2_status": "defined",
+    "spearman_status": "defined"
+  },
+  "status": "completed",
+  "record_sha256": "e502a5300d06d0f592cb6124dbdb355c11d887b0d834e291586579b5387e0cd7"
+}

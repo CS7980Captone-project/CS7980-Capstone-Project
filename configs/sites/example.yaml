@@ -1,0 +1,25 @@
+# Copy to <name>.local.yaml (git-ignored) and fill in the values for your cluster.
+# Nothing here implies an allocation, quota, CUDA build or environment.
+site_version: 1
+name: example
+ssh:
+  host: null  # login host, only used by optional monitoring
+  user: null
+# Relative site paths resolve from this file's directory (not the shell cwd).
+workspace_root: null
+python: null  # Absolute interpreter of an environment you have separately prepared.
+hf_home: ${workspace}/hf-cache
+scheduler:
+  partition: null
+  account: null
+  qos: null
+  cpus: null
+  memory: null
+  time: null  # Slurm [days-]HH:MM:SS; must be checked against the live limit.
+  signal_seconds: 300
+  gpu:
+    gres: null  # Supply exactly ONE of gres or gpus, based on verified AICR output.
+    gpus: null
+    constraint: null
+    expected_name_regex: null
+    minimum_memory_mib: null

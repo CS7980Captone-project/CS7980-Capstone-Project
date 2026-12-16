@@ -1,0 +1,44 @@
+{
+  "identity_sha256": "0223e1a9e7b82cbb0b054c4a97a117d6348c09c5b8f34bfd91331bbb46feb72f",
+  "selection_sha256": "c8ce60d2fbe44d1e10073244efa1f978a6b7a39754220f080ccf7b31667b6e4c",
+  "parameter_sha256": "4aeed52775355e2fc2df0fcceddf023f828eb8d302d74a6e5c5fce60d942b39a",
+  "predictions_sha256": "285de2827bd4c90ff3d37fef5d9e2b031a2b6de27963640e376d6a23a6ec1ce4",
+  "metrics": {
+    "seed": 42,
+    "layer_index": 50,
+    "candidate_id": "c01",
+    "best_epoch": 7,
+    "train_fit": {
+      "r2": 0.7547119337242503,
+      "spearman": 0.8649898048022494,
+      "r2_status": "defined",
+      "spearman_status": "defined"
+    },
+    "inner_stop": {
+      "r2": 0.629520313525697,
+      "spearman": 0.7832499047923677,
+      "r2_status": "defined",
+      "spearman_status": "defined"
+    },
+    "train": {
+      "r2": 0.7352716731925588,
+      "spearman": 0.8526734475080893,
+      "r2_status": "defined",
+      "spearman_status": "defined"
+    },
+    "validation": {
+      "r2": 0.5974435042951489,
+      "spearman": 0.7660598491420758,
+      "r2_status": "defined",
+      "spearman_status": "defined"
+    },
+    "test": {
+      "r2": 0.5788675330514073,
+      "spearman": 0.7501224313175807,
+      "r2_status": "defined",
+      "spearman_status": "defined"
+    }
+  },
+  "status": "completed",
+  "record_sha256": "fee09538ad73067a8cb1e45d757a0a0f8b7bb58684aea87ea104d122327b5051"
+}

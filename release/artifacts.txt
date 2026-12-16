@@ -1,0 +1,2 @@
+# Shared hidden-state artifacts (paper prompts, 9,108 papers x 64 layers)
+qwen32-full-9108-20261029

@@ -1,0 +1,10 @@
+{
+  "status": "frozen",
+  "plan_sha256": "7efb9f840d1d46c3b147c409fbe118721151b3a4bc7ae145199f7563bb97b432",
+  "n_samples": 9108,
+  "split_counts": {
+    "train": 6375,
+    "validation": 1366,
+    "test": 1367
+  }
+}

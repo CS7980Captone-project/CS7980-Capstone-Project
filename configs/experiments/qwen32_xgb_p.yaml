@@ -1,0 +1,10 @@
+# Step 9: P (log1p citations) XGBoost on the accepted states; Ridge/OLS/MLP stay frozen (Steps 5-7).
+extends: qwen32.yaml
+probe_grid:
+  protocol: layer_grid_v1
+  estimator: xgboost
+  targets: [prevalence]
+  layers: [16, 32, 48, 51, 63]   # Ridge's layer 51 plus spread-out layers
+  scored: null
+  output: ${run}/grid
+  threads: 8

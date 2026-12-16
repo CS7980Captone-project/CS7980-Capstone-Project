@@ -1,0 +1,14 @@
+{
+  "status": "completed",
+  "phase": "test_evaluated",
+  "estimator": "mlp",
+  "task": "classification",
+  "total_fits": 768,
+  "completed_fits": 0,
+  "fitted_now": 0,
+  "resumed": 0,
+  "best_validation": null,
+  "wall_seconds": 7.939848476089537,
+  "eta_seconds": null,
+  "updated_utc": "2026-11-05T05:13:55Z"
+}

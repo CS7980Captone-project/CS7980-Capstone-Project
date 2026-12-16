@@ -1,0 +1,136 @@
+# pre-answer-signal-probes
+
+Linear and non-linear probes that read three signals from **Qwen3-32B's hidden states before it answers**:
+
+| Signal | What the probe predicts | Papers task | PopQA task |
+|---|---|---|---|
+| **P** prevalence | how popular the subject is | log1p(citation count) | log1p(subject's Wikipedia page views) |
+| **R** knowledge | whether the model's own answer will be correct | `R_any`: at least one generated author is a true author | `correct`: an answer alias appears in the reply |
+| **T** self-assessment | the model's own "Do you know …?" answer | logit T of the Yes/No question | same, PopQA wording |
+
+Each signal is probed on two tasks (9,108 papers, "Who are the authors of …?"; 14,267 PopQA questions) with four
+estimators (Ridge or L2 logistic, OLS or unpenalized logistic, MLP, XGBoost), and every probe is evaluated across
+domains in a 2×2 transfer matrix. All selections were frozen on validation before test was read once.
+
+This repository holds the code, the frozen run records and probes, and a one-command check of every number.
+Large files (full layer × candidate grids, hidden-state HDF5) are in the private Hugging Face dataset
+[`Zzzqn/pre-answer-signal-probes`](https://huggingface.co/datasets/Zzzqn/pre-answer-signal-probes).
+
+## Main results
+
+Main linear probes, test split (full tables for all 24 probes and 12 transfer matrices: [docs/RESULTS.md](docs/RESULTS.md)):
+
+| | Papers (test n = 1,367) | PopQA (test n = 2,140) |
+|---|---|---|
+| P, Ridge | layer 51: R² 0.621, ρ 0.780 | layer 47: R² 0.632, ρ 0.748 |
+| R, L2 logistic | layer 62: AUROC 0.816 (citation-only baseline 0.743) | layer 51: AUROC 0.903 (page-view baseline 0.653) |
+| T, Ridge | layer 49: R² 0.927, ρ 0.954 | layer 48: R² 0.914, ρ 0.957 |
+
+Cross-domain transfer (compare within a column):
+
+| Probe | papers→papers | PopQA→papers | PopQA→PopQA | papers→PopQA |
+|---|---|---|---|---|
+| R (AUROC) | 0.816 | 0.785 | 0.903 | 0.794 |
+| P (Spearman with popularity) | 0.780 | 0.515 | 0.748 | 0.484 |
+| T (Spearman with logit T) | 0.954 | 0.869 | 0.957 | 0.705 |
+
+The knowledge signal carries over between domains; the prevalence direction mostly does not. MLP and XGBoost
+never beat the linear probes in-domain, and no estimator beats them in both transfer directions.
+
+## Replication levels
+
+| Level | Starts from | Reproduces | Needs |
+|---|---|---|---|
+| **1** | saved predictions in `results/` | every number in this README and in `docs/RESULTS.md` (except PopQA→papers) | CPU, minutes, this repo only |
+| **2** | released hidden states (HF) | probe training, layer selection, test evaluation, all four transfer cells | CPU; 2–40 core-hours per grid |
+| **3** | PopQA + paper sample + model weights | answers, scoring, self-assessment, hidden-state extraction, then level 2 | one 80 GB-class GPU for Qwen3-32B in bf16 |
+
+### Level 1 — check every number (minutes)
+
+```bash
+python -m venv .venv && .venv/bin/pip install numpy==2.2.6 scipy==1.15.3 scikit-learn==1.6.1
+.venv/bin/python scripts/verify.py      # recomputes all metrics from results/ and compares with the run records
+.venv/bin/python scripts/make_tables.py # regenerates docs/RESULTS.md from the run records
+```
+
+### Level 2 — retrain probes from the released hidden states
+
+```bash
+.venv/bin/pip install -r requirements.txt            # CPU env used for all probes (torch CPU, xgboost-cpu, h5py)
+hf auth login                                         # private dataset
+export WS=/path/to/workspace                          # inputs are read from $WS/runs and $WS/artifacts
+python scripts/fetch_hf.py --out "$WS" --pattern 'artifacts/*' --pattern 'runs/qwen32-popqa-full-20261104/*' \
+    --pattern 'runs/qwen32-popqa-split-20261112/*' --pattern 'runs/qwen32-score-full*/*' \
+    --pattern 'runs/qwen32-*self-assess-fp32-20261105/*'          # add --ipv4 if IPv6 routes hang
+cp configs/sites/example.yaml configs/sites/mine.local.yaml   # fill in workspace_root, python and Slurm fields
+python scripts/prevalence_pipeline.py freeze --config configs/experiments/qwen32_popqa_t_ols.yaml \
+    --site configs/sites/mine.local.yaml --run-dir "$WS/runs/my-popqa-t-ols" \
+    --artifact "$WS/artifacts/qwen32-full-9108-20261029/hidden_states.h5"
+python scripts/prevalence_pipeline.py job --run "$WS/runs/my-popqa-t-ols" --job-stage stage9 --selection-only  # writes stage9.sbatch
+sbatch "$WS/runs/my-popqa-t-ols/stage9.sbatch"                                                                 # selection, test untouched
+python scripts/prevalence_pipeline.py job --run "$WS/runs/my-popqa-t-ols" --job-stage stage9 --evaluate-test   # then the single test read
+```
+
+Compare the new `grid/selection.json` and `grid/predictions_*.csv` with `results/runs/<same run>/`.
+`freeze` snapshots the config, site and code version into `run.json`; a frozen run refuses later edits.
+
+### Level 3 — from raw data
+
+`scripts/download_popqa.py` (PopQA at revision `098765c`), `scripts/prepare_model_cache.py` (Qwen3-32B at revision
+`9216db5`), then the stages `stage0`–`stage3` (paper prompts, extraction), `stage8` / `score` (answers, scoring),
+`self_assess`, `popqa`, `popqa_score`, `popqa_self_assess`, `popqa_split`, `popqa_transfer`, `popqa_t_transfer` and
+`cross_eval` with the configs in `configs/experiments/`. The GPU environment is pinned in
+`configs/requirements-gpu-cu128.txt`. Each released run's own `config.json` is the exact frozen configuration.
+
+## Using a probe directly
+
+`probes/linear/` holds the six main linear probes as plain arrays (`mean`, `scale`, `coefficient`, `intercept`),
+a numpy-only `apply_probe.py` and self-test states:
+
+```bash
+python probes/linear/apply_probe.py selftest
+python probes/linear/apply_probe.py score --probe probes/linear/probes/R_popqa_correct.npz --states states.npy --out scores.csv
+```
+
+Every frozen fit of all 24 runs (including MLP and XGBoost seeds) is under `results/runs/<run>/grid/fits/…` or
+`results/runs/<run>/probes/…`.
+
+## Conventions
+
+- **Layers** are 0-based transformer blocks: layer `L` is HF `output_hidden_states[L + 1]` (index 0 is the embeddings).
+- **Position**: the last prompt token after `apply_chat_template(..., add_generation_prompt=True, enable_thinking=False)`,
+  i.e. the `"\n\n"` after the empty think block; one sequence per forward pass, no padding. bf16 forward pass, float16 storage.
+- **Prompts** are in `src/prevalence_guided_rag/prompts.py`; rendered PopQA examples in `probes/linear/prompts/`.
+- **Splits**: papers 6,375 / 1,366 / 1,367 (upstream split); PopQA 9,987 / 2,140 / 2,140, grouped by shared subject
+  text or identical question (union-find), seed 42.
+- **Selection**: validation only, rule max(AUROC, AUPRC, −layer) or max(R², Spearman, −layer); test read once after freezing.
+
+## Repository layout
+
+```
+src/prevalence_guided_rag/   pipeline package (stages, probing engine, scoring, prompts)
+scripts/                     prevalence_pipeline.py (CLI), verify.py, make_tables.py, fetch_hf.py, download helpers
+configs/                     experiments/ (one file per run), sites/example.yaml, pinned requirements
+results/runs/<run>/          small files of each frozen run + its frozen probe fits (byte-identical to the originals)
+results/artifacts/           manifests of the paper hidden-state artifact
+probes/linear/               six main linear probes, apply script, self-test
+data/                        eval_sample_9108.csv.gz (paper sample), MANIFEST.tsv (every file on HF, sha256)
+release/                     how this repository and the HF dataset were assembled
+docs/RESULTS.md              generated result tables
+tests/                       CPU-only tests
+```
+
+## Provenance
+
+The runs were produced on the AICR cluster between 2026-10-29 and 2026-11-13 by the research repository
+`ziqun-liu/prevalence-guided-rag`; each `run.json` records its exact code commit, config and input hashes, and its
+`logs/` hold the Slurm job receipts. The code here is copied unchanged from that repository at commit `f776cda`,
+reduced to the modules the pipeline imports. Run records keep their original absolute paths so that their hashes
+stay valid.
+
+Out of scope: the Hart recall–judgment–recognition test, priming / teaching interventions and retrieval gating
+belong to teammates' parts of the project and are not included.
+
+## License
+
+Code: MIT (`LICENSE`). Third-party code and data terms: [THIRD_PARTY.md](THIRD_PARTY.md).

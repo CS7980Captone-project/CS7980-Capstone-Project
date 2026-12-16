@@ -1,0 +1,6 @@
+{
+  "status": "completed",
+  "identity_sha256": "77a1d8a30b98377e5ed4627f6c283d145f061c974e927234f2586d86a5fa1b10",
+  "estimator": "mlp",
+  "task": "classification"
+}

@@ -1,0 +1,13 @@
+# Plan 2: PopQA prompt states (all 64 layers, forward only) and greedy short answers; same Qwen3-32B revision.
+extends: qwen32.yaml
+# Reproduce exactly: python -I scripts/download_popqa.py <datasets-dir> 098765c79ea10a2cb19c828324e33281b8336ec0
+popqa:
+  protocol: popqa_states_answers_v1
+  data: ${workspace}/datasets/popqa-098765c79ea10a2cb19c828324e33281b8336ec0/test.tsv
+  data_sha256: 9a5227f41bff0e4c331d4a774d946b12f95307892b58f860a9606ef356e6089b
+  revision: 098765c79ea10a2cb19c828324e33281b8336ec0
+  max_new_tokens: 32
+  max_prompt_tokens: 512
+  storage_dtype: float16
+  output: ${run}/popqa
+  limit: null

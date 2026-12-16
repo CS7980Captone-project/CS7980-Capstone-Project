@@ -1,0 +1,94 @@
+{
+  "stage": "stage9",
+  "status": "stage_completed",
+  "started_utc": "2026-11-14T00:28:20.119949+00:00",
+  "code_commit": "fd91b3f74d848f0a1ef6fe915835e4f153475788",
+  "config_sha256": "0f12c4f7bf3a82bc2cc6871aff1f9440f3f237e9f415f0a8b09cbfd402603f18",
+  "site_sha256": "7b55bcd83abe91c003a58b361db62b4cf720392936acae620f08766f090606ac",
+  "config": {
+    "dataset": {
+      "path": "/home/liu_ziqu_neu/prevalence-guided-rag/.aicr/checkouts/fd91b3f74d848f0a1ef6fe915835e4f153475788/data/eval_sample_9108.csv.gz",
+      "expected_count": 9108,
+      "limit": null
+    },
+    "split": {
+      "train": 0.7,
+      "validation": 0.15,
+      "test": 0.15,
+      "seed": 42
+    },
+    "model": {
+      "dtype": "bfloat16",
+      "device_map": "cuda:0",
+      "attention_backend": "sdpa",
+      "require_single_gpu": true,
+      "local_files_only": true,
+      "trust_remote_code": false,
+      "name_or_path": "Qwen/Qwen3-32B",
+      "revision": "9216db5781bf21249d130ec9da846c4624c16137",
+      "adapter": "hf_causal"
+    },
+    "extraction": {
+      "layers": "all",
+      "batch_size": 1,
+      "max_prompt_tokens": 512,
+      "storage_dtype": "float16",
+      "output": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/artifacts/qwen32-full-9108-20261029/hidden_states.h5",
+      "plan": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/artifacts/qwen32-full-9108-20261029/hidden_states.plan.json"
+    },
+    "probe": {
+      "alphas": [
+        0.01,
+        0.1,
+        1.0,
+        10.0,
+        100.0,
+        1000.0,
+        10000.0
+      ],
+      "protocol": "fixed_holdout_v1",
+      "output": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-t-ols-20261113/probes"
+    },
+    "sharding": {
+      "count": 1
+    },
+    "probe_grid": {
+      "protocol": "layer_grid_v1",
+      "source": "popqa",
+      "states": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-full-20261104/popqa/popqa_states.h5",
+      "split_file": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-split-20261112/split/popqa_split.json",
+      "estimator": "ols",
+      "targets": [
+        "T_popqa"
+      ],
+      "layers": "all",
+      "scored": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-split-20261112/split/popqa_targets.tsv.gz",
+      "output": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-t-ols-20261113/grid",
+      "threads": 8
+    }
+  },
+  "python": "/home/liu_ziqu_neu/envs/pgr-aicr-cpu-20261104/bin/python",
+  "hostname": "w0004",
+  "python_version": "3.12.10",
+  "environment": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "h5py": "3.13.0",
+    "torch": "2.6.0+cpu",
+    "transformers": "4.57.6",
+    "accelerate": "1.6.0",
+    "mistral-common": "1.12.0",
+    "tokenizers": "0.22.2",
+    "huggingface-hub": "0.36.2"
+  },
+  "slurm": {
+    "SLURM_JOB_ID": "1785527",
+    "SLURM_JOB_PARTITION": "cpu",
+    "SLURM_CPUS_PER_TASK": "8",
+    "SLURM_JOB_NODELIST": "w0004"
+  },
+  "exit_code": 0,
+  "ended_utc": "2026-11-14T00:28:25.319520+00:00",
+  "input_manifest_sha256": "131bed5266b5b0a5db612e9f61183cb4044019398fc6abe1fa4accabf277a17e"
+}

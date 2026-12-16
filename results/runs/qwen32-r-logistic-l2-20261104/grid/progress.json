@@ -1,0 +1,14 @@
+{
+  "status": "completed",
+  "phase": "test_evaluated",
+  "estimator": "logistic_l2",
+  "task": "classification",
+  "total_fits": 768,
+  "completed_fits": 0,
+  "fitted_now": 0,
+  "resumed": 0,
+  "best_validation": null,
+  "wall_seconds": 9.936017205007374,
+  "eta_seconds": null,
+  "updated_utc": "2026-11-05T06:58:37Z"
+}

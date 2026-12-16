@@ -1,0 +1,10 @@
+# Plan 3 Step 4: T probe (ols) on logit(T_main) from the accepted paper-prompt states.
+extends: qwen32.yaml
+probe_grid:
+  protocol: layer_grid_v1
+  estimator: ols
+  targets: [T]
+  layers: all
+  scored: ${workspace}/runs/qwen32-self-assess-fp32-20261105/t/t_scores.tsv.gz
+  output: ${run}/grid
+  threads: 8

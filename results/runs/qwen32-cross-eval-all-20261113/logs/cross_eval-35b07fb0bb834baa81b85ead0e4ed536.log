@@ -1,0 +1,14 @@
+{
+  "status": "completed",
+  "protocol": "cross_eval_2x2_v1",
+  "n_paper_test": 1367,
+  "n_popqa_test": 2140,
+  "n_popqa_all": 14267,
+  "inputs": {
+    "popqa_split_sha256": "1a77a3b01b3ecd7a8b6d23b34f038d866ace579ed57c7fb5b968bc691b6af04f",
+    "popqa_targets_sha256": "61c91b117940ff597ece6ae2247a13e9114493f9ec35589f46ea5e92fdb03826",
+    "transfer_predictions_sha256": "8d1232c2a238e8178a2cda11b69c1677c7949bdcdc51d9f89529ee092af60801",
+    "t_transfer_predictions_sha256": "ffcbb58d079d823d0b2aac613fbf75fb098198887f88ae0e24ee8e7d5abbe37e"
+  },
+  "note": "Matrix cells use each domain's fixed test split; the papers\u2192PopQA all-row value is reported beside the matrix only. Paper test and PopQA were viewed before; no reselection on any test."
+}

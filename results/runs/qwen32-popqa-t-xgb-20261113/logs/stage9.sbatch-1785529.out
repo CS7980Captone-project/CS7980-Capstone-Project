@@ -1,0 +1,6 @@
+{
+  "status": "completed",
+  "identity_sha256": "fd14d06d544c74214e1b1c4104d88134e06b2b5669c6d515fe28a295d3a3b23f",
+  "estimator": "xgboost",
+  "task": "regression"
+}

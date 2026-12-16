@@ -1,0 +1,20 @@
+{
+  "identity_sha256": "92f9a9b29155405a6278056e1c7551745b9a7baf33ef692ae6b42160d9469042",
+  "layer_index": 51,
+  "alpha": 10.0,
+  "parameter_sha256": "0b5cc790abe493b72eb3aa8b7b0780096f27f57b6dba57be7c9d77724ba7cc88",
+  "validation": {
+    "r2": 0.20104726522540328,
+    "spearman": 0.6440486174600606,
+    "r2_status": "defined",
+    "spearman_status": "defined"
+  },
+  "source": "fitted",
+  "source_parameter": null,
+  "fit_and_score_seconds": 6.734212815063074,
+  "n_iter": [
+    1970
+  ],
+  "status": "completed",
+  "record_sha256": "0546e79899a983883bec6492620b41681d307c532d86499d18706cdb98221544"
+}

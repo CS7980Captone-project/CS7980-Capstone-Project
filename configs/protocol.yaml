@@ -1,0 +1,25 @@
+dataset:
+  path: data/eval_sample_9108.csv.gz
+  expected_count: 9108
+  limit: null
+split:
+  train: 0.70
+  validation: 0.15
+  test: 0.15
+  seed: 42
+model:
+  dtype: bfloat16
+  device_map: cuda:0
+  attention_backend: sdpa
+  require_single_gpu: true
+  local_files_only: true
+  trust_remote_code: false
+extraction:
+  layers: all
+  batch_size: 1
+  max_prompt_tokens: 512
+  storage_dtype: float16
+probe:
+  alphas: [0.01, 0.1, 1.0, 10.0, 100.0, 1000.0, 10000.0]
+sharding:
+  count: 1

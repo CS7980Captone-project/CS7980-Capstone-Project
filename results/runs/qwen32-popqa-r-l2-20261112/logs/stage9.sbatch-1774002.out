@@ -1,0 +1,6 @@
+{
+  "status": "completed",
+  "identity_sha256": "f328b406be320682cf6594062408f1b0ca88d436153e15b121ef45f47cae0b64",
+  "estimator": "logistic_l2",
+  "task": "classification"
+}

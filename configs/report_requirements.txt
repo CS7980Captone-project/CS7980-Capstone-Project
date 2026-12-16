@@ -1,0 +1,7 @@
+# Separate report venv only. Do not install into scientific CPU/GPU environments.
+numpy==2.2.6
+scipy==1.15.3
+matplotlib==3.10.7
+python-pptx==1.0.2
+Pillow==13.0.0
+pytest==8.3.5

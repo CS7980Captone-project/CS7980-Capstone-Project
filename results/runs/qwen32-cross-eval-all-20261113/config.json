@@ -1,0 +1,144 @@
+{
+  "dataset": {
+    "path": "/home/liu_ziqu_neu/prevalence-guided-rag/.aicr/checkouts/fd91b3f74d848f0a1ef6fe915835e4f153475788/data/eval_sample_9108.csv.gz",
+    "expected_count": 9108,
+    "limit": null
+  },
+  "split": {
+    "train": 0.7,
+    "validation": 0.15,
+    "test": 0.15,
+    "seed": 42
+  },
+  "model": {
+    "dtype": "bfloat16",
+    "device_map": "cuda:0",
+    "attention_backend": "sdpa",
+    "require_single_gpu": true,
+    "local_files_only": true,
+    "trust_remote_code": false,
+    "name_or_path": "Qwen/Qwen3-32B",
+    "revision": "9216db5781bf21249d130ec9da846c4624c16137",
+    "adapter": "hf_causal"
+  },
+  "extraction": {
+    "layers": "all",
+    "batch_size": 1,
+    "max_prompt_tokens": 512,
+    "storage_dtype": "float16",
+    "output": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/artifacts/qwen32-full-9108-20261029/hidden_states.h5",
+    "plan": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/artifacts/qwen32-full-9108-20261029/hidden_states.plan.json"
+  },
+  "probe": {
+    "alphas": [
+      0.01,
+      0.1,
+      1.0,
+      10.0,
+      100.0,
+      1000.0,
+      10000.0
+    ],
+    "protocol": "fixed_holdout_v1",
+    "output": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-cross-eval-all-20261113/probes"
+  },
+  "sharding": {
+    "count": 1
+  },
+  "cross_eval": {
+    "protocol": "cross_eval_2x2_v1",
+    "popqa_split_run": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-split-20261112/split",
+    "popqa_states": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-full-20261104/popqa/popqa_states.h5",
+    "paper_scored": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-score-full-v2-20261104/scored/scored.tsv.gz",
+    "paper_t_scores": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-self-assess-fp32-20261105/t/t_scores.tsv.gz",
+    "transfer_predictions": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-transfer-all-v2-20261105/transfer/predictions_popqa.csv",
+    "t_transfer_predictions": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-t-transfer-20261105/t_transfer/predictions_t_popqa.csv",
+    "entries": [
+      {
+        "family": "P",
+        "method": "ridge",
+        "paper_run": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-fixed-ridge-20261029-continue01",
+        "paper_column": "p_ridge",
+        "popqa_run": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-p-ridge-20261112"
+      },
+      {
+        "family": "P",
+        "method": "ols",
+        "paper_run": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-ols-full64-20261029",
+        "paper_column": "p_ols",
+        "popqa_run": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-p-ols-20261113"
+      },
+      {
+        "family": "P",
+        "method": "mlp",
+        "paper_run": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-mlp-full64-20261029",
+        "paper_column": "p_mlp",
+        "popqa_run": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-p-mlp-20261113"
+      },
+      {
+        "family": "P",
+        "method": "xgboost",
+        "paper_run": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-xgb-p-20261104",
+        "paper_column": "p_xgboost",
+        "popqa_run": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-p-xgb-20261113"
+      },
+      {
+        "family": "R",
+        "method": "logistic_l2",
+        "paper_run": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-r-logistic-l2-20261104",
+        "paper_column": "r_logistic_l2_R_any",
+        "popqa_run": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-r-l2-20261112"
+      },
+      {
+        "family": "R",
+        "method": "logistic_none",
+        "paper_run": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-r-logistic-none-20261104",
+        "paper_column": "r_logistic_none_R_any",
+        "popqa_run": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-r-none-20261113"
+      },
+      {
+        "family": "R",
+        "method": "mlp",
+        "paper_run": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-r-mlp-20261104",
+        "paper_column": "r_mlp_R_any",
+        "popqa_run": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-r-mlp-20261113"
+      },
+      {
+        "family": "R",
+        "method": "xgboost",
+        "paper_run": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-r-xgb-20261105",
+        "paper_column": "r_xgboost_R_any",
+        "popqa_run": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-r-xgb-20261113"
+      },
+      {
+        "family": "T",
+        "method": "ridge",
+        "paper_run": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-t-ridge-fp32-20261105",
+        "paper_column": "t_ridge",
+        "popqa_run": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-t-ridge-20261112"
+      },
+      {
+        "family": "T",
+        "method": "ols",
+        "paper_run": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-t-ols-fp32-20261105",
+        "paper_column": "t_ols",
+        "popqa_run": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-t-ols-20261113"
+      },
+      {
+        "family": "T",
+        "method": "mlp",
+        "paper_run": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-t-mlp-fp32-20261105",
+        "paper_column": "t_mlp",
+        "popqa_run": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-t-mlp-20261113"
+      },
+      {
+        "family": "T",
+        "method": "xgboost",
+        "paper_run": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-t-xgb-fp32-20261105",
+        "paper_column": "t_xgboost",
+        "popqa_run": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-popqa-t-xgb-20261113"
+      }
+    ],
+    "output": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-cross-eval-all-20261113/cross_eval"
+  }
+}

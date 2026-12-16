@@ -1,0 +1,6 @@
+{
+  "status": "completed",
+  "identity_sha256": "bbb4c7f8e4a62f05850991cc9fe80251fa72ec37bc33d255d2ff8e2b5274309e",
+  "estimator": "ols",
+  "task": "regression"
+}

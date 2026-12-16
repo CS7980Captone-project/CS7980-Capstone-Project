@@ -1,0 +1,139 @@
+{"fit": ["prevalence", 16, "raw_d3_lr0.05", 17], "seconds": 24.897886785911396, "validation": {"r2": 0.3648535767530021, "spearman": 0.5920639076594072, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 16, "raw_d3_lr0.05", 42], "seconds": 24.272737469989806, "validation": {"r2": 0.3686714673731438, "spearman": 0.5966228013410994, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 16, "raw_d3_lr0.05", 2026], "seconds": 18.59966936800629, "validation": {"r2": 0.36589019530775924, "spearman": 0.5961513671704164, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 16, "raw_d3_lr0.1", 17], "seconds": 17.388206604868174, "validation": {"r2": 0.3585739877765024, "spearman": 0.589558584897989, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 16, "raw_d3_lr0.1", 42], "seconds": 17.443352850154042, "validation": {"r2": 0.36301391894063817, "spearman": 0.5889819750445907, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 16, "raw_d3_lr0.1", 2026], "seconds": 12.405983731150627, "validation": {"r2": 0.34987029545510406, "spearman": 0.5826456940208029, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 16, "raw_d6_lr0.05", 17], "seconds": 45.21678343787789, "validation": {"r2": 0.35209060957173777, "spearman": 0.5867595174942738, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 16, "raw_d6_lr0.05", 42], "seconds": 28.226362724089995, "validation": {"r2": 0.34455302814468314, "spearman": 0.5822399743455858, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 16, "raw_d6_lr0.05", 2026], "seconds": 32.84691822389141, "validation": {"r2": 0.35430567628386156, "spearman": 0.5933171564493529, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 16, "raw_d6_lr0.1", 17], "seconds": 20.668766477843747, "validation": {"r2": 0.33374731408604974, "spearman": 0.5648969202787002, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 16, "raw_d6_lr0.1", 42], "seconds": 17.117411202052608, "validation": {"r2": 0.3512155627155541, "spearman": 0.5880427488759278, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 16, "raw_d6_lr0.1", 2026], "seconds": 15.946210009045899, "validation": {"r2": 0.3330815448270076, "spearman": 0.5641953323414199, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 16, "pca256_d3_lr0.05", 17], "seconds": 5.343750013969839, "validation": {"r2": 0.3408974660717231, "spearman": 0.5808096293223551, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 16, "pca256_d3_lr0.05", 42], "seconds": 5.974797792965546, "validation": {"r2": 0.33279774939972606, "spearman": 0.5771676896995842, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 16, "pca256_d3_lr0.05", 2026], "seconds": 6.0399128559511155, "validation": {"r2": 0.33540702506856457, "spearman": 0.5794702985928234, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 16, "pca256_d3_lr0.1", 17], "seconds": 5.42787167802453, "validation": {"r2": 0.32580979307516567, "spearman": 0.5649627477827568, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 16, "pca256_d3_lr0.1", 42], "seconds": 4.914872489869595, "validation": {"r2": 0.32689089844698305, "spearman": 0.5669520238779853, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 16, "pca256_d3_lr0.1", 2026], "seconds": 5.33849354297854, "validation": {"r2": 0.3341954116473925, "spearman": 0.5753826954667302, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 16, "pca256_d6_lr0.05", 17], "seconds": 6.719917170936242, "validation": {"r2": 0.3104431489498022, "spearman": 0.5673849951039696, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 16, "pca256_d6_lr0.05", 42], "seconds": 8.275426122825593, "validation": {"r2": 0.3052389130505132, "spearman": 0.5614712037593828, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 16, "pca256_d6_lr0.05", 2026], "seconds": 6.140178096015006, "validation": {"r2": 0.30398394041161503, "spearman": 0.563512902377845, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 16, "pca256_d6_lr0.1", 17], "seconds": 7.12069770693779, "validation": {"r2": 0.2715418308658466, "spearman": 0.5179004467714802, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 16, "pca256_d6_lr0.1", 42], "seconds": 6.814903432037681, "validation": {"r2": 0.2845911850401712, "spearman": 0.5277605457562707, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 16, "pca256_d6_lr0.1", 2026], "seconds": 6.894861078122631, "validation": {"r2": 0.29484792492652956, "spearman": 0.5481689413642571, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 32, "raw_d3_lr0.05", 17], "seconds": 19.63953368877992, "validation": {"r2": 0.43403322515011167, "spearman": 0.6447139720179621, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 32, "raw_d3_lr0.05", 42], "seconds": 23.059847149066627, "validation": {"r2": 0.4427379065682656, "spearman": 0.6522149501835349, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 32, "raw_d3_lr0.05", 2026], "seconds": 19.390473790932447, "validation": {"r2": 0.4361858138373761, "spearman": 0.6450672415810413, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 32, "raw_d3_lr0.1", 17], "seconds": 12.709036451997235, "validation": {"r2": 0.4244710713070665, "spearman": 0.637553156773298, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 32, "raw_d3_lr0.1", 42], "seconds": 10.222325687063858, "validation": {"r2": 0.42599472863637866, "spearman": 0.6365233659909533, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 32, "raw_d3_lr0.1", 2026], "seconds": 18.508331547956914, "validation": {"r2": 0.42632814899263405, "spearman": 0.6378288577106206, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 32, "raw_d6_lr0.05", 17], "seconds": 39.38786162319593, "validation": {"r2": 0.42747828274889876, "spearman": 0.6400377165605289, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 32, "raw_d6_lr0.05", 42], "seconds": 48.99104168894701, "validation": {"r2": 0.4441367834773452, "spearman": 0.6570151360410411, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 32, "raw_d6_lr0.05", 2026], "seconds": 52.86236349795945, "validation": {"r2": 0.4327135981643415, "spearman": 0.6430199708896962, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 32, "raw_d6_lr0.1", 17], "seconds": 17.587257393170148, "validation": {"r2": 0.41747556398342267, "spearman": 0.6274020871329865, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 32, "raw_d6_lr0.1", 42], "seconds": 25.293004662031308, "validation": {"r2": 0.4142115328765247, "spearman": 0.6313453453279743, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 32, "raw_d6_lr0.1", 2026], "seconds": 20.978601849172264, "validation": {"r2": 0.423357508965291, "spearman": 0.6367712927127767, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 32, "pca256_d3_lr0.05", 17], "seconds": 6.9605137798935175, "validation": {"r2": 0.43469819177390157, "spearman": 0.6500483306487298, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 32, "pca256_d3_lr0.05", 42], "seconds": 6.984218242112547, "validation": {"r2": 0.43623581334666084, "spearman": 0.6549993500139216, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 32, "pca256_d3_lr0.05", 2026], "seconds": 7.240165619878098, "validation": {"r2": 0.42192151433898195, "spearman": 0.6426481420199475, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 32, "pca256_d3_lr0.1", 17], "seconds": 6.043637854978442, "validation": {"r2": 0.4211730427834529, "spearman": 0.6387739045735269, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 32, "pca256_d3_lr0.1", 42], "seconds": 6.847565224161372, "validation": {"r2": 0.4213281280612571, "spearman": 0.6438793305912591, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 32, "pca256_d3_lr0.1", 2026], "seconds": 5.643840454053134, "validation": {"r2": 0.417427689927796, "spearman": 0.6356512810512133, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 32, "pca256_d6_lr0.05", 17], "seconds": 7.661548668053001, "validation": {"r2": 0.38865833207708456, "spearman": 0.624568587424306, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 32, "pca256_d6_lr0.05", 42], "seconds": 8.0470550020691, "validation": {"r2": 0.38581858474899855, "spearman": 0.6309553691620429, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 32, "pca256_d6_lr0.05", 2026], "seconds": 7.051355101866648, "validation": {"r2": 0.3904444213651159, "spearman": 0.6327540680408595, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 32, "pca256_d6_lr0.1", 17], "seconds": 7.432941077975556, "validation": {"r2": 0.3771615988097152, "spearman": 0.6070699581976186, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 32, "pca256_d6_lr0.1", 42], "seconds": 7.280989869032055, "validation": {"r2": 0.38071497345291494, "spearman": 0.6196153432024858, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 32, "pca256_d6_lr0.1", 2026], "seconds": 5.7753777171019465, "validation": {"r2": 0.36443496147868004, "spearman": 0.605354798565098, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 48, "raw_d3_lr0.05", 17], "seconds": 15.042949381982908, "validation": {"r2": 0.5992199052063127, "spearman": 0.7612192415242998, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 48, "raw_d3_lr0.05", 42], "seconds": 15.06285627791658, "validation": {"r2": 0.5983711032816467, "spearman": 0.7627174670409839, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 48, "raw_d3_lr0.05", 2026], "seconds": 24.294189035892487, "validation": {"r2": 0.6051832049640438, "spearman": 0.7650385810909429, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 48, "raw_d3_lr0.1", 17], "seconds": 7.851525279926136, "validation": {"r2": 0.5924745178595365, "spearman": 0.7563799123162055, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 48, "raw_d3_lr0.1", 42], "seconds": 14.14409584715031, "validation": {"r2": 0.6030180009286901, "spearman": 0.764279316394207, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 48, "raw_d3_lr0.1", 2026], "seconds": 8.632912640925497, "validation": {"r2": 0.5946308467981118, "spearman": 0.7596907862096154, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 48, "raw_d6_lr0.05", 17], "seconds": 24.909885461907834, "validation": {"r2": 0.5980654295769703, "spearman": 0.7610142510038883, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 48, "raw_d6_lr0.05", 42], "seconds": 34.038814859930426, "validation": {"r2": 0.6064661251654304, "spearman": 0.7676625817073139, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 48, "raw_d6_lr0.05", 2026], "seconds": 31.34221216919832, "validation": {"r2": 0.6050356965071761, "spearman": 0.7668301274677093, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 48, "raw_d6_lr0.1", 17], "seconds": 16.023691455135122, "validation": {"r2": 0.5897247613478261, "spearman": 0.7533102764486599, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 48, "raw_d6_lr0.1", 42], "seconds": 15.97484116605483, "validation": {"r2": 0.588503534350354, "spearman": 0.7548897080551122, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 48, "raw_d6_lr0.1", 2026], "seconds": 29.806693742983043, "validation": {"r2": 0.5820075669965619, "spearman": 0.7503605120893059, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 48, "pca256_d3_lr0.05", 17], "seconds": 5.528562207007781, "validation": {"r2": 0.5876519519293782, "spearman": 0.760938302167931, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 48, "pca256_d3_lr0.05", 42], "seconds": 5.362464498030022, "validation": {"r2": 0.586037483623945, "spearman": 0.758622923303948, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 48, "pca256_d3_lr0.05", 2026], "seconds": 5.3829323831014335, "validation": {"r2": 0.5858826512198738, "spearman": 0.7602005491272956, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 48, "pca256_d3_lr0.1", 17], "seconds": 5.088102429872379, "validation": {"r2": 0.5855637653967385, "spearman": 0.7608270357930486, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 48, "pca256_d3_lr0.1", 42], "seconds": 5.617409001104534, "validation": {"r2": 0.5780465295945334, "spearman": 0.7534844391672788, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 48, "pca256_d3_lr0.1", 2026], "seconds": 5.013652879046276, "validation": {"r2": 0.5761916365678253, "spearman": 0.7507243785621046, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 48, "pca256_d6_lr0.05", 17], "seconds": 7.0481091539841145, "validation": {"r2": 0.5473937983729966, "spearman": 0.7491619170790156, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 48, "pca256_d6_lr0.05", 42], "seconds": 6.387653833953664, "validation": {"r2": 0.5353752669421289, "spearman": 0.7415529262442327, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 48, "pca256_d6_lr0.05", 2026], "seconds": 6.649122135946527, "validation": {"r2": 0.5484228701245641, "spearman": 0.7452798271380655, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 48, "pca256_d6_lr0.1", 17], "seconds": 5.944165389984846, "validation": {"r2": 0.5383239266747928, "spearman": 0.7367135970361385, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 48, "pca256_d6_lr0.1", 42], "seconds": 6.483459098031744, "validation": {"r2": 0.5432403414820395, "spearman": 0.7456912278493087, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 48, "pca256_d6_lr0.1", 2026], "seconds": 6.047536481870338, "validation": {"r2": 0.5510864078137518, "spearman": 0.7467717524258207, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 51, "raw_d3_lr0.05", 17], "seconds": 27.720702396007255, "validation": {"r2": 0.6124364769589192, "spearman": 0.7707790431552667, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 51, "raw_d3_lr0.05", 42], "seconds": 33.9583499149885, "validation": {"r2": 0.6140983667950572, "spearman": 0.7719674979988913, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 51, "raw_d3_lr0.05", 2026], "seconds": 43.93729189108126, "validation": {"r2": 0.610890816304686, "spearman": 0.7712678900662931, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 51, "raw_d3_lr0.1", 17], "seconds": 16.15335300914012, "validation": {"r2": 0.6051953272712014, "spearman": 0.766966432308459, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 51, "raw_d3_lr0.1", 42], "seconds": 17.615994796156883, "validation": {"r2": 0.6044277507128109, "spearman": 0.7648845550905712, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 51, "raw_d3_lr0.1", 2026], "seconds": 22.15225171111524, "validation": {"r2": 0.6024725363154657, "spearman": 0.7653354946824699, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 51, "raw_d6_lr0.05", 17], "seconds": 48.888243611902, "validation": {"r2": 0.6092945811765632, "spearman": 0.7680046540025357, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 51, "raw_d6_lr0.05", 42], "seconds": 46.64768676296808, "validation": {"r2": 0.604635054258871, "spearman": 0.7659209262689761, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 51, "raw_d6_lr0.05", 2026], "seconds": 41.14864123892039, "validation": {"r2": 0.605583852571496, "spearman": 0.7679948716964071, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 51, "raw_d6_lr0.1", 17], "seconds": 21.62403952004388, "validation": {"r2": 0.5983691810210552, "spearman": 0.7617728164599695, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 51, "raw_d6_lr0.1", 42], "seconds": 30.621277541154996, "validation": {"r2": 0.5932259213614463, "spearman": 0.757878403873947, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 51, "raw_d6_lr0.1", 2026], "seconds": 25.278827188070863, "validation": {"r2": 0.5978982335896073, "spearman": 0.7588122174019866, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 51, "pca256_d3_lr0.05", 17], "seconds": 5.664470742922276, "validation": {"r2": 0.6025940634845266, "spearman": 0.768093092642106, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 51, "pca256_d3_lr0.05", 42], "seconds": 5.464981937082484, "validation": {"r2": 0.6022071404345315, "spearman": 0.7695235294848166, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 51, "pca256_d3_lr0.05", 2026], "seconds": 5.3899351980071515, "validation": {"r2": 0.5985917835358345, "spearman": 0.767540756092242, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 51, "pca256_d3_lr0.1", 17], "seconds": 4.721051285974681, "validation": {"r2": 0.5884731816465409, "spearman": 0.7645376328433339, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 51, "pca256_d3_lr0.1", 42], "seconds": 4.82357664196752, "validation": {"r2": 0.5970884209061553, "spearman": 0.7663306883556547, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 51, "pca256_d3_lr0.1", 2026], "seconds": 4.987157241906971, "validation": {"r2": 0.5906728957733672, "spearman": 0.7612982792617348, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 51, "pca256_d6_lr0.05", 17], "seconds": 6.283282596152276, "validation": {"r2": 0.5643687709728609, "spearman": 0.7614485029939001, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 51, "pca256_d6_lr0.05", 42], "seconds": 6.766347409924492, "validation": {"r2": 0.5608705280312763, "spearman": 0.7648569480336125, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 51, "pca256_d6_lr0.05", 2026], "seconds": 7.584301250986755, "validation": {"r2": 0.571780444349716, "spearman": 0.7637980716652478, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 51, "pca256_d6_lr0.1", 17], "seconds": 7.855235608993098, "validation": {"r2": 0.5630487743869494, "spearman": 0.7529064002260779, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 51, "pca256_d6_lr0.1", 42], "seconds": 7.276658419985324, "validation": {"r2": 0.5337643878636387, "spearman": 0.7331793593089533, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 51, "pca256_d6_lr0.1", 2026], "seconds": 7.216945060994476, "validation": {"r2": 0.5531456164367244, "spearman": 0.7418147742118176, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 63, "raw_d3_lr0.05", 17], "seconds": 49.61328983306885, "validation": {"r2": 0.5305647698026864, "spearman": 0.7243331936544257, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 63, "raw_d3_lr0.05", 42], "seconds": 56.7132742961403, "validation": {"r2": 0.5282756586956836, "spearman": 0.7219054221858185, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 63, "raw_d3_lr0.05", 2026], "seconds": 52.80115765007213, "validation": {"r2": 0.523182094274184, "spearman": 0.7171948568493933, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 63, "raw_d3_lr0.1", 17], "seconds": 22.967057975940406, "validation": {"r2": 0.5127475830328407, "spearman": 0.7095408721151103, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 63, "raw_d3_lr0.1", 42], "seconds": 35.27358136000112, "validation": {"r2": 0.5155264590216846, "spearman": 0.7139054624914979, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 63, "raw_d3_lr0.1", 2026], "seconds": 31.10489961807616, "validation": {"r2": 0.5242962328325709, "spearman": 0.7195872816744013, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 63, "raw_d6_lr0.05", 17], "seconds": 73.20144453109242, "validation": {"r2": 0.5051265467663268, "spearman": 0.7072804177805312, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 63, "raw_d6_lr0.05", 42], "seconds": 84.14506405801512, "validation": {"r2": 0.5021229491944414, "spearman": 0.7092897858614398, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 63, "raw_d6_lr0.05", 2026], "seconds": 57.720342863118276, "validation": {"r2": 0.5114939817837789, "spearman": 0.7153215628833618, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 63, "raw_d6_lr0.1", 17], "seconds": 36.960090073989704, "validation": {"r2": 0.49927079090036786, "spearman": 0.7026318447191172, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 63, "raw_d6_lr0.1", 42], "seconds": 22.730386706069112, "validation": {"r2": 0.4903085704076132, "spearman": 0.6945946619799964, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 63, "raw_d6_lr0.1", 2026], "seconds": 20.974003894021735, "validation": {"r2": 0.4910325224935205, "spearman": 0.697445772194054, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 63, "pca256_d3_lr0.05", 17], "seconds": 5.3456717419903725, "validation": {"r2": 0.502538215611253, "spearman": 0.7140531803596506, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 63, "pca256_d3_lr0.05", 42], "seconds": 5.705437333090231, "validation": {"r2": 0.5012026102363143, "spearman": 0.7187130024845261, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 63, "pca256_d3_lr0.05", 2026], "seconds": 5.624509621178731, "validation": {"r2": 0.5028861393651247, "spearman": 0.7126379149202355, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 63, "pca256_d3_lr0.1", 17], "seconds": 3.941431390820071, "validation": {"r2": 0.49287354307884335, "spearman": 0.707021060710632, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 63, "pca256_d3_lr0.1", 42], "seconds": 5.282617863966152, "validation": {"r2": 0.4847766997665319, "spearman": 0.7048715878751132, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 63, "pca256_d3_lr0.1", 2026], "seconds": 4.764750414062291, "validation": {"r2": 0.5091075481096055, "spearman": 0.7140055260495788, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 63, "pca256_d6_lr0.05", 17], "seconds": 7.36432183906436, "validation": {"r2": 0.48188681002655587, "spearman": 0.7123866473819509, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 63, "pca256_d6_lr0.05", 42], "seconds": 5.713727279100567, "validation": {"r2": 0.46917600994183606, "spearman": 0.7085150625312404, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 63, "pca256_d6_lr0.05", 2026], "seconds": 6.514479083009064, "validation": {"r2": 0.47712032476509825, "spearman": 0.7019572987958423, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 63, "pca256_d6_lr0.1", 17], "seconds": 7.180244870949537, "validation": {"r2": 0.45907316752363014, "spearman": 0.6877771409359406, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 63, "pca256_d6_lr0.1", 42], "seconds": 5.560919628944248, "validation": {"r2": 0.44588313826804615, "spearman": 0.6866250042281378, "r2_status": "defined", "spearman_status": "defined"}}
+{"fit": ["prevalence", 63, "pca256_d6_lr0.1", 2026], "seconds": 5.03332539787516, "validation": {"r2": 0.475838452190792, "spearman": 0.6990560618543948, "r2_status": "defined", "spearman_status": "defined"}}
+{
+  "status": "selection_frozen",
+  "phase": "selection_frozen",
+  "estimator": "xgboost",
+  "task": "regression",
+  "total_fits": 120,
+  "completed_fits": 120,
+  "fitted_now": 120,
+  "resumed": 0,
+  "best_validation": {
+    "prevalence": 0.6125
+  },
+  "wall_seconds_per_fit": 17.6976566371993,
+  "current_layer": 63,
+  "current_label": "prevalence",
+  "wall_seconds": 2123.731052950956,
+  "eta_seconds": 0.0,
+  "updated_utc": "2026-11-04T23:01:24Z"
+}

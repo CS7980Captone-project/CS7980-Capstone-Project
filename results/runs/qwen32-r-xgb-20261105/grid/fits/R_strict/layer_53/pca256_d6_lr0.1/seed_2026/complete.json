@@ -1,0 +1,33 @@
+{
+  "identity_sha256": "8fcf27bed9c359ac4c1a59df00acf953afcff224237c449af649bb393eafb05b",
+  "target": "R_strict",
+  "layer": 53,
+  "candidate": "pca256_d6_lr0.1",
+  "seed": 2026,
+  "parameter_file": "model.json",
+  "parameter_sha256": "f4639b652b9128a2d0283247df897e3f40de38bbff58495fe94de5727718acd0",
+  "best_iteration": 66,
+  "best_score": 0.03513629717930614,
+  "preprocess_sha256": "ac6fc7adda0c94d06bc75255957e2ecce3e3c701cfa2040fa8a4ac4571e6f7e1",
+  "input_dimension": 256,
+  "train": {
+    "auroc": 0.99648943434134,
+    "auprc": 0.9487124741658594,
+    "log_loss": 0.010013222012356559,
+    "brier": 0.0013064104370052773,
+    "positive_rate": 0.01396078431372549,
+    "n": 6375,
+    "positives": 89
+  },
+  "validation": {
+    "auroc": 0.9723849914208942,
+    "auprc": 0.5026139674752048,
+    "log_loss": 0.04714084457039319,
+    "brier": 0.012130607171432438,
+    "positive_rate": 0.01683748169838946,
+    "n": 1366,
+    "positives": 23
+  },
+  "status": "completed",
+  "record_sha256": "8c166a965326e1edf639b4a4f525a4fbf9e120e24ea0e3e1996e5efa0175bdbc"
+}

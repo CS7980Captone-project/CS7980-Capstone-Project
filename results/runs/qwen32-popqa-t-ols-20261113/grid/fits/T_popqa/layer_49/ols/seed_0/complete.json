@@ -1,0 +1,26 @@
+{
+  "identity_sha256": "fbde7a4acc30cee83d6a890f95531d1f965a05236b7d3faae928c14b4a086900",
+  "target": "T_popqa",
+  "layer": 49,
+  "candidate": "ols",
+  "seed": 0,
+  "parameter_file": "parameters.npz",
+  "parameter_sha256": "ddc28c5bfae747b133bcc08cb1f78a68b770035c0328360794ab38d6c803deb5",
+  "effective_rank": 5120,
+  "coefficient_norm": 4.851390180361902,
+  "residual_norm": 25.956400245354235,
+  "train": {
+    "r2": 0.9801396996014053,
+    "spearman": 0.9896368147880586,
+    "r2_status": "defined",
+    "spearman_status": "defined"
+  },
+  "validation": {
+    "r2": 0.8240315755785254,
+    "spearman": 0.9172532211350012,
+    "r2_status": "defined",
+    "spearman_status": "defined"
+  },
+  "status": "completed",
+  "record_sha256": "40bf690f8eea20035ecd9eae623c99c483b3e212ccc0473f2507229845d567e3"
+}

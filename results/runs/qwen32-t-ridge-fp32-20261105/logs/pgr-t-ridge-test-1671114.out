@@ -1,0 +1,6 @@
+{
+  "status": "completed",
+  "identity_sha256": "e3c06e34051d2258e4f1750433faf54dd973ef9bbfc535e1927e231be2425303",
+  "estimator": "ridge",
+  "task": "regression"
+}

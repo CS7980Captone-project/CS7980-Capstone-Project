@@ -1,0 +1,9 @@
+<|im_start|>system
+Answer factually and concisely with a short answer only.<|im_end|>
+<|im_start|>user
+Who is the author of Helen?<|im_end|>
+<|im_start|>assistant
+<think>
+
+</think>
+

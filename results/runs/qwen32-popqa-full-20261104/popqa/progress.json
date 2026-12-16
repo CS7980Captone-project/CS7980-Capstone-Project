@@ -1,0 +1,28 @@
+{
+  "protocol": "popqa_states_answers_v1",
+  "status": "completed",
+  "phase": "done",
+  "total": 14267,
+  "done": 14267,
+  "skipped_existing": 0,
+  "new": 14267,
+  "slurm_job_id": "1661773",
+  "wall_seconds": 14414.025829660008,
+  "samples_per_second": 1.0130691910296246,
+  "eta_seconds": 0.0,
+  "updated_utc": "2026-11-05T06:52:51Z",
+  "load_seconds": 331.0570232779719,
+  "prompt_fingerprint": "4f92e5f4762207110e3d36af85e5912122abb3ed049ac29488469c50bd133418",
+  "layers": 64,
+  "model": {
+    "model": "Qwen/Qwen3-32B",
+    "revision_resolved": "9216db5781bf21249d130ec9da846c4624c16137",
+    "dtype": "bfloat16",
+    "attention_backend": "sdpa"
+  },
+  "finish_reasons": {
+    "eos": 13275,
+    "length": 992
+  },
+  "gpu_peak_allocated_gib": 61.094412326812744
+}

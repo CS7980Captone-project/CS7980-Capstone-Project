@@ -1,0 +1,80 @@
+{
+  "stage": "stage4",
+  "status": "completed",
+  "started_utc": "2026-10-29T23:44:24.125887+00:00",
+  "code_commit": "a5463e291ae3cf45159466c7d20eccd79084b08f",
+  "config_sha256": "af865ca3cf9d1ea06a8f39c94d17485d7602bc9f3cdaf4c64e54b79f7876d662",
+  "site_sha256": "d42254fc802734818a43637aef2637a9d9a71687e7fa2e1d042ea915d9f99212",
+  "config": {
+    "dataset": {
+      "path": "/home/liu_ziqu_neu/prevalence-aicr-qwen-20261028/checkouts/a5463e291ae3cf45159466c7d20eccd79084b08f/data/eval_sample_9108.csv.gz",
+      "expected_count": 9108,
+      "limit": null
+    },
+    "split": {
+      "train": 0.7,
+      "validation": 0.15,
+      "test": 0.15,
+      "seed": 42
+    },
+    "model": {
+      "dtype": "bfloat16",
+      "device_map": "cuda:0",
+      "attention_backend": "sdpa",
+      "require_single_gpu": true,
+      "local_files_only": true,
+      "trust_remote_code": false,
+      "name_or_path": "Qwen/Qwen3-32B",
+      "revision": "9216db5781bf21249d130ec9da846c4624c16137",
+      "adapter": "hf_causal"
+    },
+    "extraction": {
+      "layers": "all",
+      "batch_size": 1,
+      "max_prompt_tokens": 512,
+      "storage_dtype": "float16",
+      "output": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/artifacts/qwen32-full-9108-20261029/hidden_states.h5",
+      "plan": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/artifacts/qwen32-full-9108-20261029/hidden_states.plan.json"
+    },
+    "probe": {
+      "alphas": [
+        0.01,
+        0.1,
+        1.0,
+        10.0,
+        100.0,
+        1000.0,
+        10000.0
+      ],
+      "protocol": "fixed_holdout_v1",
+      "output": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/runs/qwen32-fixed-ridge-20261029-continue01/probes"
+    },
+    "sharding": {
+      "count": 1
+    }
+  },
+  "python": "/home/liu_ziqu_neu/envs/pgr-aicr-cpu-20261028/bin/python",
+  "hostname": "w0001",
+  "python_version": "3.12.10",
+  "environment": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "h5py": "3.13.0",
+    "torch": "2.6.0+cpu",
+    "transformers": "4.57.6",
+    "accelerate": "1.6.0",
+    "mistral-common": "1.12.0",
+    "tokenizers": "0.22.2",
+    "huggingface-hub": "0.36.2"
+  },
+  "slurm": {
+    "SLURM_JOB_ID": "1585568",
+    "SLURM_JOB_PARTITION": "cpu",
+    "SLURM_CPUS_PER_TASK": "4",
+    "SLURM_JOB_NODELIST": "w0001"
+  },
+  "exit_code": 0,
+  "ended_utc": "2026-10-29T23:47:41.694746+00:00",
+  "input_manifest_sha256": "131bed5266b5b0a5db612e9f61183cb4044019398fc6abe1fa4accabf277a17e"
+}

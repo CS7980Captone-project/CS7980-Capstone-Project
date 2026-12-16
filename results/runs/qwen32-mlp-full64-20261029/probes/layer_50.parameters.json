@@ -1,0 +1,43 @@
+{
+  "identity_sha256": "0223e1a9e7b82cbb0b054c4a97a117d6348c09c5b8f34bfd91331bbb46feb72f",
+  "layer_index": 50,
+  "inner_split_sha256": "b3c73c104b319fccf1fe9e6eb4ff91c680142b0b5138e579263818dc16ed7174",
+  "seed_parameters": [
+    {
+      "candidate_id": "c00",
+      "seed": 17,
+      "best_file": "best-5.pt",
+      "best_sha256": "6ab2d10ddb13db2279b3d0782462828b3718341c0b48c0cd7b158816eadc4e66"
+    },
+    {
+      "candidate_id": "c00",
+      "seed": 42,
+      "best_file": "best-3.pt",
+      "best_sha256": "26d37794cff353f4024d1c858bb1764584413dca8dc51972c4c00a596bf02409"
+    },
+    {
+      "candidate_id": "c00",
+      "seed": 2026,
+      "best_file": "best-3.pt",
+      "best_sha256": "3d6ebdc244dc6e3b1b79ab267d1eac6787a1a76ab88d6544ebafd1c7d6442e57"
+    },
+    {
+      "candidate_id": "c01",
+      "seed": 17,
+      "best_file": "best-8.pt",
+      "best_sha256": "fc0e4fc7c27ffe2fb6615ebc95021b2ce061587ec2b4095d358360d474a9d647"
+    },
+    {
+      "candidate_id": "c01",
+      "seed": 42,
+      "best_file": "best-7.pt",
+      "best_sha256": "4aeed52775355e2fc2df0fcceddf023f828eb8d302d74a6e5c5fce60d942b39a"
+    },
+    {
+      "candidate_id": "c01",
+      "seed": 2026,
+      "best_file": "best-6.pt",
+      "best_sha256": "5522c66cec4bb9c3fdd01ea3f85dfddc77f68d92b1b4462e1007809874cb5019"
+    }
+  ]
+}

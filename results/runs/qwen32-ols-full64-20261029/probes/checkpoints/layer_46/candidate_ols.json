@@ -1,0 +1,34 @@
+{
+  "identity_sha256": "7c06cb8075bb8173f615ad27b7646b01a0a6efdbf87b4717f70c7e6c51f9f9a3",
+  "layer_index": 46,
+  "alpha": null,
+  "parameter_sha256": "d5c497b046dd640fed558d623c077f0d38fffb7c303f575bd585bffd575bebc1",
+  "validation": {
+    "r2": -0.8987631112524281,
+    "spearman": 0.460852712533836,
+    "r2_status": "defined",
+    "spearman_status": "defined"
+  },
+  "source": "fitted",
+  "source_parameter": null,
+  "fit_and_score_seconds": 17.77901615796145,
+  "n_iter": [],
+  "estimator": "ols",
+  "diagnostics": {
+    "effective_rank": 5120,
+    "n_train": 6375,
+    "n_features": 5120,
+    "rcond": 1.4155343563970746e-12,
+    "absolute_cutoff": 3.201283179580118e-09,
+    "singular_max": 2261.536899555209,
+    "singular_min": 0.7247880965380277,
+    "condition_all": 3120.273236215535,
+    "condition_retained": 3120.273236215535,
+    "residual_sse": 2010.816835532769,
+    "residual_norm": 44.84213237049247,
+    "coefficient_norm": 25.780580418933972,
+    "constant_columns": 0
+  },
+  "status": "completed",
+  "record_sha256": "3c78893e1ed03d62aebb338cb73f6ffc36acaf14bb2d6d4cd146db056e6a05fb"
+}

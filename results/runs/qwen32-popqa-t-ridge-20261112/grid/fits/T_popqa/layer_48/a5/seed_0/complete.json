@@ -1,0 +1,23 @@
+{
+  "identity_sha256": "7eca8da7439a30f1c1d62a2d5dadabb2c74b9fa48e8635f73323d7c41e64d8bc",
+  "target": "T_popqa",
+  "layer": 48,
+  "candidate": "a5",
+  "seed": 0,
+  "parameter_file": "parameters.npz",
+  "parameter_sha256": "cd40c8bde5a8f5e037993af458c046ef15764a30d9f0acb982ba7fc3c4ea9a73",
+  "train": {
+    "r2": 0.9515556594132766,
+    "spearman": 0.9755374771992577,
+    "r2_status": "defined",
+    "spearman_status": "defined"
+  },
+  "validation": {
+    "r2": 0.9169385803136052,
+    "spearman": 0.9576964946382572,
+    "r2_status": "defined",
+    "spearman_status": "defined"
+  },
+  "status": "completed",
+  "record_sha256": "5b2aab0d8e0694cf0dcc0809a30658d00623393bbf0032ae1a632eb1d2241198"
+}

@@ -1,0 +1,85 @@
+{
+  "dataset": {
+    "rows": 9108,
+    "unique_ids": 9108,
+    "fields": [
+      "paper_id",
+      "record_id",
+      "title",
+      "year",
+      "field",
+      "citations",
+      "citation_bin",
+      "n_authors",
+      "authors",
+      "doi",
+      "venue",
+      "doc_type"
+    ],
+    "file_sha256": "da5934ebc95f7222c61e898603b7eae2d2e4f0c57bbfdf0279f7e39cf5bab2e9",
+    "data_sha256": "47e755261a993b6a1c362518b235ccde75793f5e93031880bf7bf561aa1ebf6d"
+  },
+  "environment": {
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "scikit-learn": "1.6.1",
+    "h5py": "3.13.0",
+    "torch": "2.8.0+cu128",
+    "transformers": "4.57.6",
+    "accelerate": "1.6.0",
+    "mistral-common": "1.12.0",
+    "tokenizers": "0.22.2",
+    "huggingface-hub": "0.36.2"
+  },
+  "python": "/home/liu_ziqu_neu/envs/pgr-aicr-gpu-20261028-cu128/bin/python",
+  "platform": "Linux-5.14.0-570.60.1+24.1.el9_6_ciq.x86_64-x86_64-with-glibc2.34",
+  "HF_HOME": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/hf-cache",
+  "HF_HUB_CACHE": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/hf-cache/hub",
+  "model": {
+    "dtype": "bfloat16",
+    "device_map": "cuda:0",
+    "attention_backend": "sdpa",
+    "require_single_gpu": true,
+    "local_files_only": true,
+    "trust_remote_code": false,
+    "name_or_path": "Qwen/Qwen3-32B",
+    "revision": "9216db5781bf21249d130ec9da846c4624c16137",
+    "adapter": "hf_causal"
+  },
+  "config_status": "passed",
+  "tokenizer_status": "passed",
+  "weight_status": "complete",
+  "gpu_forward_status": "not_run",
+  "weights": {
+    "snapshot": "/work/neu/p2026_0130_neu/liu_ziqu_neu/prevalence-guided-rag/hf-cache/hub/models--Qwen--Qwen3-32B/snapshots/9216db5781bf21249d130ec9da846c4624c16137",
+    "revision": "9216db5781bf21249d130ec9da846c4624c16137",
+    "shards": [
+      "model-00001-of-00017.safetensors",
+      "model-00002-of-00017.safetensors",
+      "model-00003-of-00017.safetensors",
+      "model-00004-of-00017.safetensors",
+      "model-00005-of-00017.safetensors",
+      "model-00006-of-00017.safetensors",
+      "model-00007-of-00017.safetensors",
+      "model-00008-of-00017.safetensors",
+      "model-00009-of-00017.safetensors",
+      "model-00010-of-00017.safetensors",
+      "model-00011-of-00017.safetensors",
+      "model-00012-of-00017.safetensors",
+      "model-00013-of-00017.safetensors",
+      "model-00014-of-00017.safetensors",
+      "model-00015-of-00017.safetensors",
+      "model-00016-of-00017.safetensors",
+      "model-00017-of-00017.safetensors"
+    ],
+    "missing": [],
+    "invalid": [],
+    "complete": true
+  },
+  "text_config": {
+    "n_blocks": 64,
+    "hidden_dim": 5120,
+    "max_position_embeddings": 40960
+  },
+  "status": "ready_offline"
+}
