@@ -47,3 +47,7 @@
   the three-prompt comparison `qwen32-t-variants-20261112`, and the shuffled-label null
   `qwen32-r-shuffle-null-20261105`. `scripts/verify.py` now runs 280 checks (0 failures); uploaded to the
   (public) HF dataset with `--allow-public`.
+- **Level 2 from scratch (2026-12-16).** Fresh clone of `40e61b5`, workspace filled only by `scripts/fetch_hf.py`
+  with the README patterns (82 files, all sha256-verified), site file written from `configs/sites/example.yaml`,
+  then freeze → selection (Slurm job 2220531) → test (2221164) for `qwen32_popqa_t_ols.yaml`: same frozen choice
+  and candidate table, identical test metrics, byte-identical `predictions_T_popqa.csv`.

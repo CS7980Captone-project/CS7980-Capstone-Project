@@ -78,7 +78,9 @@ python scripts/prevalence_pipeline.py job --run "$WS/runs/my-popqa-t-ols" --job-
 sbatch "$WS/runs/my-popqa-t-ols/stage9.sbatch"
 ```
 
-Compare the new `grid/selection.json` and `grid/predictions_*.csv` with `results/runs/<same run>/`.
+Compare the new `grid/selection.json` and `grid/predictions_*.csv` with `results/runs/<same run>/`. This exact sequence
+was tested from a fresh clone and a workspace filled only by `fetch_hf.py` (82 files): the re-run reproduced the
+released selection, test metrics and a byte-identical `predictions_T_popqa.csv`.
 `freeze` snapshots the config, site and code version into `run.json`; a frozen run refuses later edits.
 
 ### Level 3 — from raw data
