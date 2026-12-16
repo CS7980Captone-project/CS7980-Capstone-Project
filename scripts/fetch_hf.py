@@ -4,7 +4,7 @@
     python scripts/fetch_hf.py --pattern 'runs/qwen32-popqa-r-l2-20261112/**' --out hf-download --ipv4
 
 --pattern is a glob over the HF paths in the manifest (repeatable). Files keep their HF paths under --out.
-Private dataset: log in first (`hf auth login`). --ipv4 forces IPv4 on hosts where IPv6 routes hang.
+The dataset is public, so no login is needed. --ipv4 forces IPv4 on hosts where IPv6 routes hang.
 """
 import argparse
 import csv

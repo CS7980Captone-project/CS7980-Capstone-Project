@@ -1,6 +1,6 @@
-"""Upload the staging tree built by build_release.py to the private Hugging Face dataset (resumable).
+"""Upload the staging tree built by build_release.py to the Hugging Face dataset (resumable).
 
-    python release/upload_hf.py --staging STAGING_DIR [--repo Zzzqn/pre-answer-signal-probes] [--ipv4] [--probe]
+    python release/upload_hf.py --staging STAGING_DIR [--repo Zzzqn/pre-answer-signal-probes] [--ipv4] [--probe] [--allow-public]
 
 --probe uploads nothing large: it only checks login, repo type and privacy, then exits.
 upload_large_folder keeps its resume state in STAGING_DIR/.cache/huggingface; rerun the same command to resume.
@@ -18,6 +18,7 @@ def main():
     ap.add_argument("--workers", type=int, default=4)
     ap.add_argument("--ipv4", action="store_true")
     ap.add_argument("--probe", action="store_true")
+    ap.add_argument("--allow-public", action="store_true", help="upload even though the dataset is public")
     args = ap.parse_args()
     if args.ipv4:
         original = socket.getaddrinfo
@@ -26,8 +27,8 @@ def main():
     api = HfApi()
     info = api.repo_info(args.repo, repo_type="dataset")
     print(f"user {api.whoami()['name']}; dataset {args.repo}; private={info.private}")
-    if not info.private:
-        sys.exit("refusing: the dataset is not private")
+    if not info.private and not args.allow_public:
+        sys.exit("refusing: the dataset is public; pass --allow-public to upload anyway")
     if args.probe:
         return 0
     staging = Path(args.staging)

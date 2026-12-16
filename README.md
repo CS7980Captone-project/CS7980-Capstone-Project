@@ -13,8 +13,9 @@ estimators (Ridge or L2 logistic, OLS or unpenalized logistic, MLP, XGBoost), an
 domains in a 2×2 transfer matrix. All selections were frozen on validation before test was read once.
 
 This repository holds the code, the frozen run records and probes, and a one-command check of every number.
-Large files (full layer × candidate grids, hidden-state HDF5) are in the private Hugging Face dataset
-[`Zzzqn/pre-answer-signal-probes`](https://huggingface.co/datasets/Zzzqn/pre-answer-signal-probes).
+Large files (full layer × candidate grids, hidden-state HDF5) are in the public Hugging Face dataset
+[`Zzzqn/pre-answer-signal-probes`](https://huggingface.co/datasets/Zzzqn/pre-answer-signal-probes); `data/MANIFEST.tsv`
+lists every file there with its size and sha256.
 
 ## Main results
 
@@ -57,7 +58,6 @@ python -m venv .venv && .venv/bin/pip install numpy==2.2.6 scipy==1.15.3 scikit-
 
 ```bash
 .venv/bin/pip install -r requirements.txt            # CPU env used for all probes (torch CPU, xgboost-cpu, h5py)
-hf auth login                                         # private dataset
 export WS=/path/to/workspace                          # inputs are read from $WS/runs and $WS/artifacts
 python scripts/fetch_hf.py --out "$WS" --pattern 'artifacts/*' --pattern 'runs/qwen32-popqa-full-20261104/*' \
     --pattern 'runs/qwen32-popqa-split-20261112/*' --pattern 'runs/qwen32-score-full*/*' \
@@ -78,11 +78,19 @@ Compare the new `grid/selection.json` and `grid/predictions_*.csv` with `results
 
 ### Level 3 — from raw data
 
-`scripts/download_popqa.py` (PopQA at revision `098765c`), `scripts/prepare_model_cache.py` (Qwen3-32B at revision
-`9216db5`), then the stages `stage0`–`stage3` (paper prompts, extraction), `stage8` / `score` (answers, scoring),
-`self_assess`, `popqa`, `popqa_score`, `popqa_self_assess`, `popqa_split`, `popqa_transfer`, `popqa_t_transfer` and
-`cross_eval` with the configs in `configs/experiments/`. The GPU environment is pinned in
-`configs/requirements-gpu-cu128.txt`. Each released run's own `config.json` is the exact frozen configuration.
+1. Inputs: `data/eval_sample_9108.csv.gz` (in this repo), PopQA via `scripts/download_popqa.py DATASETS_DIR 098765c79ea10a2cb19c828324e33281b8336ec0`,
+   Qwen3-32B weights via `scripts/prepare_model_cache.py` (revision `9216db5781bf21249d130ec9da846c4624c16137`).
+2. GPU environment: `configs/requirements-gpu-cu128.txt` (install torch from the CUDA 12.8 wheel index,
+   `--extra-index-url https://download.pytorch.org/whl/cu128`).
+3. Rebuild the 35 runs in the order of [docs/RUNS.md](docs/RUNS.md), which lists each run's config, stages and inputs.
+   Each released run's `config.json` is its exact frozen configuration.
+
+Generation and extraction run in bf16 on a GPU, so regenerated answers and hidden states can differ slightly from the
+released ones (other GPU, driver or kernel); expect close but not byte-identical probe metrics. Levels 1 and 2 are exact.
+
+**Without Slurm.** `job` only writes an sbatch file around one command; on a workstation, run that command directly:
+`python scripts/prevalence_pipeline.py STAGE --run RUN [--selection-only | --evaluate-test]`. Set `name` in the site
+file to anything other than `aicr` (the `aicr` name requires a Slurm job).
 
 ## Using a probe directly
 
@@ -118,7 +126,7 @@ results/artifacts/           manifests of the paper hidden-state artifact
 probes/linear/               six main linear probes, apply script, self-test
 data/                        eval_sample_9108.csv.gz (paper sample), MANIFEST.tsv (every file on HF, sha256)
 release/                     how this repository and the HF dataset were assembled
-docs/RESULTS.md              generated result tables
+docs/RESULTS.md, docs/RUNS.md  generated result tables and run map (config, stages, inputs per run)
 tests/                       CPU-only tests
 ```
 
@@ -135,4 +143,5 @@ belong to teammates' parts of the project and are not included.
 
 ## License
 
-Code: MIT (`LICENSE`). Third-party code and data terms: [THIRD_PARTY.md](THIRD_PARTY.md).
+Code: MIT (`LICENSE`). Third-party code and data terms, including the open redistribution question for the paper
+metadata: [THIRD_PARTY.md](THIRD_PARTY.md).
